@@ -18,6 +18,9 @@
 - [Cost calculator](https://duetkit.is-an.ai/pricing.html): Pro, Max, Ultra and Team cost estimates
 - [Compare](https://duetkit.is-an.ai/compare.html): Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot
 - [Setup guide](https://duetkit.is-an.ai/guide.html): six steps, first-task prompt, Team admin setup and troubleshooting
+- [Download & login](https://duetkit.is-an.ai/download.html): official iPhone, Android, Mac and web routes; no separate Windows app is listed
+- [Claude Duet vs Claude Cowork](https://duetkit.is-an.ai/vs-cowork.html): proactive app monitoring vs task-based deliverables and local files
+- [Claude Duet review](https://duetkit.is-an.ai/review.html): documentation-based review, limits, and who should pay for Pro
 - [Is Claude Duet free?](https://duetkit.is-an.ai/free.html): Free-plan rules and the cheapest legitimate route
 - [Troubleshooting](https://duetkit.is-an.ai/troubleshoot.html): seven checks when Claude Duet is not showing up
 - [Team plan rollout](https://duetkit.is-an.ai/team.html): Team admins enable or opt out before Dec 17, 2026 default activation
