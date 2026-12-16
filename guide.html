@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Set Up Claude Duet (2026): iPhone, Android, Mac & Web</title>
+<meta name="description" content="Step-by-step Claude Duet setup guide: check eligibility, pick a plan, download on iPhone, Android, Mac or web, connect apps and send your first task. Plus Team setup.">
+<link rel="canonical" href="https://liangshisan-mu.github.io/duetkit/guide.html">
+<meta name="theme-color" content="#1558e0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DuetKit">
+<meta property="og:title" content="How to Set Up Claude Duet (2026): iPhone, Android, Mac & Web">
+<meta property="og:description" content="Six steps to get Claude Duet running, plus Team admin setup, Mac requirements and troubleshooting.">
+<meta property="og:url" content="https://liangshisan-mu.github.io/duetkit/guide.html">
+<meta property="og:image" content="https://liangshisan-mu.github.io/duetkit/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to set up Claude Duet",
+  "description": "Set up Claude Duet on iPhone, Android, Mac or the web, connect your tools and send your first task.",
+  "totalTime": "PT10M",
+  "step": [
+    {"@type": "HowToStep", "name": "Check eligibility", "text": "Confirm you have a paid Claude Pro, Max, Ultra or Team plan billed in one of the 153 supported countries. The Free plan does not include Claude Duet."},
+    {"@type": "HowToStep", "name": "Choose a plan", "text": "Claude Pro at $20/month is the cheapest individual route. Max, Ultra and Team also include Duet."},
+    {"@type": "HowToStep", "name": "Download and sign in", "text": "Open claude.ai/duet in a browser, or use the iPhone, Android or Mac app. Sign in with the Claude account that holds your paid plan."},
+    {"@type": "HowToStep", "name": "Connect your email and calendar", "text": "Connect Gmail, Google Calendar and other tools from the connectors menu, then decide which apps Duet may access."},
+    {"@type": "HowToStep", "name": "Send your first task", "text": "Describe the outcome you want, when you want it and what to check first. Start small with a single brief or follow-up."},
+    {"@type": "HowToStep", "name": "Set boundaries and review", "text": "Keep approvals on for sending, paying, signing and deleting. Review drafts and tasks regularly, and turn off proactive briefs if they use too much of your weekly limit."}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Does Claude Duet work on Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, through the web at claude.ai/duet. Anthropic offers dedicated apps for iPhone, Android and Mac, but not a native Windows app as of December 16, 2026."}},
+    {"@type": "Question", "name": "Does Claude Duet work with my phone turned off?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude Duet runs on Anthropic's cloud computer with its own browser, so it keeps working after you close your laptop or turn off your phone. Features that use your Mac's apps or files require the Mac app to be awake and unlocked."}},
+    {"@type": "Question", "name": "Do I need an invite code for Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "No. Anthropic lifted the waitlist on December 10, 2026 and there are no invite codes. If your paid plan is billed in a supported country, you can sign in directly."}},
+    {"@type": "Question", "name": "How do I turn Claude Duet on for my Team?", "acceptedAnswer": {"@type": "Answer", "text": "A Team owner goes to Organization settings > Products > Claude Duet and chooses Enable now or Keep disabled. If no one chooses, Duet switches on by default on December 17, 2026. Organizations that turned off network egress or turned on trusted devices are not auto-enabled."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announce">
+  <div class="container">
+    <span><b>Team admin?</b> Claude Duet activates by default on December 17, 2026 — here is how to enable or opt out.</span>
+    <a href="#team">Jump to Team setup →</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="./" aria-label="DuetKit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#0B2B6B"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#bg)"/><circle cx="25" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="39" cy="32" r="12" fill="none" stroke="#7DD3FC" stroke-width="5"/></svg>
+      DuetKit <small>Unofficial</small>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="countries.html">Countries</a></li>
+        <li><a href="pricing.html">Cost calculator</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="guide.html" aria-current="page">Setup guide</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="countries.html">Countries</a>
+    <a href="pricing.html">Cost calculator</a>
+    <a href="compare.html">Compare agents</a>
+    <a href="guide.html">Setup guide</a>
+    <a href="about.html">About &amp; sources</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-head">
+  <div class="container">
+    <div class="breadcrumb"><a href="./">Home</a> / Setup guide</div>
+    <div class="eyebrow">Claude Duet setup guide</div>
+    <h1>How to set up Claude Duet (iPhone, Android, Mac &amp; web)</h1>
+    <p class="lead">Six steps from zero to your first morning brief. The whole process takes about ten minutes — most of it deciding which apps you trust an agent with.</p>
+    <div class="page-meta">
+      <span class="pill pill-blue">Updated December 16, 2026</span>
+      <span>Based on Anthropic's official help center and December 10 launch notes</span>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" style="padding-top:26px;">
+  <div class="container">
+    <div class="side-layout">
+      <div>
+
+        <div class="steps">
+
+          <div class="gstep"><h3>Check you're eligible before paying</h3>
+              <p>Two things must both be true: you have a <strong>paid Claude plan</strong> (Pro, Max, Ultra or Team — never Free), and your plan is <strong>billed in one of the 153 supported countries</strong>. The UK, Switzerland and the EEA are not supported yet.</p>
+              <p class="small muted">If you're on a Team plan, an owner also has to switch Duet on (or wait for December 17). Enterprise customers need private beta access via Anthropic.</p>
+              <div class="btn-row" style="margin-top:10px;">
+                <a class="btn btn-secondary btn-sm" href="countries.html">Check your country</a>
+                <a class="btn btn-secondary btn-sm" href="pricing.html">See what each plan costs</a>
+              </div>
+
+          </div>
+
+          <div class="gstep"><h3>Get the right paid plan</h3>
+              <p>For most individuals, <strong>Claude Pro</strong> is the cheapest way in: $20/month, or $17/month if you pay $200 for a year up front. Max ($100/mo) adds 5× usage and Fable 5.2 inside Duet; Ultra ($200/mo) adds 10× weekly usage; Team starts at $20/seat/month on annual billing.</p>
+              <p class="small muted">Upgrade in Claude settings or on claude.com/pricing. Upgrades take effect immediately; Anthropic generally does not refund partial periods, so start monthly if you're unsure.</p>
+
+          </div>
+
+          <div class="gstep"><h3>Download the app or open it on the web</h3>
+              <p>Claude Duet is a standalone app. Sign in with the same Claude account that holds your paid plan — there is no separate Duet login and no invite code.</p>
+              <ul class="check-list">
+                <li><strong>Web:</strong> go to <code>claude.ai/duet</code> in any desktop browser, including Windows.</li>
+                <li><strong>iPhone / iPad:</strong> App Store, requires iOS 26 or iPadOS 26 or later.</li>
+                <li><strong>Android:</strong> Google Play.</li>
+                <li><strong>Mac app:</strong> requires a Mac with <strong>Apple silicon</strong> (M1 or later) and <strong>macOS 26.5 or newer</strong>. Older or Intel Macs use the web version. Sign in with Google, email or SSO — Sign in with Apple isn't supported in the Mac app, and plans are purchased on the web, not in the app.</li>
+              </ul>
+
+          </div>
+
+          <div class="gstep"><h3>Connect email, calendar and the tools you actually use</h3>
+              <p>Duet is only as useful as the apps it can see. Connect Gmail, Google Calendar, Drive, Slack, QuickBooks, HubSpot, Docusign, Calendly or anything else from the 15,000+ connectors in the marketplace. For a site with no connector, Duet can work in its cloud browser instead.</p>
+              <p class="small muted">Know what you're granting. Connected apps give Duet context to read and draft; actions that send, pay, sign or delete should still require your approval. Start with email and calendar only, then add tools once you've watched how it behaves. On Mac, opt-in computer use stays off by default.</p>
+
+          </div>
+
+          <div class="gstep"><h3>Send your first task</h3>
+              <p>Good first tasks are small, repetitive and easy to verify. This one sets up a morning brief without letting Duet touch your inbox:</p>
+              <div class="prompt-box" id="prompt-box">
+                <button class="copy-btn" id="copy-prompt" type="button">Copy</button>
+                <div id="prompt-text">Every weekday at 7:30 AM, send me a short morning brief: 1) today's meetings with who and what preparation I need, 2) anything urgent in my inbox from the last 12 hours, 3) three open loops I said I'd follow up on. Keep it under 200 words. Don't send or reply to any emails — leave drafts for me to review.</div>
+              </div>
+              <p class="small muted">Once the brief is reliable, add one follow-up job or ask Duet to prepare a recurring weekly update in the Make tab. Start with one task, not ten.</p>
+
+          </div>
+
+          <div class="gstep"><h3>Set boundaries, then review what it did</h3>
+              <p>Duet runs while you're away, so decide up front how much freedom it gets. Approval requests cover sending messages, paying, signing documents and deleting things. You can add standing rules like "always ask me before booking anything over $50" or "never auto-send external emails".</p>
+              <ul class="check-list">
+                <li>Add tasks in the <strong>Tasks</strong> tab — shared to-dos need you to mark them complete.</li>
+                <li>Review drafts and outputs before they go out; Duet will make mistakes.</li>
+                <li>If morning briefs drain your weekly limit, turn off check-ins, the brief, or all proactive work in Duet settings.</li>
+                <li>Check the Usage page in Claude settings — Duet's usage is shared with Claude Chat and Claude Code, and updates may lag a few hours.</li>
+              </ul>
+
+        </div></div>
+
+        <section class="section" id="team" style="padding-left:0;padding-right:0;">
+          <div class="eyebrow">Team &amp; Enterprise admins</div>
+          <h2>How to turn Claude Duet on — or off — for your Team</h2>
+          <p>Anthropic is switching Claude Duet on for eligible Team organizations by default on <strong>December 17, 2026</strong>. Before that, or any time after, an owner can set it:</p>
+          <ol style="padding-left:22px;margin:12px 0 16px;display:grid;gap:8px;">
+            <li>Go to <strong>Organization settings</strong> and select <strong>Products</strong>.</li>
+            <li>Find <strong>Claude Duet</strong> and choose <strong>Enable now</strong> or <strong>Keep disabled</strong>.</li>
+            <li>Decide whether Duet may access members' own chats, projects, Claude Code sessions and Cowork tasks.</li>
+          </ol>
+          <div class="callout amber">
+            <h3>Not every Team organization is switched on automatically</h3>
+            <p class="small mb-0">Organizations that have turned off network egress or turned on trusted devices do not get Claude Duet automatically. Team admins can also allow usage credits for briefs and check-ins so they keep running after a weekly limit is reached.</p>
+          </div>
+          <p class="small muted mt-2">On Enterprise, Claude Duet is a private beta — an organization requests access through its Anthropic account team or sales.</p>
+        </section>
+
+        <section class="section" style="padding-left:0;padding-right:0;">
+          <div class="eyebrow">Mac extras</div>
+          <h2>What the Mac app adds</h2>
+          <div class="grid grid-2" style="margin-top:16px;">
+            <div class="card">
+              <h3>Voice calls</h3>
+              <p class="small mb-0">Press <strong>Control-Command-T</strong> to start a voice call that keeps listening for up to an hour while you use other apps. Claude may act on what it hears without you clicking Send — check standing rules first.</p>
+            </div>
+            <div class="card">
+              <h3>Calendar &amp; Reminders</h3>
+              <p class="small mb-0">Available in the US on Pro, Max and Ultra: Claude can read, add, change and delete Mac Calendar events and Reminders after you grant permission.</p>
+            </div>
+            <div class="card">
+              <h3>Opt-in computer use</h3>
+              <p class="small mb-0">Off by default in beta. It can see, click and type in apps you approve, and read — not change — files in folders you add. It needs Accessibility and Screen Recording permission.</p>
+            </div>
+            <div class="card">
+              <h3>One thing to know</h3>
+              <p class="small mb-0">If you want to control the Mac from another device, the Mac must be awake and unlocked with Duet running. Claude Duet can take screenshots even while the screen is locked — avoid leaving secrets on screen.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="limits" style="padding-left:0;padding-right:0;">
+          <div class="eyebrow">Usage limits</div>
+          <h2>How Claude Duet uses your quota</h2>
+          <ul class="check-list">
+            <li><strong>One shared pool.</strong> Duet draws from the same limits as Claude Chat, Claude Code and other Claude features — including the 5-hour limit and weekly limits.</li>
+            <li><strong>Proactive work counts weekly, not 5-hourly.</strong> The morning brief and check-ins count against your weekly limit.</li>
+            <li><strong>Big tasks cost more.</strong> Financial models, slide decks, Fable 5.2 and higher effort levels use more quota.</li>
+            <li><strong>When you hit the cap:</strong> briefs and check-ins pause until it resets. Routines continue only if usage credits are on. Limits are checked every few hours, not in real time.</li>
+            <li><strong>Research preview gift:</strong> Anthropic's bonus limit resets for the preview expired on December 15, 2026.</li>
+          </ul>
+        </section>
+
+        <section class="section" style="padding-left:0;padding-right:0;">
+          <div class="eyebrow">Know the edges</div>
+          <h2>What Claude Duet won't do</h2>
+          <div class="grid grid-2" style="margin-top:16px;">
+            <div class="card soft"><h3 style="font-size:1rem;">Money &amp; trading</h3><p class="small mb-0">It cannot trade securities or move money between accounts, even if you approve it. Personal Finance isn't available in Duet.</p></div>
+            <div class="card soft"><h3 style="font-size:1rem;">Calls &amp; texts</h3><p class="small mb-0">It doesn't make phone calls or send SMS — the Mac voice call is you talking to Claude, not Claude dialing out.</p></div>
+            <div class="card soft"><h3 style="font-size:1rem;">Other people's accounts</h3><p class="small mb-0">It won't access someone else's account. Browser logins can be handed to you to complete.</p></div>
+            <div class="card soft"><h3 style="font-size:1rem;">Perfect accuracy</h3><p class="small mb-0">It makes mistakes and can miss urgent things because usage is checked every few hours. Always review drafts and important outputs.</p></div>
+          </div>
+        </section>
+
+        <section class="section" style="padding-left:0;padding-right:0;">
+          <div class="eyebrow">Troubleshooting</div>
+          <h2>Claude Duet isn't working? Try this</h2>
+          <div class="table-wrap" style="margin-top:16px;">
+            <table>
+              <thead><tr><th>Problem</th><th>Try this</th></tr></thead>
+              <tbody>
+                <tr><td>Duet doesn't appear after signing in</td><td>Confirm you're on a paid plan billed in a supported country (not Free). Team members should ask an owner to enable it under Organization settings → Products. Update the app, or open claude.ai/duet on the web.</td></tr>
+                <tr><td>The morning brief or check-ins stopped</td><td>You may have hit your weekly limit. They resume when it resets. Routines keep running only if usage credits are on. You can turn proactive work off or on in Duet settings.</td></tr>
+                <tr><td>Mac app won't install or sign in</td><td>It needs Apple silicon and macOS 26.5+. Use the web on Intel or older Macs. Sign in with Google, email or SSO — if your account uses Sign in with Apple, use the email shown in Claude account settings.</td></tr>
+                <tr><td>A website isn't in the connector list</td><td>Ask Duet to use its cloud browser for that site. You may need to take over to complete login or checkout.</td></tr>
+                <tr><td>An action is waiting for approval</td><td>Open the approval request in Duet. Sending, paying, signing and deleting are designed to pause for your OK. You can add a standing rule for repeat actions.</td></tr>
+                <tr><td>A task seems ignored</td><td>Check the Tasks tab — shared to-dos may need you to mark them complete or give more context.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="section" style="padding-left:0;padding-right:0;">
+          <div class="eyebrow">Setup FAQ</div>
+          <h2>Claude Duet setup questions</h2>
+          <div class="faq">
+            <details open>
+              <summary>Does Claude Duet work on Windows?</summary>
+              <div class="faq-a"><p>Yes, through the web at <code>claude.ai/duet</code>. Anthropic offers dedicated apps for iPhone, Android and Mac, but no native Windows app as of December 16, 2026.</p></div>
+            </details>
+            <details>
+              <summary>Does Claude Duet work with my phone turned off?</summary>
+              <div class="faq-a"><p>Yes. Duet runs on a cloud computer with its own browser, so it keeps working after you close your laptop or turn off your phone. Only features that reach into your Mac's apps or folders need the Mac app awake and unlocked.</p></div>
+            </details>
+            <details>
+              <summary>Do I need an invite code?</summary>
+              <div class="faq-a"><p>No. The waitlist was lifted on December 10, 2026 and there are no invite codes. Ignore any email or DM offering "Duet invites" — they are likely phishing.</p></div>
+            </details>
+            <details>
+              <summary>How do I cancel or downgrade later?</summary>
+              <div class="faq-a"><p>Manage your plan in Claude settings. Cancelling stops future renewals and your plan stays active until the end of the period you paid for. Anthropic generally does not refund partial periods except where required by law, so avoid annual billing if you're unsure.</p></div>
+            </details>
+          </div>
+        </section>
+
+      </div>
+
+      <aside>
+        <div class="side-box">
+          <h3>On this page</h3>
+          <ul>
+            <li><a href="#main">Six setup steps</a></li>
+            <li><a href="#team">Team admin setup</a></li>
+            <li><a href="#limits">Usage limits</a></li>
+            <li><a href="countries.html">Country checker</a></li>
+            <li><a href="pricing.html">Cost calculator</a></li>
+          </ul>
+          <div class="side-cta">
+            <h3>Before you start</h3>
+            <p class="small">You'll need a paid Claude plan and a supported billing country.</p>
+            <a class="btn btn-secondary btn-sm" style="width:100%;justify-content:center;" href="countries.html">Check my country</a>
+            <a class="btn btn-secondary btn-sm" style="width:100%;justify-content:center;margin-top:8px;" href="pricing.html">Compare plan costs</a>
+          </div>
+          <div class="side-cta">
+            <h3>Official help</h3>
+            <p class="small">Anthropic's own guide is the final word on setup.</p>
+            <a class="btn btn-secondary btn-sm" style="width:100%;justify-content:center;" href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Get started with Claude Duet ↗</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Not sure if it's worth $20/month?</h2>
+        <p>Compare Duet with Dots, Muse and Grok Bot — or calculate the real yearly cost first.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" style="background:#fff;color:#1249bd;box-shadow:none;" href="pricing.html">Open cost calculator</a>
+        <a class="btn btn-ghost-light" href="compare.html">Compare agents</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./" aria-label="DuetKit home">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#fg)"/><circle cx="25" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="39" cy="32" r="12" fill="none" stroke="#0B2B6B" stroke-width="5"/></svg>
+          DuetKit <small>Unofficial</small>
+        </a>
+        <p class="mt-2">Free, independent tools and plain-English guides for Claude Duet — the always-on work agent from Anthropic.</p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="countries.html">Country availability</a></li>
+          <li><a href="pricing.html">Cost calculator</a></li>
+          <li><a href="compare.html">Agent comparison</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul>
+          <li><a href="guide.html">Setup guide</a></li>
+          <li><a href="guide.html#team">Team plan switch</a></li>
+          <li><a href="guide.html#limits">Usage limits</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official sources</h4>
+        <ul>
+          <li><a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Anthropic help center</a></li>
+          <li><a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude pricing</a></li>
+          <li><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener">Dec 10 launch note</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DuetKit. Independent fan-made resource.</span>
+      <span>Last updated December 16, 2026</span>
+    </div>
+    <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About, privacy &amp; sources</a>.</p>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script>
+(function () {
+  var btn = document.getElementById("copy-prompt");
+  var text = document.getElementById("prompt-text");
+  if (!btn || !text) return;
+  btn.addEventListener("click", function () {
+    var value = text.textContent.trim();
+    function done(ok) {
+      btn.textContent = ok ? "Copied" : "Select & copy";
+      if (!ok) {
+        var range = document.createRange();
+        range.selectNodeContents(text);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      }
+      setTimeout(function () { btn.textContent = "Copy"; }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).then(function () { done(true); }, function () { done(false); });
+    } else {
+      done(false);
+    }
+  });
+})();
+</script>
+</body>
+</html>
+
