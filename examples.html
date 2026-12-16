@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Duet Examples: 8 Practical Workflows to Try First (2026)</title>
+<meta name="description" content="Documentation-based Claude Duet examples: morning briefs, inbox triage, quiet-thread follow-ups, meeting prep, document drafting and more — with sample first prompts and approval notes.">
+<link rel="canonical" href="https://duetkit.is-an.ai/examples.html">
+<meta name="theme-color" content="#1558e0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DuetKit">
+<meta property="og:title" content="Claude Duet Examples: 8 Practical Workflows to Try First (2026)">
+<meta property="og:description" content="Practical Claude Duet workflows for email, calendar, follow-ups and document prep — clearly labeled as documentation-based examples, not hands-on tests.">
+<meta property="og:url" content="https://duetkit.is-an.ai/examples.html">
+<meta property="og:image" content="https://duetkit.is-an.ai/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is a good first Claude Duet task?", "acceptedAnswer": {"@type": "Answer", "text": "Start with a morning brief based on your connected email and calendar, or a draft reply you can review. Keep the first request small and avoid granting apps you do not need."}},
+    {"@type": "Question", "name": "Does Claude Duet send emails on its own?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic says Claude Duet is designed to ask before sending messages, paying, signing or deleting. In practice, treat it as a drafting and review assistant first and check every outbound action."}},
+    {"@type": "Question", "name": "What can Claude Duet create in its cloud computer?", "acceptedAnswer": {"@type": "Answer", "text": "According to Anthropic, Claude Duet's cloud computer has a browser and can produce documents, decks, dashboards and prototypes, so work can continue after you close your laptop."}},
+    {"@type": "Question", "name": "Are these Claude Duet examples tested?", "acceptedAnswer": {"@type": "Answer", "text": "No. These are documentation-based examples built from Anthropic's published descriptions of Claude Duet. Results depend on your connected apps, plan and usage limits."}}
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CVE8RLJ3WK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CVE8RLJ3WK');
+  gtag('config', 'AW-18638722195');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="./" aria-label="DuetKit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#0B2B6B"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#bg)"/><circle cx="25" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="39" cy="32" r="12" fill="none" stroke="#7DD3FC" stroke-width="5"/></svg>
+      DuetKit <small>Unofficial</small>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="countries.html">Countries</a></li>
+        <li><a href="pricing.html">Cost calculator</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="guide.html">Setup guide</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="countries.html">Countries</a>
+    <a href="pricing.html">Cost calculator</a>
+    <a href="compare.html">Compare agents</a>
+    <a href="guide.html">Setup guide</a>
+    <a href="about.html">About &amp; sources</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-head">
+  <div class="container">
+    <div class="breadcrumb"><a href="./">Home</a> / <a href="guides.html">Guides</a> / Examples</div>
+    <div class="eyebrow">Claude Duet workflows</div>
+    <h1>Claude Duet examples: 8 practical workflows to try first</h1>
+    <p class="lead">Claude Duet is designed to work before you ask. These eight workflows show what that looks like in practice, with a simple first prompt and the approval boundary to watch.</p>
+    <div class="page-meta">
+      <span class="pill pill-blue">Documentation-based examples</span>
+      <span>Not a hands-on test · Checked December 16, 2026</span>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" style="padding-top:28px;">
+  <div class="container">
+    <div class="callout amber">
+      <p class="mb-0"><strong>How to read this page:</strong> these are illustrative workflows based on Anthropic's published description of Claude Duet — morning briefs, background check-ins and a cloud computer — not results from our own hands-on test. Actual output depends on your connected apps, plan and usage limits. <a href="about.html">How we source pages →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Before you start</div>
+        <h2>The three rules that make examples work</h2>
+      </div>
+      <p class="muted">Keep the first setup small. You can add apps later.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card soft">
+        <h3>Connect less first</h3>
+        <p class="small mb-0">Start with email and calendar, or just one sandbox account. Add Drive or Slack only once you know what Duet does with it. <a href="download.html">Connector setup →</a></p>
+      </div>
+      <div class="card soft">
+        <h3>Ask for drafts, not sends</h3>
+        <p class="small mb-0">Phrase early tasks as “draft”, “summarize” or “prepare”. Anthropic says Duet is designed to ask before sending, paying, signing or deleting — keep that approval step.</p>
+      </div>
+      <div class="card soft">
+        <h3>Watch the weekly pool</h3>
+        <p class="small mb-0">Background briefs and check-ins count toward your plan's weekly usage limit. Bigger jobs use more, so start with a small morning brief. <a href="pricing.html">Cost calculator →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Inbox &amp; calendar</div>
+        <h2>Workflows that use Duet's proactive side</h2>
+      </div>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>1. A morning brief you can read in 2 minutes</h3>
+        <p class="small"><strong>Connect:</strong> Gmail + Google Calendar. <strong>Sample first prompt:</strong> “Every weekday at 8:00, send me a short brief: three emails that need a decision, today's meetings, and one thing I may be forgetting. Link back to each item.”</p>
+        <p class="small muted mb-0">Watch for: briefs count toward your weekly usage limit; trim frequency if it feels noisy.</p>
+      </div>
+      <div class="card">
+        <h3>2. Inbox triage with draft replies only</h3>
+        <p class="small"><strong>Connect:</strong> Gmail. <strong>Sample first prompt:</strong> “Flag client emails from today that need a reply. Draft a 3-sentence response for each and leave them as drafts. Do not send anything.”</p>
+        <p class="small muted mb-0">Watch for: review tone, facts and recipients before sending; give it only a mailbox you are comfortable using.</p>
+      </div>
+      <div class="card">
+        <h3>3. Follow up on quiet threads</h3>
+        <p class="small"><strong>Connect:</strong> Gmail or Slack. <strong>Sample first prompt:</strong> “Each afternoon, check for conversations I replied to that have had no response for two days. List them and suggest one short follow-up message per thread — drafts only.”</p>
+        <p class="small muted mb-0">Watch for: false positives from automated emails; adjust the definition of “quiet”.</p>
+      </div>
+      <div class="card">
+        <h3>4. Meeting prep from calendar + recent email</h3>
+        <p class="small"><strong>Connect:</strong> Google Calendar + Gmail. <strong>Sample first prompt:</strong> “Before tomorrow's external meetings, give me a one-page prep: who is attending, the last email thread with each person, and three questions I should ask.”</p>
+        <p class="small muted mb-0">Watch for: stale context; confirm names and attachments yourself.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Cloud computer</div>
+        <h2>Workflows that leave a deliverable</h2>
+      </div>
+      <p class="muted">Anthropic says Duet's cloud computer has a browser and can produce documents, decks, dashboards and prototypes.</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>5. Turn a long email thread into a one-page brief</h3>
+        <p class="small"><strong>Connect:</strong> Gmail only. <strong>Sample first prompt:</strong> “Read the thread called ‘Q1 renewal’ and produce a one-page decision brief: what was agreed, open questions, dates and owners. Put it in a new doc and link it here — don't reply to the thread.”</p>
+        <p class="small muted mb-0">Good for: recovering context after a busy week.</p>
+      </div>
+      <div class="card">
+        <h3>6. A first-pass deck from connected notes</h3>
+        <p class="small"><strong>Connect:</strong> Google Drive. <strong>Sample first prompt:</strong> “Using the three project notes in the ‘Launch’ folder, build a 6-slide update deck: goal, progress, blockers, next steps. Mark every unknown as TBD instead of guessing.”</p>
+        <p class="small muted mb-0">Good for: a rough outline you will edit, not a finished client deck.</p>
+      </div>
+      <div class="card">
+        <h3>7. Weekly status dashboard from a sheet</h3>
+        <p class="small"><strong>Connect:</strong> Google Drive / Sheets. <strong>Sample first prompt:</strong> “Build a simple one-page dashboard from the ‘Weekly metrics’ sheet: this week vs last week, biggest movers, and three questions the numbers raise. Note the source file and date.”</p>
+        <p class="small muted mb-0">Good for: catching changes before a team review.</p>
+      </div>
+      <div class="card">
+        <h3>8. Research a short list and leave the sources</h3>
+        <p class="small"><strong>Connect:</strong> none required beyond web access. <strong>Sample first prompt:</strong> “Compare three competitors in the attached brief and return a one-page table with pricing, positioning and one source link per row. Do not sign up for anything or fill in forms.”</p>
+        <p class="small muted mb-0">Good for: an early draft; verify every link before using it externally.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Guardrails</div>
+        <h2>What to check before letting a workflow run</h2>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Boundary</th><th>What Anthropic says</th><th>What you should do</th></tr></thead>
+        <tbody>
+          <tr><td>Outbound messages</td><td>Duet is designed to ask before sending messages.</td><td>Keep “draft only” in early prompts; review recipients and tone.</td></tr>
+          <tr><td>Money and signatures</td><td>Asks before paying, signing or deleting; never trades securities or moves money between accounts.</td><td>Do not connect payment or banking apps for experiments.</td></tr>
+          <tr><td>Connected apps</td><td>Uses connectors already connected in Claude; you can disconnect apps in Claude settings.</td><td>Start with one mailbox or calendar; remove apps you do not use.</td></tr>
+          <tr><td>Team plans</td><td>Owners enable Duet; some network or trusted-device settings block default activation.</td><td>Read the <a href="team.html">Team rollout checklist</a> before enabling for a whole workspace.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted mt-2">Read the full <a href="safety.html">safety and permissions guide</a> or <a href="troubleshoot.html">troubleshooting checklist</a> if Duet is not appearing.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Quick answers</div>
+        <h2>Claude Duet examples FAQ</h2>
+      </div>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>What is the safest first workflow?</summary>
+        <div class="faq-a"><p>A morning brief from email and calendar, or a “draft only” inbox summary. Both show the value of a proactive agent without giving it permission to send or change anything.</p></div>
+      </details>
+      <details>
+        <summary>Can Claude Duet write documents and decks?</summary>
+        <div class="faq-a"><p>Anthropic says its cloud computer can produce documents, decks, dashboards and prototypes. Treat the first draft as a starting point and check facts, numbers and sources.</p></div>
+      </details>
+      <details>
+        <summary>Do these examples work on the Claude Free plan?</summary>
+        <div class="faq-a"><p>No. Claude Duet requires a paid Pro, Max, Ultra or Team plan in a supported billing country. <a href="free.html">See plan rules →</a></p></div>
+      </details>
+      <details>
+        <summary>Where can I set up a workflow step by step?</summary>
+        <div class="faq-a"><p>Use the <a href="guide.html">setup guide</a> for the six-step setup, then check <a href="app.html">which app or web route</a> to use on your device.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Ready to try one workflow?</h2>
+        <p>First confirm your country and plan, then connect one app and ask for a draft.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" style="background:#fff;color:#1249bd;box-shadow:none;" href="countries.html">Check country</a>
+        <a class="btn btn-ghost-light" href="guide.html">Open setup guide</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./" aria-label="DuetKit home">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#fg)"/><circle cx="25" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="39" cy="32" r="12" fill="none" stroke="#0B2B6B" stroke-width="5"/></svg>
+          DuetKit <small>Unofficial</small>
+        </a>
+        <p class="mt-2">Free, independent tools and plain-English guides for Claude Duet — the always-on work agent from Anthropic.</p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="countries.html">Country availability</a></li>
+          <li><a href="pricing.html">Cost calculator</a></li>
+          <li><a href="compare.html">Agent comparison</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul>
+          <li><a href="guides.html">All guides</a></li>
+          <li><a href="what-is-claude-duet.html">What is Claude Duet?</a></li>
+          <li><a href="app.html">Claude Duet app</a></li>
+          <li><a href="download.html">Download &amp; login</a></li>
+          <li><a href="vs-cowork.html">Duet vs Cowork</a></li>
+          <li><a href="examples.html">Examples</a></li>
+          <li><a href="safety.html">Safety &amp; permissions</a></li>
+          <li><a href="review.html">Review</a></li>
+          <li><a href="guide.html">Setup guide</a></li>
+          <li><a href="team.html">Team plan rollout</a></li>
+          <li><a href="waitlist.html">Waitlist lifted</a></li>
+          <li><a href="free.html">Is Claude Duet free?</a></li>
+          <li><a href="troubleshoot.html">Troubleshooting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official sources</h4>
+        <ul>
+          <li><a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Anthropic help center</a></li>
+          <li><a href="https://claude.com/product/claude-duet" target="_blank" rel="noopener">Claude Duet product page</a></li>
+          <li><a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude pricing</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DuetKit. Independent fan-made resource.</span>
+      <span>Last updated December 16, 2026</span>
+    </div>
+    <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a>.</p>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
