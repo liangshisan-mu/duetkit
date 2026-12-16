@@ -18,6 +18,8 @@
 - [Cost calculator](https://duetkit.is-an.ai/pricing.html): Pro, Max, Ultra and Team cost estimates
 - [Compare](https://duetkit.is-an.ai/compare.html): Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot
 - [Setup guide](https://duetkit.is-an.ai/guide.html): six steps, first-task prompt, Team admin setup and troubleshooting
+- [What is Claude Duet?](https://duetkit.is-an.ai/what-is-claude-duet.html): plain-English explanation, how it works and costs
+- [Claude Duet app](https://duetkit.is-an.ai/app.html): official iPhone, Android, Mac and web routes; no separate Windows app is listed
 - [Download & login](https://duetkit.is-an.ai/download.html): official iPhone, Android, Mac and web routes; no separate Windows app is listed
 - [Claude Duet vs Claude Cowork](https://duetkit.is-an.ai/vs-cowork.html): proactive app monitoring vs task-based deliverables and local files
 - [Claude Duet review](https://duetkit.is-an.ai/review.html): documentation-based review, limits, and who should pay for Pro
