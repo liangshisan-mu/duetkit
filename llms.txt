@@ -1,6 +1,6 @@
 # DuetKit — Claude Duet tools and guide (unofficial)
 
-> Free, independent tools and plain-English guides for Claude Duet, Anthropic's always-on work agent: country availability, cost calculator, agent comparison and setup guide. Not affiliated with Anthropic. Last updated December 16, 2026.
+> Free, independent tools and plain-English guides for Claude Duet, Anthropic's always-on work agent: country availability, cost calculator, agent comparison, setup guide, free-plan rules and troubleshooting. Not affiliated with Anthropic. Last updated December 16, 2026.
 
 ## Key facts
 
@@ -18,6 +18,8 @@
 - [Cost calculator](https://duetkit.is-an.ai/pricing.html): Pro, Max, Ultra and Team cost estimates
 - [Compare](https://duetkit.is-an.ai/compare.html): Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot
 - [Setup guide](https://duetkit.is-an.ai/guide.html): six steps, first-task prompt, Team admin setup and troubleshooting
+- [Is Claude Duet free?](https://duetkit.is-an.ai/free.html): Free-plan rules and the cheapest legitimate route
+- [Troubleshooting](https://duetkit.is-an.ai/troubleshoot.html): seven checks when Claude Duet is not showing up
 - [About](https://duetkit.is-an.ai/about.html): privacy, disclaimer and sources
 
 ## Official sources
