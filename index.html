@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuetKit — Claude Duet Country Checker & Cost Calculator</title>
+<meta name="description" content="Free, independent tools for Claude Duet: check if it works in your country, calculate the real monthly cost, and compare it with OpenAI Dots, Meta Muse and Grok Bot.">
+<link rel="canonical" href="https://liangshisan-mu.github.io/duetkit/">
+<meta name="theme-color" content="#1558e0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DuetKit">
+<meta property="og:title" content="DuetKit — Claude Duet Country Checker & Cost Calculator">
+<meta property="og:description" content="Check Claude Duet availability in 153 countries, calculate what it really costs, and see how it compares with the new always-on AI agents.">
+<meta property="og:url" content="https://liangshisan-mu.github.io/duetkit/">
+<meta property="og:image" content="https://liangshisan-mu.github.io/duetkit/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "DuetKit",
+  "url": "https://liangshisan-mu.github.io/duetkit/",
+  "description": "Independent tools and plain-English guides for Claude Duet.",
+  "inLanguage": "en"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Is Claude Duet free?", "acceptedAnswer": {"@type": "Answer", "text": "No. Claude Duet has no separate fee, but it requires a paid Claude Pro ($20/month or $17/month billed annually), Max ($100/month), Ultra ($200/month) or Team plan. It is not included on the Free plan."}},
+    {"@type": "Question", "name": "Which countries can use Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "As of December 16, 2026, Claude Duet is available in 153 countries, including the US, Canada, Australia, India, Japan, Singapore and most of Europe's neighbors. It is not yet available for plans billed in the UK, Switzerland or the EEA. Eligibility depends on the billing country of your paid plan."}},
+    {"@type": "Question", "name": "When did Claude Duet launch?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Duet opened as a waitlisted research preview on October 21, 2026. Anthropic lifted the waitlist and made it generally available on December 10, 2026. Team plans get it switched on by default on December 17, 2026 unless an owner opts out."}},
+    {"@type": "Question", "name": "What is the cheapest way to get Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "The cheapest individual route is Claude Pro at $20 per month, or about $17 per month if billed annually ($200 up front). If you are on a Team plan, Duet is included with both Standard and Premium seats."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announce">
+  <div class="container">
+    <span><b>Updated Dec 16, 2026:</b> Team plans get Claude Duet by default on Dec 17 — see how to enable or opt out.</span>
+    <a href="guide.html#team">Team setup guide →</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="./" aria-label="DuetKit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#0B2B6B"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#bg)"/><circle cx="25" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="39" cy="32" r="12" fill="none" stroke="#7DD3FC" stroke-width="5"/></svg>
+      DuetKit <small>Unofficial</small>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="countries.html">Countries</a></li>
+        <li><a href="pricing.html">Cost calculator</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="guide.html">Setup guide</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="countries.html">Countries</a>
+    <a href="pricing.html">Cost calculator</a>
+    <a href="compare.html">Compare agents</a>
+    <a href="guide.html">Setup guide</a>
+    <a href="about.html">About &amp; sources</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <div class="eyebrow">Claude Duet, explained with tools</div>
+      <h1>Is Claude Duet available where you are — and what will it really cost?</h1>
+      <p class="lead">Claude Duet is Anthropic's new always-on work agent. It is included with paid Claude plans in 153 countries, but not on Free — and not yet in the UK, Switzerland or the EEA. Check both questions in seconds, free and without signing up.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#quick-check">Check your country</a>
+        <a class="btn btn-secondary" href="pricing.html">Calculate the real cost →</a>
+      </div>
+      <ul class="hero-points">
+        <li>Free, no sign-up</li>
+        <li>Runs in your browser</li>
+        <li>Checked against official docs on Dec 16, 2026</li>
+      </ul>
+    </div>
+
+    <aside class="hero-panel" id="quick-check" aria-labelledby="quick-title">
+      <div class="pill pill-blue pill-dot" style="margin-bottom:10px;">Instant country check</div>
+      <h3 id="quick-title">Can I use Claude Duet here?</h3>
+      <p class="small muted" style="margin-bottom:10px;">Type a country or pick one below. We check it against Anthropic's official 153-country list.</p>
+      <div class="quick-search">
+        <label class="sr-only" for="hero-country" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Country name</label>
+        <input id="hero-country" type="search" autocomplete="off" placeholder="e.g. United States, UK, India…">
+      </div>
+      <div class="chips" aria-label="Quick picks">
+        <button class="chip" type="button" data-country="US">United States</button>
+        <button class="chip" type="button" data-country="GB">UK</button>
+        <button class="chip" type="button" data-country="DE">Germany</button>
+        <button class="chip" type="button" data-country="IN">India</button>
+        <button class="chip" type="button" data-country="CA">Canada</button>
+        <button class="chip" type="button" data-country="AU">Australia</button>
+      </div>
+      <div class="quick-result" id="quick-result" aria-live="polite">
+        <div class="qr-title">Pick a country to check</div>
+        <div class="qr-note">Official list: 153 supported countries. Not yet: UK, Switzerland and the EEA.</div>
+      </div>
+      <p class="tiny" style="margin:12px 0 0;"><a href="countries.html">See all 249 countries and regions →</a></p>
+    </aside>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="stat-row">
+      <div class="stat"><div class="n">153</div><div class="l">countries where Claude Duet is available — eligibility follows your paid plan's billing country.</div></div>
+      <div class="stat"><div class="n">32</div><div class="l">countries not yet supported: the 30 EEA countries, the UK and Switzerland. No date announced.</div></div>
+      <div class="stat"><div class="n">$20<span style="font-size:1rem;font-weight:700;color:var(--muted);">/mo</span></div><div class="l">cheapest way in: Claude Pro. It drops to $17/mo if billed annually ($200 up front). Free plan isn't eligible.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Pick your next step</div>
+        <h2>Two questions, answered in seconds.</h2>
+      </div>
+      <p class="muted">Every tool is free, works without an account, and runs locally in your browser. No email wall, no upsell.</p>
+    </div>
+    <div class="grid grid-3">
+      <a class="card" href="countries.html">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+        <h3>Country availability checker</h3>
+        <p class="small muted">Search 249 countries and regions. See who's in, who's waiting, and why your billing country matters more than your location.</p>
+        <span class="card-link">Check your country</span>
+      </a>
+      <a class="card" href="pricing.html">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg></div>
+        <h3>Claude Duet cost calculator</h3>
+        <p class="small muted">Compare Pro, Max, Ultra and Team — monthly vs annual, 2 to 150 seats, Standard vs Premium. No invented fees or hidden fine print.</p>
+        <span class="card-link">Open the calculator</span>
+      </a>
+      <a class="card" href="compare.html">
+        <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 4v16M16 4v16M4 8h4M16 8h4M4 16h4M16 16h4"/></svg></div>
+        <h3>Duet vs Dots, Muse &amp; Grok Bot</h3>
+        <p class="small muted">Four always-on agents launched within weeks of each other. Compare price, regions, platforms and where each one actually fits.</p>
+        <span class="card-link">See the comparison</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">30-second primer</div>
+        <h2>What Claude Duet actually is</h2>
+      </div>
+      <p class="muted">If you have used Claude Chat, Duet is the opposite direction: it messages you first.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card soft">
+        <h3>It works before you ask</h3>
+        <p class="small">Each morning it sends a brief based on your email and calendar. Through the day it checks connected apps every few hours, follows up on quiet threads, and flags what needs you.</p>
+      </div>
+      <div class="card soft">
+        <h3>It has its own cloud computer</h3>
+        <p class="small">Duet runs in a virtual machine with its own browser, so work continues after you close your laptop. It can produce docs, decks, dashboards and prototypes.</p>
+      </div>
+      <div class="card soft">
+        <h3>It asks before big actions</h3>
+        <p class="small">It can read and draft on its own, but is designed to wait for approval before sending messages, paying, signing or deleting. It never trades securities or moves money between accounts.</p>
+      </div>
+    </div>
+    <div class="callout amber mt-3">
+      <h3>The catch: "included" is not "free to use"</h3>
+      <p class="small mb-0">Duet spends the same usage pool as Claude Chat and Claude Code. Background briefs and check-ins count toward your <strong>weekly</strong> limit (not the 5-hour limit). Bigger jobs use more. If you hit the limit, the brief and check-ins pause — routines keep running only if usage credits are on.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">New agent landscape · Dec 2026</div>
+        <h2>Four always-on agents. One is not always the right fit.</h2>
+      </div>
+      <p class="muted">All four can use a cloud computer and ask before consequential actions. Pricing and country lists differ a lot.</p>
+    </div>
+    <div class="vs-grid">
+      <div class="vs-card featured">
+        <div class="vs-tag">Claude ecosystem</div>
+        <h3>Claude Duet</h3>
+        <div class="vs-price">$20/mo</div>
+        <p>Included with Claude Pro, Max, Ultra and Team.</p>
+        <ul>
+          <li>153 countries; not UK, EEA or Switzerland</li>
+          <li>iOS, Android, Mac, web</li>
+          <li>Best for inbox, calendar and work admin</li>
+        </ul>
+      </div>
+      <div class="vs-card">
+        <div class="vs-tag">ChatGPT ecosystem</div>
+        <h3>OpenAI Dots</h3>
+        <div class="vs-price">$20/mo</div>
+        <p>Included with ChatGPT Plus (also Pro and Business).</p>
+        <ul>
+          <li>Reached UK, EEA and Switzerland on Dec 2</li>
+          <li>Slack, Teams, Codex and specialist dots</li>
+          <li>Best for teams and builders already on ChatGPT</li>
+        </ul>
+      </div>
+      <div class="vs-card">
+        <div class="vs-tag">Meta ecosystem</div>
+        <h3>Meta Muse</h3>
+        <div class="vs-price">Free start</div>
+        <p>Free for most use; paid plans for more usage.</p>
+        <ul>
+          <li>Live in US, Canada, Japan, Singapore, Australia, UK</li>
+          <li>Personal errands, shopping and bookings</li>
+          <li>Best for everyday life tasks</li>
+        </ul>
+      </div>
+      <div class="vs-card">
+        <div class="vs-tag">X / xAI ecosystem</div>
+        <h3>Grok Bot</h3>
+        <div class="vs-price">X Premium+</div>
+        <p>Or SuperGrok.</p>
+        <ul>
+          <li>Global rollout</li>
+          <li>Uses a weekly usage pool</li>
+          <li>Best if you already live in X Premium</li>
+        </ul>
+      </div>
+    </div>
+    <p class="small muted mt-2">Rival details checked against vendor pages and Fello AI's Dec 13 comparison; see the <a href="compare.html">full comparison and sources</a>. Prices exclude tax.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Quick answers</div>
+        <h2>Claude Duet FAQ</h2>
+      </div>
+      <p class="muted">The four questions most people ask before signing up.</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Is Claude Duet free?</summary>
+        <div class="faq-a"><p>No. There is no separate Claude Duet subscription, but it requires a paid Claude plan: Pro ($20/month, or $17/month billed annually at $200 up front), Max ($100/month), Ultra ($200/month) or Team. It is <strong>not included on the Claude Free plan</strong>. Having a paid plan also doesn't make Duet "unlimited" — it uses your plan's shared usage limits.</p></div>
+      </details>
+      <details>
+        <summary>Which countries can use Claude Duet?</summary>
+        <div class="faq-a"><p>As of December 16, 2026, <strong>153 countries</strong> are supported, including the US, Canada, Australia, India, Japan, Singapore, Brazil and most of the world. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported; Anthropic says it is working on those regions but has not given a date. <a href="countries.html">Search your country →</a></p></div>
+      </details>
+      <details>
+        <summary>Does it depend on where I am or where I'm billed?</summary>
+        <div class="faq-a"><p>Anthropic says eligibility depends on the <strong>country your paid plan is billed in</strong>, not where you happen to be standing. If your plan is billed in the UK, Switzerland or the EEA, Duet is not available to you yet. We don't provide advice on circumventing regional availability.</p></div>
+      </details>
+      <details>
+        <summary>When did Claude Duet launch — and what changes on Dec 17?</summary>
+        <div class="faq-a"><p>Claude Duet opened as a waitlisted research preview on October 21, 2026. On December 10, 2026, Anthropic lifted the waitlist and made it generally available in 153 countries for Pro, Max, Ultra and Team plans. <strong>Team plans get Duet switched on by default on December 17, 2026</strong> unless an owner chooses "Keep disabled".</p></div>
+      </details>
+      <details>
+        <summary>What's the cheapest way to try it?</summary>
+        <div class="faq-a"><p>If you're an individual, Claude Pro is the cheapest route: $20/month, or $17/month if you pay $200 for a year up front. If you only need it for a short project, monthly Pro is cheaper than committing to a year. <a href="pricing.html">Run the cost calculator →</a></p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Ready to see if your country made the list?</h2>
+        <p>Search 249 countries and regions against Anthropic's official 153-country list. It takes one second and nothing is stored.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" style="background:#fff;color:#1249bd;box-shadow:none;" href="countries.html">Open country checker</a>
+        <a class="btn btn-ghost-light" href="guide.html">Read the setup guide</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./" aria-label="DuetKit home">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#fg)"/><circle cx="25" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="39" cy="32" r="12" fill="none" stroke="#0B2B6B" stroke-width="5"/></svg>
+          DuetKit <small>Unofficial</small>
+        </a>
+        <p class="mt-2">Free, independent tools and plain-English guides for Claude Duet — the always-on work agent from Anthropic.</p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="countries.html">Country availability</a></li>
+          <li><a href="pricing.html">Cost calculator</a></li>
+          <li><a href="compare.html">Agent comparison</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul>
+          <li><a href="guide.html">Setup guide</a></li>
+          <li><a href="guide.html#team">Team plan switch</a></li>
+          <li><a href="guide.html#limits">Usage limits</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official sources</h4>
+        <ul>
+          <li><a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Anthropic help center</a></li>
+          <li><a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude pricing</a></li>
+          <li><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener">Dec 10 launch note</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DuetKit. Independent fan-made resource.</span>
+      <span>Last updated December 16, 2026</span>
+    </div>
+    <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About, privacy &amp; sources</a>.</p>
+  </div>
+</footer>
+
+<script src="assets/countries.js"></script>
+<script src="assets/main.js"></script>
+<script>
+(function () {
+  var input = document.getElementById("hero-country");
+  var result = document.getElementById("quick-result");
+  if (!input || !result || !window.DuetKit) return;
+  var K = window.DuetKit;
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function show(c) {
+    if (!c) {
+      result.className = "quick-result";
+      result.innerHTML = '<div class="qr-title">No match found</div><div class="qr-note">Try the full country name, or <a href="countries.html">browse all 249 countries</a>.</div>';
+      return;
+    }
+    result.className = "quick-result " + c.status;
+    var pillClass = c.status === "available" ? "pill-green" : (c.status === "excluded" ? "pill-amber" : "pill-gray");
+    var label = K.statusLabel(c.status);
+    var title, note;
+    if (c.status === "available") {
+      title = "Yes — Claude Duet is available in " + c.name;
+      note = "Included with paid Claude Pro, Max, Ultra and Team plans billed in " + c.name + ". No waitlist since Dec 10, 2026.";
+      if (c.code === "UA") note = "Available, except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions.";
+    } else if (c.status === "excluded") {
+      title = "Not yet available in " + c.name;
+      note = "Anthropic lists this country in the EEA, UK or Switzerland and says it is working to bring Claude Duet there. No date has been announced.";
+    } else {
+      title = c.name + " is not on the official list";
+      note = "Anthropic's 153-country list does not include this location. Check the official help center for updates.";
+    }
+    result.innerHTML =
+      '<div class="qr-title">' + escapeHtml(title) + ' <span class="pill ' + pillClass + ' pill-dot">' + label + '</span></div>' +
+      '<div class="qr-note">' + escapeHtml(note) + '</div>';
+  }
+
+  function update() {
+    var q = input.value.trim();
+    if (!q) {
+      result.className = "quick-result";
+      result.innerHTML = '<div class="qr-title">Pick a country to check</div><div class="qr-note">Official list: 153 supported countries. Not yet: UK, Switzerland and the EEA.</div>';
+      return;
+    }
+    var matches = K.matchCountries(q);
+    show(matches[0] || null);
+  }
+
+  input.addEventListener("input", update);
+  document.querySelectorAll(".chip[data-country]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var c = K.byCode(btn.getAttribute("data-country"));
+      if (c) input.value = c.name;
+      show(c);
+      input.focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>
