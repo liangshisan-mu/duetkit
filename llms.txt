@@ -1,0 +1,27 @@
+# DuetKit — Claude Duet tools and guide (unofficial)
+
+> Free, independent tools and plain-English guides for Claude Duet, Anthropic's always-on work agent: country availability, cost calculator, agent comparison and setup guide. Not affiliated with Anthropic. Last updated December 16, 2026.
+
+## Key facts
+
+- Claude Duet is available in 153 countries for paid Claude Pro, Max, Ultra and Team plans. Not available on the Free plan.
+- Not yet available for paid plans billed in the UK, Switzerland or the EEA (27 EU countries plus Iceland, Liechtenstein and Norway).
+- Claude Pro costs $20/month, or $17/month equivalent with annual billing ($200 up front). Max is $100/month; Ultra is $200/month; Team Standard is $25/seat/month monthly ($20 annual); Team Premium is $125/seat/month monthly ($100 annual). Team plans require 2–150 seats.
+- Claude Duet opened a waitlist-free general launch on December 10, 2026. Team plans get Duet enabled by default on December 17, 2026 unless an owner opts out.
+- Claude Duet shares the same usage pool as Claude Chat and Claude Code. Background briefs and check-ins count toward the weekly limit, not the 5-hour limit.
+- Rivals: OpenAI Dots ($20/month via ChatGPT Plus; available in UK/EEA/Switzerland since Dec 2), Meta Muse (free tier; limited countries), Grok Bot ($30/month via X Subscription Premium), Google Gemini Agent (global rollout announced Dec 9; pricing unverified).
+
+## Pages
+
+- [Home](https://liangshisan-mu.github.io/duetkit/): overview and instant country check
+- [Countries](https://liangshisan-mu.github.io/duetkit/countries.html): searchable list of 249 countries and regions
+- [Cost calculator](https://liangshisan-mu.github.io/duetkit/pricing.html): Pro, Max, Ultra and Team cost estimates
+- [Compare](https://liangshisan-mu.github.io/duetkit/compare.html): Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot
+- [Setup guide](https://liangshisan-mu.github.io/duetkit/guide.html): six steps, first-task prompt, Team admin setup and troubleshooting
+- [About](https://liangshisan-mu.github.io/duetkit/about.html): privacy, disclaimer and sources
+
+## Official sources
+
+- https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+- https://claude.com/pricing
+- https://claude.com/resources/articles/claude-duet-waitlist-lifted
