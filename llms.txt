@@ -20,6 +20,8 @@
 - [Setup guide](https://duetkit.is-an.ai/guide.html): six steps, first-task prompt, Team admin setup and troubleshooting
 - [Is Claude Duet free?](https://duetkit.is-an.ai/free.html): Free-plan rules and the cheapest legitimate route
 - [Troubleshooting](https://duetkit.is-an.ai/troubleshoot.html): seven checks when Claude Duet is not showing up
+- [Team plan rollout](https://duetkit.is-an.ai/team.html): Team admins enable or opt out before Dec 17, 2026 default activation
+- [Waitlist lifted](https://duetkit.is-an.ai/waitlist.html): no waitlist, no invite code — how to get Claude Duet access now
 - [About](https://duetkit.is-an.ai/about.html): privacy, disclaimer and sources
 
 ## Official sources
