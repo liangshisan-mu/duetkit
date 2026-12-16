@@ -13,12 +13,12 @@
 
 ## Pages
 
-- [Home](https://liangshisan-mu.github.io/duetkit/): overview and instant country check
-- [Countries](https://liangshisan-mu.github.io/duetkit/countries.html): searchable list of 249 countries and regions
-- [Cost calculator](https://liangshisan-mu.github.io/duetkit/pricing.html): Pro, Max, Ultra and Team cost estimates
-- [Compare](https://liangshisan-mu.github.io/duetkit/compare.html): Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot
-- [Setup guide](https://liangshisan-mu.github.io/duetkit/guide.html): six steps, first-task prompt, Team admin setup and troubleshooting
-- [About](https://liangshisan-mu.github.io/duetkit/about.html): privacy, disclaimer and sources
+- [Home](https://duetkit.is-an.ai/): overview and instant country check
+- [Countries](https://duetkit.is-an.ai/countries.html): searchable list of 249 countries and regions
+- [Cost calculator](https://duetkit.is-an.ai/pricing.html): Pro, Max, Ultra and Team cost estimates
+- [Compare](https://duetkit.is-an.ai/compare.html): Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot
+- [Setup guide](https://duetkit.is-an.ai/guide.html): six steps, first-task prompt, Team admin setup and troubleshooting
+- [About](https://duetkit.is-an.ai/about.html): privacy, disclaimer and sources
 
 ## Official sources
 
