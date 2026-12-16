@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liangshisan-mu.github.io/duetkit/sitemap.xml
