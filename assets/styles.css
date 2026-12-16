@@ -114,6 +114,7 @@ code { background: var(--sky-50); border: 1px solid var(--line); border-radius: 
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .pill { display: inline-flex; align-items: center; gap: 6px; border-radius: 99px; padding: 5px 10px; font-size: .78rem; font-weight: 700; line-height: 1.2; white-space: nowrap; }
 .pill-green { background: var(--green-100); color: var(--green-700); }
+.pill-red { background: var(--red-100); color: var(--red-700); }
 .pill-amber { background: var(--amber-100); color: var(--amber-700); }
 .pill-gray { background: #edf2f9; color: #4d6586; }
 .pill-blue { background: var(--sky-100); color: var(--blue-700); }
