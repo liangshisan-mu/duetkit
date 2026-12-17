@@ -407,3 +407,9 @@ details .faq-a p:last-child { margin-bottom: 0; }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Adsterra sponsored placements */
+.ad-shell{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 16px;border:1px dashed #cbd5e1;border-radius:16px;background:#f8fbff}
+.ad-label{font-size:11px;line-height:1;letter-spacing:.09em;text-transform:uppercase;color:#64748b;font-weight:700}
+.ad-slot{display:flex;justify-content:center;align-items:center;width:100%;min-height:50px}
+.ad-native{width:100%;min-height:80px}
