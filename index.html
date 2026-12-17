@@ -3,6 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // is-an.ai hosting falls back to index.html with HTTP 200 for any unknown path.
+  // Send those requests to the real 404 page instead of showing a soft-404 copy of the homepage.
+  (function () {
+    var p = location.pathname;
+    if (p !== "/" && p !== "/index.html") {
+      document.documentElement.style.visibility = "hidden";
+      location.replace("/404.html" + location.search + location.hash);
+    }
+  })();
+</script>
 <title>DuetKit — Claude Duet Country Checker & Cost Calculator</title>
 <meta name="description" content="Free, independent tools for Claude Duet: check if it works in your country, calculate the real monthly cost, and compare it with OpenAI Dots, Meta Muse and Grok Bot.">
 <link rel="canonical" href="https://duetkit.is-an.ai/">
@@ -360,7 +371,7 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 DuetKit. Independent fan-made resource.</span>
-      <span>Last updated December 16, 2026</span>
+      <span>Last updated December 17, 2026</span>
     </div>
     <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a>.</p>
   </div>
