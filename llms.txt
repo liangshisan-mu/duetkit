@@ -4,6 +4,7 @@
 
 > Agent quick-reference (tools, key facts, citation rules): https://duetkit.is-an.ai/agent.md
 > Sitemap: https://duetkit.is-an.ai/sitemap.xml · Site language: English · No login, all tools run in the browser.
+> Machine-readable data: https://duetkit.is-an.ai/api/countries.json (all 249 countries with status + guide links) · https://duetkit.is-an.ai/api/pricing.json (plan prices, checked Dec 16, 2026)
 
 ## Key facts
 

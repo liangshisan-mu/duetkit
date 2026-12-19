@@ -1,0 +1,1762 @@
+{
+  "name": "DuetKit — Claude Duet country availability",
+  "source": "https://duetkit.is-an.ai/countries.html",
+  "officialSource": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+  "checked": "2026-12-16",
+  "generated": "2026-12-19",
+  "note": "Unofficial. Availability depends on the billing country of your paid Claude plan. Status values: available | excluded (UK, Switzerland, EEA) | other (not listed).",
+  "summary": {
+    "total": 249,
+    "available": 153,
+    "excluded": 32,
+    "other": 64,
+    "available_country_list_size": 153,
+    "excluded_list_size": 32,
+    "eea_members_in_excluded": 30
+  },
+  "countries": [
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "AX",
+      "name": "Åland Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "AS",
+      "name": "American Samoa",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "AD",
+      "name": "Andorra",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "AO",
+      "name": "Angola",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "AI",
+      "name": "Anguilla",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "AQ",
+      "name": "Antarctica",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "AG",
+      "name": "Antigua & Barbuda",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-argentina.html"
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "AW",
+      "name": "Aruba",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-australia.html"
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-austria.html"
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BS",
+      "name": "Bahamas",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BH",
+      "name": "Bahrain",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BB",
+      "name": "Barbados",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-belgium.html"
+    },
+    {
+      "code": "BZ",
+      "name": "Belize",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BJ",
+      "name": "Benin",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BM",
+      "name": "Bermuda",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "BT",
+      "name": "Bhutan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BO",
+      "name": "Bolivia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia & Herzegovina",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BW",
+      "name": "Botswana",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BV",
+      "name": "Bouvet Island",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-brazil.html"
+    },
+    {
+      "code": "IO",
+      "name": "British Indian Ocean Territory",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "VG",
+      "name": "British Virgin Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "BN",
+      "name": "Brunei",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "BF",
+      "name": "Burkina Faso",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BI",
+      "name": "Burundi",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "KH",
+      "name": "Cambodia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-canada.html"
+    },
+    {
+      "code": "CV",
+      "name": "Cape Verde",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BQ",
+      "name": "Caribbean Netherlands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "KY",
+      "name": "Cayman Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "CF",
+      "name": "Central African Republic",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TD",
+      "name": "Chad",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "CN",
+      "name": "China",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "CX",
+      "name": "Christmas Island",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "CC",
+      "name": "Cocos (Keeling) Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-colombia.html"
+    },
+    {
+      "code": "KM",
+      "name": "Comoros",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "CK",
+      "name": "Cook Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "CI",
+      "name": "Côte d'Ivoire",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "CU",
+      "name": "Cuba",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "CW",
+      "name": "Curaçao",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-denmark.html"
+    },
+    {
+      "code": "DJ",
+      "name": "Djibouti",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "DM",
+      "name": "Dominica",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "DO",
+      "name": "Dominican Republic",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "CD",
+      "name": "DR Congo",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "SV",
+      "name": "El Salvador",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "ER",
+      "name": "Eritrea",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "SZ",
+      "name": "Eswatini",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "FK",
+      "name": "Falkland Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "FO",
+      "name": "Faroe Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "FJ",
+      "name": "Fiji",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-finland.html"
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-france.html"
+    },
+    {
+      "code": "GF",
+      "name": "French Guiana",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "PF",
+      "name": "French Polynesia",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "TF",
+      "name": "French Southern Territories",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "GA",
+      "name": "Gabon",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "GM",
+      "name": "Gambia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-germany.html"
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "GI",
+      "name": "Gibraltar",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "GL",
+      "name": "Greenland",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "GD",
+      "name": "Grenada",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "GP",
+      "name": "Guadeloupe",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "GU",
+      "name": "Guam",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "GG",
+      "name": "Guernsey",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "GN",
+      "name": "Guinea",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "GW",
+      "name": "Guinea-Bissau",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "GY",
+      "name": "Guyana",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "HT",
+      "name": "Haiti",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "HM",
+      "name": "Heard & McDonald Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "HN",
+      "name": "Honduras",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-india.html"
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-indonesia.html"
+    },
+    {
+      "code": "IR",
+      "name": "Iran",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-ireland.html"
+    },
+    {
+      "code": "IM",
+      "name": "Isle of Man",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-israel.html"
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-italy.html"
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-japan.html"
+    },
+    {
+      "code": "JE",
+      "name": "Jersey",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-kenya.html"
+    },
+    {
+      "code": "KI",
+      "name": "Kiribati",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "KG",
+      "name": "Kyrgyzstan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "LA",
+      "name": "Laos",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "LS",
+      "name": "Lesotho",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "LR",
+      "name": "Liberia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "MO",
+      "name": "Macao",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MW",
+      "name": "Malawi",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-malaysia.html"
+    },
+    {
+      "code": "MV",
+      "name": "Maldives",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "MH",
+      "name": "Marshall Islands",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MQ",
+      "name": "Martinique",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "MR",
+      "name": "Mauritania",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MU",
+      "name": "Mauritius",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "YT",
+      "name": "Mayotte",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-mexico.html"
+    },
+    {
+      "code": "FM",
+      "name": "Micronesia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MD",
+      "name": "Moldova",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MC",
+      "name": "Monaco",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MN",
+      "name": "Mongolia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MS",
+      "name": "Montserrat",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MM",
+      "name": "Myanmar (Burma)",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "NA",
+      "name": "Namibia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "NR",
+      "name": "Nauru",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "NP",
+      "name": "Nepal",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-netherlands.html"
+    },
+    {
+      "code": "NC",
+      "name": "New Caledonia",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-new-zealand.html"
+    },
+    {
+      "code": "NI",
+      "name": "Nicaragua",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "NE",
+      "name": "Niger",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-nigeria.html"
+    },
+    {
+      "code": "NU",
+      "name": "Niue",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "NF",
+      "name": "Norfolk Island",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "KP",
+      "name": "North Korea",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MP",
+      "name": "Northern Mariana Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-norway.html"
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-pakistan.html"
+    },
+    {
+      "code": "PW",
+      "name": "Palau",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "PS",
+      "name": "Palestine",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "PA",
+      "name": "Panama",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "PG",
+      "name": "Papua New Guinea",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "PY",
+      "name": "Paraguay",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-philippines.html"
+    },
+    {
+      "code": "PN",
+      "name": "Pitcairn Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-poland.html"
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-portugal.html"
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "CG",
+      "name": "Republic of the Congo",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "RE",
+      "name": "Réunion",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "WS",
+      "name": "Samoa",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "SM",
+      "name": "San Marino",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "ST",
+      "name": "São Tomé & Príncipe",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-saudi-arabia.html"
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "SL",
+      "name": "Sierra Leone",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-singapore.html"
+    },
+    {
+      "code": "SX",
+      "name": "Sint Maarten",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": null
+    },
+    {
+      "code": "SB",
+      "name": "Solomon Islands",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "SO",
+      "name": "Somalia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-south-africa.html"
+    },
+    {
+      "code": "GS",
+      "name": "South Georgia & South Sandwich Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-south-korea.html"
+    },
+    {
+      "code": "SS",
+      "name": "South Sudan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-spain.html"
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "BL",
+      "name": "St. Barthélemy",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "SH",
+      "name": "St. Helena",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "KN",
+      "name": "St. Kitts & Nevis",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "LC",
+      "name": "St. Lucia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "MF",
+      "name": "St. Martin",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "PM",
+      "name": "St. Pierre & Miquelon",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "VC",
+      "name": "St. Vincent & Grenadines",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "SD",
+      "name": "Sudan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "SR",
+      "name": "Suriname",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "SJ",
+      "name": "Svalbard & Jan Mayen",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "status": "excluded",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-sweden.html"
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "status": "excluded",
+      "note": "Not yet available — Anthropic is working on the Switzerland region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-switzerland.html"
+    },
+    {
+      "code": "SY",
+      "name": "Syria",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TJ",
+      "name": "Tajikistan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TL",
+      "name": "Timor-Leste",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TG",
+      "name": "Togo",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TK",
+      "name": "Tokelau",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "TO",
+      "name": "Tonga",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TT",
+      "name": "Trinidad & Tobago",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TN",
+      "name": "Tunisia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TR",
+      "name": "Türkiye (Turkey)",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-turkey.html"
+    },
+    {
+      "code": "TM",
+      "name": "Turkmenistan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "TC",
+      "name": "Turks & Caicos Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "TV",
+      "name": "Tuvalu",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "UM",
+      "name": "U.S. Outlying Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "VI",
+      "name": "U.S. Virgin Islands",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "status": "available",
+      "note": "Available except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions.",
+      "page": null
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-united-arab-emirates.html"
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "status": "excluded",
+      "note": "Not yet available — Anthropic is working on the UK region. No date announced.",
+      "page": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html"
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-united-states.html"
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "UZ",
+      "name": "Uzbekistan",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "VU",
+      "name": "Vanuatu",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "VA",
+      "name": "Vatican City",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": "https://duetkit.is-an.ai/claude-duet-vietnam.html"
+    },
+    {
+      "code": "WF",
+      "name": "Wallis & Futuna",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "EH",
+      "name": "Western Sahara",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "YE",
+      "name": "Yemen",
+      "status": "other",
+      "note": "Not on Anthropic's official 153-country list.",
+      "page": null
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "status": "available",
+      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+      "page": null
+    }
+  ]
+}

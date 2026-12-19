@@ -42,12 +42,14 @@ Canonical list with page links: https://duetkit.is-an.ai/llms.txt
 
 ## What this site does NOT offer
 
-- No API, no user accounts, no server-side data collection beyond the site's analytics (Google Analytics 4).
+- No interactive API, no user accounts, no server-side data collection beyond the site's analytics (Google Analytics 4).
 - No instructions for bypassing regional availability.
 - No Anthropic affiliation or endorsement.
 
 ## Machine-readable endpoints
 
+- https://duetkit.is-an.ai/api/countries.json — 249 countries: `{ code, name, status: available|excluded|other, note, page }` plus summary counts and sources
+- https://duetkit.is-an.ai/api/pricing.json — individual and Team plan prices in USD, annual options, seat limits, checked date
 - https://duetkit.is-an.ai/llms.txt — concise site summary for LLMs
 - https://duetkit.is-an.ai/sitemap.xml — all indexable URLs
 - https://duetkit.is-an.ai/robots.txt — crawl rules (all crawlers welcome)

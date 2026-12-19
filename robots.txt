@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+# LLM / agent resources
+# llms.txt: https://duetkit.is-an.ai/llms.txt
+# agent.md:  https://duetkit.is-an.ai/agent.md
+# data:      https://duetkit.is-an.ai/api/countries.json · /api/pricing.json
+
 Sitemap: https://duetkit.is-an.ai/sitemap.xml

@@ -1,0 +1,56 @@
+{
+  "name": "DuetKit — Claude Duet cost reference",
+  "source": "https://duetkit.is-an.ai/pricing.html",
+  "officialSource": "https://claude.com/pricing",
+  "checked": "2026-12-16",
+  "currency": "USD",
+  "excludes": "tax",
+  "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
+  "individual": {
+    "free": {
+      "price_monthly": 0,
+      "annual_available": false,
+      "includes_duet": false
+    },
+    "pro": {
+      "price_monthly": 20,
+      "annual_available": true,
+      "annual_upfront": 200,
+      "annual_listed_monthly": 17,
+      "annual_effective_monthly": 16.67,
+      "includes_duet": true
+    },
+    "max": {
+      "price_monthly": 100,
+      "annual_available": false,
+      "includes_duet": true
+    },
+    "ultra": {
+      "price_monthly": 200,
+      "annual_available": false,
+      "includes_duet": true
+    }
+  },
+  "team": {
+    "seats": {
+      "min": 2,
+      "max": 150
+    },
+    "standard": {
+      "monthly_per_seat": 25,
+      "annual_per_seat": 20,
+      "includes_duet": true
+    },
+    "premium": {
+      "monthly_per_seat": 125,
+      "annual_per_seat": 100,
+      "includes_duet": true
+    },
+    "default_activation": "2026-12-17 (owners can opt out)"
+  },
+  "enterprise": {
+    "price": "custom",
+    "annual_per_seat": 20,
+    "note": "$20/seat/month plus usage at API rates, billed annually; 20-seat minimum; private beta"
+  }
+}
