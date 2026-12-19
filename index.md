@@ -50,6 +50,8 @@ Claude Duet, explained with tools
 
  cheapest way in: Claude Pro. It drops to $17/mo if billed annually ($200 up front). Free plan isn't eligible.
 
+ [See all Claude Duet statistics with sources →](https://duetkit.is-an.ai/claude-duet-statistics.html)
+
  Popular country checks
 
  [Claude Duet in the United States](https://duetkit.is-an.ai/claude-duet-united-states.html)

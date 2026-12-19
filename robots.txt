@@ -1,4 +1,73 @@
+# robots.txt — DuetKit (https://duetkit.is-an.ai)
+# Search engines, AI assistants and answer engines may crawl and cite every public page.
+# Site language: English. Sitemap: https://duetkit.is-an.ai/sitemap.xml
+
 User-agent: *
+Allow: /
+
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# AI assistants, answer engines and AI search crawlers — explicitly allowed and citable
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
 Allow: /
 
 # LLM / agent resources
@@ -9,6 +78,7 @@ Allow: /
 # AI Catalog:   https://duetkit.is-an.ai/.well-known/ai-catalog.json
 # Agent Skills: https://duetkit.is-an.ai/.well-known/agent-skills/index.json
 # data:         https://duetkit.is-an.ai/api/countries.json · /api/pricing.json
+# statistics:   https://duetkit.is-an.ai/claude-duet-statistics.html
 # Every content page also has a Markdown twin (append .md to the page URL).
 
 Agentmap: https://duetkit.is-an.ai/.well-known/ai-catalog.json
