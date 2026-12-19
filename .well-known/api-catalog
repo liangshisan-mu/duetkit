@@ -1,0 +1,41 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://duetkit.is-an.ai/",
+      "service-desc": [
+        {
+          "href": "https://duetkit.is-an.ai/openapi.json",
+          "type": "application/vnd.oai.openapi+json;version=3.1.0"
+        },
+        {
+          "href": "https://duetkit.is-an.ai/.well-known/ai-catalog.json",
+          "type": "application/ai-catalog+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://duetkit.is-an.ai/developers.html",
+          "type": "text/html"
+        },
+        {
+          "href": "https://duetkit.is-an.ai/api.md",
+          "type": "text/markdown"
+        }
+      ],
+      "service-meta": [
+        {
+          "href": "https://duetkit.is-an.ai/api/countries.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://duetkit.is-an.ai/api/pricing.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://duetkit.is-an.ai/llms.txt",
+          "type": "text/plain"
+        }
+      ]
+    }
+  ]
+}

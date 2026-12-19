@@ -252,7 +252,7 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-co
 .hero-points li { font-size: .84rem; color: var(--muted); margin: 0; display: flex; gap: 6px; align-items: center; }
 .hero-points li::before { content: "✓"; color: var(--green-600); font-weight: 900; }
 .hero-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow); }
-.hero-panel h3 { margin-bottom: 4px; }
+.hero-panel h3, .hero-panel h2 { margin-bottom: 4px; font-size: 1.35rem; }
 .quick-search { display: flex; gap: 8px; margin: 14px 0 10px; }
 .quick-search input { flex: 1; min-width: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
@@ -406,6 +406,7 @@ details .faq-a p:last-child { margin-bottom: 0; }
 .gstep h3 { margin-bottom: 6px; }
 .gstep p:last-child { margin-bottom: 0; }
 .prompt-box { background: var(--navy-950); color: #dbeafe; border-radius: 14px; padding: 18px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .82rem; line-height: 1.6; white-space: pre-wrap; position: relative; margin: 12px 0; }
+.prompt-box code { background: transparent; border: 0; padding: 0; color: inherit; font-size: inherit; overflow-wrap: anywhere; }
 .prompt-box + .btn { margin-top: 2px; }
 .callout { border-radius: 14px; padding: 16px 18px; border: 1px solid var(--line); background: var(--sky-50); }
 .callout.amber { background: var(--amber-50); border-color: var(--callout-amber-border); }

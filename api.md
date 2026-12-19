@@ -1,0 +1,70 @@
+# DuetKit public API
+
+> Free, read-only JSON API for Claude Duet country availability and plan pricing. Unofficial and not affiliated with Anthropic. Last updated December 19, 2026.
+
+## Base URL
+
+`https://duetkit.is-an.ai`
+
+## Authentication
+
+None. No API key, token, OAuth flow or account is required. Every endpoint is a public `GET` that returns JSON.
+
+## Endpoints
+
+| Method | Path | Description |
+|---|---|---|
+| GET | `/api/countries.json` | Availability of Claude Duet for 249 countries and regions: 249 total, 153 available, 32 not yet available, 64 not listed. |
+| GET | `/api/pricing.json` | Claude plan prices in USD excluding tax (Free, Pro, Max, Ultra, Team Standard, Team Premium, Enterprise) and whether each includes Claude Duet. |
+| GET | `/openapi.json` | OpenAPI 3.1 contract describing both endpoints and their schemas. |
+| GET | `/api.md` | This Markdown reference. |
+| GET | `/.well-known/ai-catalog.json` | AI Catalog / ARD manifest listing every machine-readable resource. |
+| GET | `/.well-known/agent-skills/index.json` | Agent Skills Discovery index with step-by-step skills. |
+
+## Quickstart
+
+```bash
+curl -s https://duetkit.is-an.ai/api/countries.json
+curl -s https://duetkit.is-an.ai/api/pricing.json
+```
+
+Find one country (Node.js 18+):
+
+```js
+const res = await fetch("https://duetkit.is-an.ai/api/countries.json");
+const data = await res.json();
+const uk = data.countries.find((c) => c.code === "GB");
+console.log(uk.status, uk.note);
+```
+
+## Country status values
+
+| status | Meaning | Count |
+|---|---|---|
+| `available` | Included with paid Claude Pro, Max, Ultra and Team plans billed in that country. | 153 |
+| `excluded` | Not yet available: the UK, Switzerland and the EEA. No date announced. | 32 |
+| `other` | Not on Anthropic's official 153-country list. | 64 |
+
+Each country object has `code`, `name`, `status`, `note` and `page` (a dedicated guide URL or `null`).
+
+## Pricing reference
+
+- Claude Duet has no separate fee; it is included with paid plans in supported countries and not on the Free plan.
+- Pro $20/month (or $200/year up front, about $16.67/month), Max $100/month, Ultra $200/month.
+- Team Standard $25/seat/month ($20 annual), Team Premium $125/seat/month ($100 annual), 2–150 seats.
+- Prices are USD and exclude tax; checked 2026-12-16 against https://claude.com/pricing.
+
+## Errors
+
+The host is a static object store. Only the documented paths return data; unknown paths may fall back to the homepage HTML instead of a 404, so always check the response `Content-Type` or parse the expected JSON fields.
+
+## For AI agents
+
+- Agent quick reference: https://duetkit.is-an.ai/agent.md
+- Page index: https://duetkit.is-an.ai/llms.txt
+- Developer guide: https://duetkit.is-an.ai/developers.html
+- WebMCP browser tools: `check_duet_country_availability`, `search_duet_countries`, `estimate_claude_duet_cost`, `get_claude_duet_quick_facts` (registered by `assets/main.js` via `document.modelContext.registerTool`).
+
+## Source
+
+Public repository: https://github.com/liangshisan-mu/duetkit · Issues: https://github.com/liangshisan-mu/duetkit/issues

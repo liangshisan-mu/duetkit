@@ -18,6 +18,8 @@
 <title>Claude Duet: Countries, Cost Calculator &amp; Setup Guide (2026)</title>
 <meta name="description" content="Free, independent tools for Claude Duet: check your country, calculate the real monthly cost, and compare it with OpenAI Dots, Meta Muse, Grok Bot and Cowork.">
 <link rel="canonical" href="https://duetkit.is-an.ai/">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="alternate" type="text/markdown" href="https://duetkit.is-an.ai/index.md">
 <meta name="theme-color" content="#1558e0">
 <script>
   // Theme boot: apply saved or system theme before first paint (no FOUC).
@@ -50,7 +52,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
 <meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="assets/styles.css?v=88d15c82">
+<link rel="stylesheet" href="assets/styles.css?v=b1b643fb">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -66,7 +68,14 @@
         "width": 1200,
         "height": 630
       },
-      "description": "Independent, unofficial tools and plain-English guides for Claude Duet."
+      "description": "Independent, unofficial tools and plain-English guides for Claude Duet.",
+      "sameAs": ["https://github.com/liangshisan-mu/duetkit"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": "https://github.com/liangshisan-mu/duetkit/issues",
+        "availableLanguage": "en"
+      }
     },
     {
       "@type": "WebSite",
@@ -166,7 +175,7 @@
 
     <aside class="hero-panel" id="quick-check" aria-labelledby="quick-title">
       <div class="pill pill-blue pill-dot" style="margin-bottom:10px;">Instant country check</div>
-      <h3 id="quick-title">Can I use Claude Duet here?</h3>
+      <h2 id="quick-title">Can I use Claude Duet here?</h2>
       <p class="small muted" style="margin-bottom:10px;">Type a country or pick one below. We check it against Anthropic's official 153-country list.</p>
       <div class="quick-search">
         <label class="sr-only" for="hero-country" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Country name</label>
@@ -388,6 +397,38 @@
   </div>
 </section>
 
+<section class="section tight">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">For developers &amp; AI agents</div>
+        <h2>Open data and agent-ready docs</h2>
+      </div>
+      <p class="muted">Free, read-only and no API key. Built so scripts and AI agents can answer Claude Duet questions directly.</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3><a href="developers.html">Developer &amp; AI agent docs</a></h3>
+        <p>Endpoints, quickstart examples, WebMCP browser tools and every discovery file in one place.</p>
+        <ul style="margin:0;padding-left:20px;display:grid;gap:6px;">
+          <li><a href="openapi.json">OpenAPI 3.1 contract</a> for the country and pricing endpoints</li>
+          <li><a href="api/countries.json">api/countries.json</a> — 249 countries with status and notes</li>
+          <li><a href="api/pricing.json">api/pricing.json</a> — plan prices and Duet eligibility</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Agent discovery files</h3>
+        <ul style="margin:0;padding-left:20px;display:grid;gap:6px;">
+          <li><a href="llms.txt">llms.txt</a> — page index for LLMs</li>
+          <li><a href="agent.md">agent.md</a> — quick facts and citation rules</li>
+          <li><a href=".well-known/ai-catalog.json">AI Catalog manifest</a> and <a href=".well-known/agent-skills/index.json">Agent Skills index</a></li>
+          <li>Every page has a Markdown twin: add <code>.md</code> to the URL</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <section class="section tight adsterra-ad-section" aria-label="Sponsored content">
   <div class="container">
@@ -459,14 +500,14 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 DuetKit. Independent fan-made resource.</span>
-      <span>Last updated December 17, 2026</span>
+      <span>Last updated December 19, 2026</span>
     </div>
-    <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a>.</p>
+    <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a> · <a href="contact.html" style="display:inline;font-size:inherit;">Contact</a> · <a href="developers.html" style="display:inline;font-size:inherit;">Developer API</a> · <a href="llms.txt" style="display:inline;font-size:inherit;">llms.txt</a> · <a href="agent.md" style="display:inline;font-size:inherit;">agent.md</a> · <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener" style="display:inline;font-size:inherit;">GitHub</a>.</p>
   </div>
 </footer>
 
 <script src="assets/countries.js?v=84163432"></script>
-<script src="assets/main.js?v=ba7c3719"></script>
+<script src="assets/main.js?v=8d826a5e"></script>
 <script>
 (function () {
   var input = document.getElementById("hero-country");

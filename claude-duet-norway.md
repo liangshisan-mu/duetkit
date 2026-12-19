@@ -1,0 +1,121 @@
+# Is Claude Duet available in Norway?
+
+> Source: https://duetkit.is-an.ai/claude-duet-norway.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+
+[Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / Norway
+
+ Claude Duet availability
+
+
+
+ Not yet. Claude Duet is not available for paid Claude plans billed in Norway, because it is part of the EEA — the 30-country block Anthropic has not opened yet. Here is what that means and what you can do now.
+
+ Not yet
+ UK, Switzerland & EEA block
+ Official list checked December 16, 2026
+
+### Short answer: not yet
+
+ As of December 16, 2026, Claude Duet is not available for paid plans billed in Norway. Anthropic has not announced a date, and a VPN does not change eligibility because Anthropic uses your plan's **billing country**.
+
+ Why not?
+
+## Why Claude Duet isn't available in Norway yet
+
+ It is a regional rule, not a bug in your account.
+
+### The official country list
+
+ Claude Duet is available in 153 countries — but not for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Norway is one of the 30 EEA countries on that list. [Search the full list →](https://duetkit.is-an.ai/countries.html)
+
+### No launch date announced
+
+ Anthropic says it is working to bring Claude Duet to these regions, but it has not given a date. Any “Norway launch date” claim without an official source is a guess.
+
+### Billing country, not location
+
+ Eligibility follows the country your paid Claude plan is billed in. Travelling to a supported country, using a VPN or switching app stores does not change it — and DuetKit does not advise trying to bypass regional limits.
+
+### It is not about your plan
+
+ Upgrading to Pro, Max, Ultra or Team will not unlock Claude Duet while your plan is billed in Norway. The block is regional, so paying more does not change it.
+
+ What now
+
+## What Norway users can do today
+
+ Three practical options while Anthropic works on the region.
+
+### Watch the official page
+
+ Anthropic's “Get started with Claude Duet” help article is the first place the country list changes. We update this page when it does. [Open the help article →](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+
+### Try an agent that works here now
+
+ OpenAI Dots is available in the UK, EEA and Switzerland with ChatGPT Plus (since December 2, 2026), and Grok Bot has a global rollout. [Claude Duet alternatives →](https://duetkit.is-an.ai/alternatives.html)
+
+### Skip the waiting game
+
+ Don't buy a Claude plan hoping Duet turns up early — eligibility follows billing country. If you already pay through a plan billed in a supported country, Duet follows that plan's billing country.
+
+ Cost check
+
+## What Claude Duet will cost when it reaches Norway
+
+ Claude Duet has no separate subscription fee — it is included with these Claude plans.
+
+| Plan | Monthly billing | Annual billing | Includes Claude Duet? | |
+
+| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | Yes | |
+
+| **Claude Max** | $100 / month | — | Yes | |
+
+| **Claude Ultra** | $200 / month | — | Yes | |
+
+| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | Yes (2–150 seats) | |
+
+| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | Yes (2–150 seats) | |
+
+| **Claude Free** | $0 | — | **No** | |
+
+ Prices are quoted in US dollars; local tax may be added at checkout depending on your billing country. When Anthropic opens the region, the same plans and USD prices are expected to apply — check official pricing before you buy.
+
+ FAQ
+
+## Claude Duet in Norway: common questions
+
+ Short answers checked against Anthropic's official help center on December 16, 2026.
+
+ Is Claude Duet available in Norway?
+ Not yet. Anthropic says Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA — and Norway is part of the European Economic Area (EEA). Claude Duet is available in 153 other countries.
+
+ When will Claude Duet be available in Norway?
+ Anthropic has not announced a date. It says it is working to bring Claude Duet to these regions, so the official Claude Duet help page is the best place to watch for changes.
+
+ Does a VPN make Claude Duet available in Norway?
+ No. Eligibility follows the country your paid Claude plan is billed in, so a VPN or a different app store does not change it. DuetKit does not provide advice on circumventing regional availability.
+
+ What can I use in Norway instead of Claude Duet?
+ OpenAI Dots is available in the UK, EEA and Switzerland with ChatGPT Plus (since December 2, 2026), and Grok Bot has a global rollout. Meta Muse is live in a smaller set of countries. Our comparison explains how each one differs from Claude Duet.
+
+ More: [cost calculator](https://duetkit.is-an.ai/pricing.html) · [is Claude Duet free?](https://duetkit.is-an.ai/free.html) · [troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) · [usage limits](https://duetkit.is-an.ai/limits.html) · [alternatives](https://duetkit.is-an.ai/alternatives.html)
+
+ Keep checking
+
+## Related Claude Duet country checks
+
+ Same question, different billing country — or [search all 249 countries](https://duetkit.is-an.ai/countries.html).
+
+ [Claude Duet in Denmark](https://duetkit.is-an.ai/claude-duet-denmark.html)
+ [Claude Duet in Sweden](https://duetkit.is-an.ai/claude-duet-sweden.html)
+ [Claude Duet in Poland](https://duetkit.is-an.ai/claude-duet-poland.html)
+ [Claude Duet in Switzerland](https://duetkit.is-an.ai/claude-duet-switzerland.html)
+ [Claude Duet in Belgium](https://duetkit.is-an.ai/claude-duet-belgium.html)
+ [Claude Duet in Italy](https://duetkit.is-an.ai/claude-duet-italy.html)
+
+## Compare the always-on agents you can use in Norway
+
+ OpenAI Dots, Meta Muse, Grok Bot and Claude Duet — price, countries, platforms and safeguards, side by side.
+
+ [See alternatives](https://duetkit.is-an.ai/alternatives.html)
+ [Full comparison](https://duetkit.is-an.ai/compare.html)

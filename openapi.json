@@ -1,0 +1,625 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "DuetKit API — Claude Duet country availability & pricing",
+    "version": "1.0.0",
+    "summary": "Free, read-only JSON endpoints for Claude Duet country eligibility and plan pricing.",
+    "description": "DuetKit is an independent, unofficial reference for Claude Duet. This API serves two static JSON documents: Claude Duet availability for all 249 countries and regions (153 available, 32 not yet available, 64 not listed) and a structured pricing reference for Claude Pro, Max, Ultra, Team and Enterprise plans. No authentication, API key or account is required. All endpoints are HTTP GET and return application/json. Prices are in USD, exclude tax, and were checked against claude.com/pricing on December 16, 2026. Country eligibility is determined by the billing country of a paid Claude plan and was checked against Anthropic's Help Center on December 16, 2026. Versioning: major version is pinned in the path (/v1/countries.json, /v1/pricing.json); the unversioned /api/* paths and /v1/* serve the same immutable static JSON until a breaking v2 is published.",
+    "contact": {
+      "name": "DuetKit",
+      "url": "https://github.com/liangshisan-mu/duetkit/issues"
+    },
+    "termsOfService": "https://duetkit.is-an.ai/about.html"
+  },
+  "servers": [
+    {
+      "url": "https://duetkit.is-an.ai",
+      "description": "Production static host"
+    }
+  ],
+  "externalDocs": {
+    "description": "Developer guide and quickstart",
+    "url": "https://duetkit.is-an.ai/developers.html"
+  },
+  "tags": [
+    {
+      "name": "Countries",
+      "description": "Claude Duet availability by country and region."
+    },
+    {
+      "name": "Pricing",
+      "description": "Claude plan prices and whether Claude Duet is included."
+    }
+  ],
+  "paths": {
+    "/api/countries.json": {
+      "get": {
+        "operationId": "getClaudeDuetCountryAvailability",
+        "summary": "List Claude Duet availability for all 249 countries and regions",
+        "description": "Returns every country and region with an ISO 3166-1 alpha-2 code, display name, availability status and an explanatory note. Status is 'available' when paid Claude plans billed in that country include Claude Duet, 'excluded' when Anthropic has not yet made it available (the UK, Switzerland and EEA countries), and 'other' when the country is not on Anthropic's official 153-country list. Countries that have a dedicated DuetKit guide include an absolute page URL.",
+        "tags": [
+          "Countries"
+        ],
+        "responses": {
+          "200": {
+            "description": "Country availability list",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountriesResponse"
+                },
+                "example": {
+                  "name": "DuetKit — Claude Duet country availability",
+                  "source": "https://duetkit.is-an.ai/countries.html",
+                  "officialSource": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+                  "checked": "2026-12-16",
+                  "summary": {
+                    "total": 249,
+                    "available": 153,
+                    "excluded": 32,
+                    "other": 64
+                  },
+                  "countries": [
+                    {
+                      "code": "GB",
+                      "name": "United Kingdom",
+                      "status": "excluded",
+                      "note": "Not yet available — Anthropic is working on the UK region. No date announced.",
+                      "page": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html"
+                    },
+                    {
+                      "code": "US",
+                      "name": "United States",
+                      "status": "available",
+                      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+                      "page": "https://duetkit.is-an.ai/claude-duet-united-states.html"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/pricing.json": {
+      "get": {
+        "operationId": "getClaudeDuetPricing",
+        "summary": "Get Claude plan prices and Claude Duet eligibility",
+        "description": "Returns structured pricing for Claude Free, Pro, Max, Ultra, Team Standard/Premium and Enterprise, in USD excluding tax. Each plan records whether Claude Duet is included (includes_duet). Claude Duet has no separate fee; it is included with paid plans billed in a supported country and is not included on the Free plan.",
+        "tags": [
+          "Pricing"
+        ],
+        "responses": {
+          "200": {
+            "description": "Claude plan pricing reference",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PricingResponse"
+                },
+                "example": {
+                  "name": "DuetKit — Claude Duet cost reference",
+                  "source": "https://duetkit.is-an.ai/pricing.html",
+                  "officialSource": "https://claude.com/pricing",
+                  "checked": "2026-12-16",
+                  "currency": "USD",
+                  "excludes": "tax",
+                  "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
+                  "individual": {
+                    "free": {
+                      "price_monthly": 0,
+                      "annual_available": false,
+                      "includes_duet": false
+                    },
+                    "pro": {
+                      "price_monthly": 20,
+                      "annual_available": true,
+                      "annual_upfront": 200,
+                      "annual_listed_monthly": 17,
+                      "annual_effective_monthly": 16.67,
+                      "includes_duet": true
+                    },
+                    "max": {
+                      "price_monthly": 100,
+                      "annual_available": false,
+                      "includes_duet": true
+                    },
+                    "ultra": {
+                      "price_monthly": 200,
+                      "annual_available": false,
+                      "includes_duet": true
+                    }
+                  },
+                  "team": {
+                    "seats": {
+                      "min": 2,
+                      "max": 150
+                    },
+                    "standard": {
+                      "monthly_per_seat": 25,
+                      "annual_per_seat": 20,
+                      "includes_duet": true
+                    },
+                    "premium": {
+                      "monthly_per_seat": 125,
+                      "annual_per_seat": 100,
+                      "includes_duet": true
+                    },
+                    "default_activation": "2026-12-17 (owners can opt out)"
+                  },
+                  "enterprise": {
+                    "price": "custom",
+                    "annual_per_seat": 20,
+                    "note": "$20/seat/month plus usage at API rates, billed annually; 20-seat minimum; private beta"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/countries.json": {
+      "get": {
+        "operationId": "getV1ClaudeDuetCountryAvailability",
+        "summary": "List Claude Duet availability for all 249 countries (versioned v1 path)",
+        "description": "Returns every country and region with an ISO 3166-1 alpha-2 code, display name, availability status and an explanatory note. Status is 'available' when paid Claude plans billed in that country include Claude Duet, 'excluded' when Anthropic has not yet made it available (the UK, Switzerland and EEA countries), and 'other' when the country is not on Anthropic's official 153-country list. Countries that have a dedicated DuetKit guide include an absolute page URL.",
+        "tags": [
+          "Countries"
+        ],
+        "responses": {
+          "200": {
+            "description": "Country availability list",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountriesResponse"
+                },
+                "example": {
+                  "name": "DuetKit — Claude Duet country availability",
+                  "source": "https://duetkit.is-an.ai/countries.html",
+                  "officialSource": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+                  "checked": "2026-12-16",
+                  "summary": {
+                    "total": 249,
+                    "available": 153,
+                    "excluded": 32,
+                    "other": 64
+                  },
+                  "countries": [
+                    {
+                      "code": "GB",
+                      "name": "United Kingdom",
+                      "status": "excluded",
+                      "note": "Not yet available — Anthropic is working on the UK region. No date announced.",
+                      "page": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html"
+                    },
+                    {
+                      "code": "US",
+                      "name": "United States",
+                      "status": "available",
+                      "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
+                      "page": "https://duetkit.is-an.ai/claude-duet-united-states.html"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/pricing.json": {
+      "get": {
+        "operationId": "getV1ClaudeDuetPricing",
+        "summary": "Get Claude plan prices and Claude Duet eligibility (versioned v1 path)",
+        "description": "Returns structured pricing for Claude Free, Pro, Max, Ultra, Team Standard/Premium and Enterprise, in USD excluding tax. Each plan records whether Claude Duet is included (includes_duet). Claude Duet has no separate fee; it is included with paid plans billed in a supported country and is not included on the Free plan.",
+        "tags": [
+          "Pricing"
+        ],
+        "responses": {
+          "200": {
+            "description": "Claude plan pricing reference",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PricingResponse"
+                },
+                "example": {
+                  "name": "DuetKit — Claude Duet cost reference",
+                  "source": "https://duetkit.is-an.ai/pricing.html",
+                  "officialSource": "https://claude.com/pricing",
+                  "checked": "2026-12-16",
+                  "currency": "USD",
+                  "excludes": "tax",
+                  "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
+                  "individual": {
+                    "free": {
+                      "price_monthly": 0,
+                      "annual_available": false,
+                      "includes_duet": false
+                    },
+                    "pro": {
+                      "price_monthly": 20,
+                      "annual_available": true,
+                      "annual_upfront": 200,
+                      "annual_listed_monthly": 17,
+                      "annual_effective_monthly": 16.67,
+                      "includes_duet": true
+                    },
+                    "max": {
+                      "price_monthly": 100,
+                      "annual_available": false,
+                      "includes_duet": true
+                    },
+                    "ultra": {
+                      "price_monthly": 200,
+                      "annual_available": false,
+                      "includes_duet": true
+                    }
+                  },
+                  "team": {
+                    "seats": {
+                      "min": 2,
+                      "max": 150
+                    },
+                    "standard": {
+                      "monthly_per_seat": 25,
+                      "annual_per_seat": 20,
+                      "includes_duet": true
+                    },
+                    "premium": {
+                      "monthly_per_seat": 125,
+                      "annual_per_seat": 100,
+                      "includes_duet": true
+                    },
+                    "default_activation": "2026-12-17 (owners can opt out)"
+                  },
+                  "enterprise": {
+                    "price": "custom",
+                    "annual_per_seat": 20,
+                    "note": "$20/seat/month plus usage at API rates, billed annually; 20-seat minimum; private beta"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Country": {
+        "type": "object",
+        "description": "Availability of Claude Duet in one country or region.",
+        "required": [
+          "code",
+          "name",
+          "status",
+          "note",
+          "page"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "description": "ISO 3166-1 alpha-2 country code, for example US, GB or DE."
+          },
+          "name": {
+            "type": "string",
+            "description": "English display name of the country or region."
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "excluded",
+              "other"
+            ],
+            "description": "available = included with paid Claude plans billed here; excluded = not yet available (UK, Switzerland, EEA); other = not on Anthropic's official 153-country list."
+          },
+          "note": {
+            "type": "string",
+            "description": "Plain-English explanation of the status and any regional exceptions."
+          },
+          "page": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri",
+            "description": "Absolute URL of the DuetKit guide for this country, or null when no dedicated page exists."
+          }
+        }
+      },
+      "CountrySummary": {
+        "type": "object",
+        "description": "Aggregate counts across the full 249-entry country list.",
+        "required": [
+          "total",
+          "available",
+          "excluded",
+          "other"
+        ],
+        "properties": {
+          "total": {
+            "type": "integer",
+            "description": "Total countries and regions in the dataset (249)."
+          },
+          "available": {
+            "type": "integer",
+            "description": "Countries where Claude Duet is available (153)."
+          },
+          "excluded": {
+            "type": "integer",
+            "description": "Countries not yet supported: UK, Switzerland and the EEA (32)."
+          },
+          "other": {
+            "type": "integer",
+            "description": "Countries not on Anthropic's official list (64)."
+          },
+          "available_country_list_size": {
+            "type": "integer",
+            "description": "Size of Anthropic's official supported-country list (153)."
+          },
+          "excluded_list_size": {
+            "type": "integer",
+            "description": "Size of the published not-yet-available list (32)."
+          },
+          "eea_members_in_excluded": {
+            "type": "integer",
+            "description": "Number of EEA countries inside the excluded group (30)."
+          }
+        }
+      },
+      "CountriesResponse": {
+        "type": "object",
+        "description": "Complete Claude Duet country availability dataset.",
+        "required": [
+          "name",
+          "source",
+          "officialSource",
+          "checked",
+          "generated",
+          "note",
+          "summary",
+          "countries"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Dataset name."
+          },
+          "source": {
+            "type": "string",
+            "format": "uri",
+            "description": "Human-readable page that mirrors this dataset."
+          },
+          "officialSource": {
+            "type": "string",
+            "format": "uri",
+            "description": "Anthropic Help Center article used as the source of truth."
+          },
+          "checked": {
+            "type": "string",
+            "format": "date",
+            "description": "Date the official sources were last checked (YYYY-MM-DD)."
+          },
+          "generated": {
+            "type": "string",
+            "format": "date",
+            "description": "Date this JSON file was generated (YYYY-MM-DD)."
+          },
+          "note": {
+            "type": "string",
+            "description": "Usage note and status definitions."
+          },
+          "summary": {
+            "$ref": "#/components/schemas/CountrySummary"
+          },
+          "countries": {
+            "type": "array",
+            "description": "All 249 countries and regions, sorted by English name.",
+            "items": {
+              "$ref": "#/components/schemas/Country"
+            }
+          }
+        }
+      },
+      "IndividualPlan": {
+        "type": "object",
+        "description": "Consumer Claude plan pricing in USD per month, excluding tax.",
+        "required": [
+          "price_monthly",
+          "includes_duet"
+        ],
+        "properties": {
+          "price_monthly": {
+            "type": "number",
+            "description": "Monthly price in USD."
+          },
+          "annual_available": {
+            "type": "boolean",
+            "description": "Whether annual billing is offered."
+          },
+          "annual_upfront": {
+            "type": "number",
+            "description": "Up-front annual charge in USD when annual billing is offered."
+          },
+          "annual_listed_monthly": {
+            "type": "number",
+            "description": "Listed monthly-equivalent price for annual billing, in USD."
+          },
+          "annual_effective_monthly": {
+            "type": "number",
+            "description": "Exact monthly equivalent of the annual up-front price (annual_upfront / 12), in USD."
+          },
+          "includes_duet": {
+            "type": "boolean",
+            "description": "Whether Claude Duet is included with this plan."
+          }
+        }
+      },
+      "TeamPlan": {
+        "type": "object",
+        "description": "Price per seat for a Claude Team tier in USD, excluding tax.",
+        "required": [
+          "monthly_per_seat",
+          "annual_per_seat",
+          "includes_duet"
+        ],
+        "properties": {
+          "monthly_per_seat": {
+            "type": "number",
+            "description": "Monthly price per seat in USD."
+          },
+          "annual_per_seat": {
+            "type": "number",
+            "description": "Price per seat per month when billed annually, in USD."
+          },
+          "includes_duet": {
+            "type": "boolean",
+            "description": "Whether Claude Duet is included with this seat tier."
+          }
+        }
+      },
+      "PricingResponse": {
+        "type": "object",
+        "description": "Claude plan pricing reference and Claude Duet eligibility.",
+        "required": [
+          "name",
+          "source",
+          "officialSource",
+          "checked",
+          "currency",
+          "excludes",
+          "note",
+          "individual",
+          "team",
+          "enterprise"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Dataset name."
+          },
+          "source": {
+            "type": "string",
+            "format": "uri",
+            "description": "Human-readable calculator page."
+          },
+          "officialSource": {
+            "type": "string",
+            "format": "uri",
+            "description": "Official pricing page used as the source of truth."
+          },
+          "checked": {
+            "type": "string",
+            "format": "date",
+            "description": "Date official prices were last checked (YYYY-MM-DD)."
+          },
+          "currency": {
+            "type": "string",
+            "description": "ISO 4217 currency code (USD)."
+          },
+          "excludes": {
+            "type": "string",
+            "description": "What prices exclude (tax)."
+          },
+          "note": {
+            "type": "string",
+            "description": "Summary note about Claude Duet's inclusion."
+          },
+          "individual": {
+            "type": "object",
+            "description": "Consumer tiers. Free, Pro, Max and Ultra.",
+            "required": [
+              "free",
+              "pro",
+              "max",
+              "ultra"
+            ],
+            "properties": {
+              "free": {
+                "$ref": "#/components/schemas/IndividualPlan"
+              },
+              "pro": {
+                "$ref": "#/components/schemas/IndividualPlan"
+              },
+              "max": {
+                "$ref": "#/components/schemas/IndividualPlan"
+              },
+              "ultra": {
+                "$ref": "#/components/schemas/IndividualPlan"
+              }
+            }
+          },
+          "team": {
+            "type": "object",
+            "description": "Claude Team plan: seats, Standard and Premium tiers, and Duet activation date.",
+            "required": [
+              "seats",
+              "standard",
+              "premium",
+              "default_activation"
+            ],
+            "properties": {
+              "seats": {
+                "type": "object",
+                "required": [
+                  "min",
+                  "max"
+                ],
+                "properties": {
+                  "min": {
+                    "type": "integer",
+                    "description": "Minimum seats (2)."
+                  },
+                  "max": {
+                    "type": "integer",
+                    "description": "Maximum seats (150)."
+                  }
+                }
+              },
+              "standard": {
+                "$ref": "#/components/schemas/TeamPlan"
+              },
+              "premium": {
+                "$ref": "#/components/schemas/TeamPlan"
+              },
+              "default_activation": {
+                "type": "string",
+                "description": "Date Duet is enabled by default for Team workspaces."
+              }
+            }
+          },
+          "enterprise": {
+            "type": "object",
+            "description": "Enterprise plans: custom pricing, annual billing and private beta note.",
+            "properties": {
+              "price": {
+                "type": "string",
+                "description": "Pricing model (custom)."
+              },
+              "annual_per_seat": {
+                "type": "number",
+                "description": "Annual per-seat price component in USD."
+              },
+              "note": {
+                "type": "string",
+                "description": "Enterprise billing details."
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-api-versioning": {
+    "strategy": "url-path-major",
+    "current": "v1",
+    "unversioned_aliases": true
+  }
+}

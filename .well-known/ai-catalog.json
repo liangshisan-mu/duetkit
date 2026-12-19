@@ -1,0 +1,99 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "DuetKit",
+    "identifier": "did:web:duetkit.is-an.ai",
+    "url": "https://duetkit.is-an.ai/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:duetkit.is-an.ai:api/openapi",
+      "displayName": "DuetKit API (OpenAPI 3.1)",
+      "type": "application/openapi+json",
+      "url": "https://duetkit.is-an.ai/openapi.json",
+      "description": "OpenAPI 3.1 contract for DuetKit's read-only Claude Duet country availability and pricing endpoints. No authentication required.",
+      "capabilities": [
+        "getClaudeDuetCountryAvailability",
+        "getClaudeDuetPricing"
+      ],
+      "representativeQueries": [
+        "is Claude Duet available in the United Kingdom",
+        "what countries can use Claude Duet",
+        "how much does Claude Duet cost with Team seats",
+        "which Claude plan includes Claude Duet"
+      ]
+    },
+    {
+      "identifier": "urn:air:duetkit.is-an.ai:data/countries",
+      "displayName": "Claude Duet country availability (249 countries)",
+      "type": "application/json",
+      "url": "https://duetkit.is-an.ai/api/countries.json",
+      "description": "Availability of Claude Duet for 249 countries and regions: 153 available, 32 not yet available (UK, Switzerland, EEA) and 64 not listed. Checked against Anthropic's Help Center on December 16, 2026.",
+      "capabilities": [
+        "country-availability"
+      ],
+      "representativeQueries": [
+        "can I use Claude Duet in Germany",
+        "which countries are excluded from Claude Duet",
+        "is Claude Duet available in the EEA"
+      ]
+    },
+    {
+      "identifier": "urn:air:duetkit.is-an.ai:data/pricing",
+      "displayName": "Claude Duet pricing reference (USD)",
+      "type": "application/json",
+      "url": "https://duetkit.is-an.ai/api/pricing.json",
+      "description": "Structured Claude plan prices in USD excluding tax (Free, Pro, Max, Ultra, Team Standard/Premium, Enterprise) and whether each tier includes Claude Duet. Checked December 16, 2026.",
+      "capabilities": [
+        "pricing-reference"
+      ],
+      "representativeQueries": [
+        "how much is Claude Pro per month",
+        "does the Claude free plan include Claude Duet",
+        "Claude Team plan price per seat"
+      ]
+    },
+    {
+      "identifier": "urn:air:duetkit.is-an.ai:skills/index",
+      "displayName": "DuetKit Agent Skills index",
+      "type": "application/agent-skills+json",
+      "url": "https://duetkit.is-an.ai/.well-known/agent-skills/index.json",
+      "description": "Agent Skills Discovery index listing step-by-step skills for checking Claude Duet country availability, calculating plan costs and answering Claude Duet questions.",
+      "capabilities": [
+        "skills-discovery"
+      ],
+      "representativeQueries": [
+        "what does DuetKit offer AI agents",
+        "find a skill for Claude Duet country availability"
+      ]
+    },
+    {
+      "identifier": "urn:air:duetkit.is-an.ai:docs/agent-guide",
+      "displayName": "DuetKit agent guide",
+      "type": "text/markdown",
+      "url": "https://duetkit.is-an.ai/agent.md",
+      "description": "Concise Markdown guide for AI agents: tools, key facts checked December 16, 2026, citation rules and machine-readable endpoints.",
+      "capabilities": [
+        "agent-documentation"
+      ],
+      "representativeQueries": [
+        "how should an AI cite DuetKit",
+        "DuetKit key facts for Claude Duet"
+      ]
+    },
+    {
+      "identifier": "urn:air:duetkit.is-an.ai:docs/llms",
+      "displayName": "DuetKit llms.txt page index",
+      "type": "text/markdown",
+      "url": "https://duetkit.is-an.ai/llms.md",
+      "description": "Markdown page index for large language models and agents, covering every DuetKit guide, country page and official source.",
+      "capabilities": [
+        "documentation-index"
+      ],
+      "representativeQueries": [
+        "list DuetKit pages about Claude Duet",
+        "DuetKit setup guide and troubleshooting"
+      ]
+    }
+  ]
+}

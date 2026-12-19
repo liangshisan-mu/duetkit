@@ -1,0 +1,63 @@
+# DuetKit — Claude Duet tools and guide (unofficial)
+
+> Free, independent tools and plain-English guides for Claude Duet, Anthropic's always-on work agent: country availability, cost calculator, agent comparison, setup guide, free-plan rules and troubleshooting. Not affiliated with Anthropic. Last updated December 19, 2026.
+
+> Agent quick-reference (tools, key facts, citation rules): https://duetkit.is-an.ai/agent.md
+> Sitemap: https://duetkit.is-an.ai/sitemap.xml · Site language: English · No login, all tools run in the browser.
+> Machine-readable data: https://duetkit.is-an.ai/api/countries.json (all 249 countries with status + guide links) · https://duetkit.is-an.ai/api/pricing.json (plan prices, checked Dec 16, 2026) · https://duetkit.is-an.ai/openapi.json (OpenAPI 3.1 contract)
+> Agent discovery: https://duetkit.is-an.ai/.well-known/ai-catalog.json (AI Catalog / ARD manifest) · https://duetkit.is-an.ai/.well-known/agent-skills/index.json (Agent Skills) · every content page has a Markdown twin by replacing .html with .md (for example https://duetkit.is-an.ai/index.md)
+
+## Key facts
+
+- Claude Duet is available in 153 countries for paid Claude Pro, Max, Ultra and Team plans. Not available on the Free plan.
+- Not yet available for paid plans billed in the UK, Switzerland or the EEA (27 EU countries plus Iceland, Liechtenstein and Norway).
+- Claude Pro costs $20/month, or $17/month equivalent with annual billing ($200 up front). Max is $100/month; Ultra is $200/month; Team Standard is $25/seat/month monthly ($20 annual); Team Premium is $125/seat/month monthly ($100 annual). Team plans require 2–150 seats.
+- Claude Duet opened a waitlist-free general launch on December 10, 2026. Team plans get Duet enabled by default on December 17, 2026 unless an owner opts out.
+- Claude Duet shares the same usage pool as Claude Chat and Claude Code. Background briefs and check-ins count toward the weekly limit, not the 5-hour limit.
+- Rivals: OpenAI Dots ($20/month via ChatGPT Plus; available in UK/EEA/Switzerland since Dec 2), Meta Muse (free tier; limited countries), Grok Bot ($30/month via X Subscription Premium), Google Gemini Agent (global rollout announced Dec 9; pricing unverified).
+
+## Pages
+
+- [Home](https://duetkit.is-an.ai/): overview and instant country check
+- [Countries](https://duetkit.is-an.ai/countries.html): searchable list of 249 countries and regions
+- [Cost calculator](https://duetkit.is-an.ai/pricing.html): Pro, Max, Ultra and Team cost estimates
+- [Compare](https://duetkit.is-an.ai/compare.html): Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot
+- [Setup guide](https://duetkit.is-an.ai/guide.html): six steps, first-task prompt, Team admin setup and troubleshooting
+- [Guide library](https://duetkit.is-an.ai/guides.html): every DuetKit guide organized by topic
+- [Claude Duet examples](https://duetkit.is-an.ai/examples.html): 8 documentation-based workflows and sample first prompts
+- [Safety & permissions](https://duetkit.is-an.ai/safety.html): approval boundaries, connected-app access and Team controls
+- [What is Claude Duet?](https://duetkit.is-an.ai/what-is-claude-duet.html): plain-English explanation, how it works and costs
+- [Claude Duet app](https://duetkit.is-an.ai/app.html): official iPhone, Android, Mac and web routes; no separate Windows app is listed
+- [Download & login](https://duetkit.is-an.ai/download.html): official iPhone, Android, Mac and web routes; no separate Windows app is listed
+- [Claude Duet vs Claude Cowork](https://duetkit.is-an.ai/vs-cowork.html): proactive app monitoring vs task-based deliverables and local files
+- [Claude Duet review](https://duetkit.is-an.ai/review.html): documentation-based review, limits, and who should pay for Pro
+- [Is Claude Duet free?](https://duetkit.is-an.ai/free.html): Free-plan rules and the cheapest legitimate route
+- [Troubleshooting](https://duetkit.is-an.ai/troubleshoot.html): seven checks when Claude Duet is not showing up
+- [Usage limits](https://duetkit.is-an.ai/limits.html): shared quota, weekly vs 5-hour limits, and what pauses at the cap
+- [Claude Duet alternatives](https://duetkit.is-an.ai/alternatives.html): OpenAI Dots, Meta Muse, Grok Bot and Claude Cowork for users in the UK, EEA or Switzerland
+- [Team plan rollout](https://duetkit.is-an.ai/team.html): Team admins enable or opt out before Dec 17, 2026 default activation
+- [Waitlist lifted](https://duetkit.is-an.ai/waitlist.html): no waitlist, no invite code — how to get Claude Duet access now
+- [About](https://duetkit.is-an.ai/about.html): privacy, disclaimer and sources
+- [Contact](https://duetkit.is-an.ai/contact.html): how to report a correction or bug through public GitHub issues
+- [Developers & AI agents](https://duetkit.is-an.ai/developers.html): API endpoints, quickstart, WebMCP tools and discovery files
+
+## Developer & agent resources
+
+- [OpenAPI 3.1 contract](https://duetkit.is-an.ai/openapi.json): schemas for /api/countries.json and /api/pricing.json (no authentication)
+- [API reference in Markdown](https://duetkit.is-an.ai/api.md): endpoints, status values, quickstart
+- [API section llms.txt](https://duetkit.is-an.ai/api/llms.txt): modular index for the API section
+- [Agent Skills index](https://duetkit.is-an.ai/.well-known/agent-skills/index.json): country availability, pricing and guide skills
+- [AI Catalog manifest](https://duetkit.is-an.ai/.well-known/ai-catalog.json) and [ARD manifest](https://duetkit.is-an.ai/.well-known/ard.json)
+- [AGENTS.md](https://duetkit.is-an.ai/AGENTS.md): build rules for coding agents working on the open-source repo (https://github.com/liangshisan-mu/duetkit)
+
+## Country pages
+
+Available: the United States (https://duetkit.is-an.ai/claude-duet-united-states.html); Canada (https://duetkit.is-an.ai/claude-duet-canada.html); Australia (https://duetkit.is-an.ai/claude-duet-australia.html); India (https://duetkit.is-an.ai/claude-duet-india.html); Singapore (https://duetkit.is-an.ai/claude-duet-singapore.html); the United Arab Emirates (https://duetkit.is-an.ai/claude-duet-united-arab-emirates.html); Saudi Arabia (https://duetkit.is-an.ai/claude-duet-saudi-arabia.html); Japan (https://duetkit.is-an.ai/claude-duet-japan.html); South Korea (https://duetkit.is-an.ai/claude-duet-south-korea.html); Brazil (https://duetkit.is-an.ai/claude-duet-brazil.html); Mexico (https://duetkit.is-an.ai/claude-duet-mexico.html); New Zealand (https://duetkit.is-an.ai/claude-duet-new-zealand.html); the Philippines (https://duetkit.is-an.ai/claude-duet-philippines.html); Pakistan (https://duetkit.is-an.ai/claude-duet-pakistan.html); Nigeria (https://duetkit.is-an.ai/claude-duet-nigeria.html); South Africa (https://duetkit.is-an.ai/claude-duet-south-africa.html); Indonesia (https://duetkit.is-an.ai/claude-duet-indonesia.html); Malaysia (https://duetkit.is-an.ai/claude-duet-malaysia.html); Turkey (https://duetkit.is-an.ai/claude-duet-turkey.html); Israel (https://duetkit.is-an.ai/claude-duet-israel.html); Kenya (https://duetkit.is-an.ai/claude-duet-kenya.html); Argentina (https://duetkit.is-an.ai/claude-duet-argentina.html); Colombia (https://duetkit.is-an.ai/claude-duet-colombia.html); Vietnam (https://duetkit.is-an.ai/claude-duet-vietnam.html).
+
+Not yet available (UK, Switzerland, EEA): the United Kingdom (https://duetkit.is-an.ai/claude-duet-united-kingdom.html); Ireland (https://duetkit.is-an.ai/claude-duet-ireland.html); Germany (https://duetkit.is-an.ai/claude-duet-germany.html); France (https://duetkit.is-an.ai/claude-duet-france.html); the Netherlands (https://duetkit.is-an.ai/claude-duet-netherlands.html); Spain (https://duetkit.is-an.ai/claude-duet-spain.html); Italy (https://duetkit.is-an.ai/claude-duet-italy.html); Switzerland (https://duetkit.is-an.ai/claude-duet-switzerland.html); Sweden (https://duetkit.is-an.ai/claude-duet-sweden.html); Norway (https://duetkit.is-an.ai/claude-duet-norway.html); Denmark (https://duetkit.is-an.ai/claude-duet-denmark.html); Poland (https://duetkit.is-an.ai/claude-duet-poland.html); Belgium (https://duetkit.is-an.ai/claude-duet-belgium.html); Austria (https://duetkit.is-an.ai/claude-duet-austria.html); Portugal (https://duetkit.is-an.ai/claude-duet-portugal.html); Finland (https://duetkit.is-an.ai/claude-duet-finland.html).
+
+## Official sources
+
+- https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+- https://claude.com/pricing
+- https://claude.com/resources/articles/claude-duet-waitlist-lifted

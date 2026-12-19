@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>DuetKit API &amp; Developer Docs — Claude Duet Data</title>
+<meta name="description" content="Free read-only JSON API for Claude Duet country availability and pricing, plus OpenAPI, llms.txt, Agent Skills and WebMCP tools for AI agents.">
+<link rel="canonical" href="https://duetkit.is-an.ai/developers.html">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="alternate" type="text/markdown" href="https://duetkit.is-an.ai/developers.md">
+<meta name="theme-color" content="#1558e0">
+<script>
+  // Theme boot: apply saved or system theme before first paint (no FOUC).
+  (function () {
+    try {
+      var t = localStorage.getItem("duetkit-theme");
+      if (t !== "dark" && t !== "light") t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      if (t === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", "#061326");
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DuetKit">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="DuetKit API &amp; Developer Docs — Claude Duet Data">
+<meta property="og:description" content="Free read-only JSON API for Claude Duet country availability and pricing, plus OpenAPI, llms.txt, Agent Skills and WebMCP tools for AI agents.">
+<meta property="og:url" content="https://duetkit.is-an.ai/developers.html">
+<meta property="og:image" content="https://duetkit.is-an.ai/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DuetKit API &amp; Developer Docs — Claude Duet Data">
+<meta name="twitter:description" content="Free read-only JSON API for Claude Duet country availability and pricing, plus OpenAPI, llms.txt, Agent Skills and WebMCP tools for AI agents.">
+<meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
+<meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="stylesheet" href="assets/styles.css?v=b1b643fb">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "DuetKit API and developer docs",
+  "name": "DuetKit API & Developer Docs",
+  "url": "https://duetkit.is-an.ai/developers.html",
+  "description": "Public, read-only JSON API for Claude Duet country availability and pricing, plus OpenAPI, llms.txt, Agent Skills and WebMCP tools.",
+  "inLanguage": "en",
+  "dateModified": "2026-12-19",
+  "author": {"@type": "Organization", "name": "DuetKit", "url": "https://duetkit.is-an.ai/"},
+  "publisher": {"@type": "Organization", "name": "DuetKit", "url": "https://duetkit.is-an.ai/", "logo": "https://duetkit.is-an.ai/og.png"},
+  "isPartOf": {"@type": "WebSite", "name": "DuetKit", "url": "https://duetkit.is-an.ai/"},
+  "about": {"@type": "WebAPI", "name": "DuetKit API", "documentation": "https://duetkit.is-an.ai/openapi.json"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://duetkit.is-an.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Developers",
+      "item": "https://duetkit.is-an.ai/developers.html"
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CVE8RLJ3WK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CVE8RLJ3WK');
+  gtag('config', 'AW-18638722195');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announce">
+  <div class="container">
+    <span><b>Updated Dec 16, 2026:</b> Anthropic's official list has 153 countries. UK, Switzerland and the EEA are still out.</span>
+    <a href="countries.html">Search all 249 countries →</a>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="./" aria-label="DuetKit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#0B2B6B"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#bg)"/><circle cx="25" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="39" cy="32" r="12" fill="none" stroke="#7DD3FC" stroke-width="5"/></svg>
+      DuetKit <small>Unofficial</small>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="countries.html">Countries</a></li>
+        <li><a href="pricing.html">Cost calculator</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="guide.html">Setup guide</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="countries.html">Countries</a>
+    <a href="pricing.html">Cost calculator</a>
+    <a href="compare.html">Compare agents</a>
+    <a href="guide.html">Setup guide</a>
+    <a href="about.html">About &amp; sources</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-head">
+  <div class="container">
+    <div class="breadcrumb"><a href="./">Home</a> / Developers</div>
+    <div class="eyebrow">Developer &amp; AI agent docs</div>
+    <h1>DuetKit API for developers and AI agents</h1>
+    <p class="lead">Two free, read-only JSON endpoints for Claude Duet country availability and plan pricing — no API key, no sign-up, no rate-limit gate. Built so a script or an AI agent can answer "does Duet work here, and what does it cost?" in one request.</p>
+  </div>
+</section>
+
+<section class="section tight" style="padding-top:30px;">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <h2>Quickstart</h2>
+        <p>Everything is a plain <code>GET</code> returning <code>application/json</code>. The base URL is <code>https://duetkit.is-an.ai</code>.</p>
+        <pre class="prompt-box"><code>curl -s https://duetkit.is-an.ai/api/countries.json
+curl -s https://duetkit.is-an.ai/api/pricing.json</code></pre>
+        <p>Look up one country in Node.js 18+ or a browser:</p>
+        <pre class="prompt-box"><code>const data = await (await fetch(
+  "https://duetkit.is-an.ai/api/countries.json"
+)).json();
+const uk = data.countries.find(c =&gt; c.code === "GB");
+console.log(uk.status, uk.note);</code></pre>
+        <p><strong>Versioning.</strong> Pin the major version in the path: <code>/v1/countries.json</code> and <code>/v1/pricing.json</code> serve the same immutable JSON as the unversioned <code>/api/*</code> aliases. A breaking change would ship under <code>/v2/</code>; the <code>checked</code> field inside each payload carries the data date.</p>
+      </div>
+      <div class="card soft">
+        <h3>Authentication</h3>
+        <p><strong>None required.</strong> There are no accounts, API keys, tokens or OAuth flows. All endpoints are public, read-only and safe to call without credentials.</p>
+        <p class="small muted">The site is a static export hosted on a CDN. Only the documented paths return data; unknown paths may fall back to the homepage HTML, so check that the response is JSON.</p>
+        <h3 class="mt-3">Contract and discovery</h3>
+        <ul style="margin:0;padding-left:20px;display:grid;gap:8px;">
+          <li><a href="openapi.json">OpenAPI 3.1 contract</a> — schemas, operation IDs and examples.</li>
+          <li><a href=".well-known/ai-catalog.json">AI Catalog manifest</a> — every machine-readable resource.</li>
+          <li><a href=".well-known/agent-skills/index.json">Agent Skills index</a> — step-by-step skills for agents.</li>
+          <li><a href="llms.txt">llms.txt</a> and <a href="agent.md">agent.md</a> — page index and quick facts.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Endpoints</div>
+        <h2>What you can call</h2>
+      </div>
+      <p class="muted">Checked December 16, 2026 against Anthropic's Help Center and Claude pricing page.</p>
+    </div>
+    <div class="card" style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.92rem;">
+        <thead>
+          <tr>
+            <th style="text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);">Method</th>
+            <th style="text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);">Path</th>
+            <th style="text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);">Returns</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>GET</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>/api/countries.json</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);">249 countries and regions with <code>code</code>, <code>name</code>, <code>status</code> (<code>available</code> 153 · <code>excluded</code> 32 · <code>other</code> 64), <code>note</code> and an optional guide <code>page</code>.</td>
+          </tr>
+          <tr>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>GET</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>/api/pricing.json</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);">Claude Free, Pro, Max, Ultra, Team Standard/Premium and Enterprise prices in USD excluding tax, each with <code>includes_duet</code>.</td>
+          </tr>
+          <tr>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>GET</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>/v1/countries.json</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);">Versioned alias of <code>/api/countries.json</code> — same payload, stable major-version path.</td>
+          </tr>
+          <tr>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>GET</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>/v1/pricing.json</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);">Versioned alias of <code>/api/pricing.json</code>.</td>
+          </tr>
+          <tr>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>GET</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>/openapi.json</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);">OpenAPI 3.1 document describing the versioned and unversioned endpoints.</td>
+          </tr>
+          <tr>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>GET</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>/api.md</code></td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);">Markdown API reference, plus <code>/api/llms.txt</code> for section-level discovery.</td>
+          </tr>
+          <tr>
+            <td style="padding:8px 10px;"><code>GET</code></td>
+            <td style="padding:8px 10px;"><code>/.well-known/*</code></td>
+            <td style="padding:8px 10px;">AI Catalog, ARD manifest, RFC 9727 API catalog and Agent Skills index.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Country status values</h3>
+        <ul style="margin:0;padding-left:20px;display:grid;gap:8px;">
+          <li><code>available</code> — included with paid Claude Pro, Max, Ultra and Team plans billed in that country (153 countries).</li>
+          <li><code>excluded</code> — not yet available: the UK, Switzerland and the 30 EEA countries (32 total). No date announced.</li>
+          <li><code>other</code> — not on Anthropic's official 153-country list (64 countries and regions).</li>
+        </ul>
+        <p class="small muted" style="margin-top:12px;">Eligibility follows the billing country of the paid Claude plan. DuetKit does not advise on circumventing regional availability.</p>
+      </div>
+      <div class="card">
+        <h3>Pricing fields</h3>
+        <ul style="margin:0;padding-left:20px;display:grid;gap:8px;">
+          <li><code>individual</code> — <code>price_monthly</code>, <code>annual_upfront</code>, <code>annual_effective_monthly</code>, <code>includes_duet</code>.</li>
+          <li><code>team.seats</code> — minimum 2, maximum 150 seats.</li>
+          <li><code>team.standard</code> — $25/seat/month monthly, $20 annual.</li>
+          <li><code>team.premium</code> — $125/seat/month monthly, $100 annual.</li>
+          <li><code>enterprise</code> — custom pricing, billed annually, private beta.</li>
+        </ul>
+        <p class="small muted" style="margin-top:12px;">Claude Duet has no separate fee and is not included on the Free plan. Need an interactive estimate? Use the <a href="pricing.html">cost calculator</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Browser agents</div>
+        <h2>WebMCP tools registered in the page</h2>
+      </div>
+      <p class="muted">When a browser supports WebMCP, the shared <code>main.js</code> script exposes four read-only tools through <code>document.modelContext.registerTool</code>.</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3><code>check_duet_country_availability</code></h3>
+        <p>Accepts a country name or ISO code and returns availability status, note and source.</p>
+        <h3><code>search_duet_countries</code></h3>
+        <p>Searches the 249-country dataset with an optional status filter and result limit.</p>
+      </div>
+      <div class="card">
+        <h3><code>estimate_claude_duet_cost</code></h3>
+        <p>Estimates monthly or annual cost for Free, Pro, Max, Ultra, Team Standard or Team Premium, including seat totals.</p>
+        <h3><code>get_claude_duet_quick_facts</code></h3>
+        <p>Returns the key checked facts and source links for quick answers.</p>
+      </div>
+    </div>
+    <div class="callout mt-3">
+      <h3>Markdown twins for every page</h3>
+      <p>Every indexable page has a Markdown version: replace <code>.html</code> with <code>.md</code> (for example <a href="pricing.md">pricing.md</a> or <a href="index.md">index.md</a>). Each HTML page advertises its twin with <code>&lt;link rel="alternate" type="text/markdown"&gt;</code>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <h2>Source code and corrections</h2>
+        <p>The site is open on GitHub: <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener">github.com/liangshisan-mu/duetkit</a>. It includes <code>AGENTS.md</code> with build rules for coding agents, plus the generator scripts that produce the JSON endpoints and the AgentReady files.</p>
+        <p class="small muted">DuetKit is independent and not affiliated with Anthropic. If an official page disagrees with this API, the official page is correct.</p>
+      </div>
+      <div>
+        <h2>Citation</h2>
+        <p>Cite the dataset and the checked date: "DuetKit, Claude Duet country availability (checked December 16, 2026), https://duetkit.is-an.ai/api/countries.json". For prices use "DuetKit, Claude Duet pricing reference (checked December 16, 2026)".</p>
+        <p><a href="contact.html">Report a wrong price or missing country →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight adsterra-ad-section" aria-label="Sponsored content">
+  <div class="container">
+    <div class="ad-shell">
+    <div class="ad-label">Sponsored</div>
+    <div class="ad-slot">
+      <script>
+        (function () {
+          var wide = window.innerWidth >= 768;
+          var key = wide ? 'f44dd537e7b993096d42baa0e522245a' : 'b7298010184bf27bcca86b2df9737286';
+          window.atOptions = { key: key, format: 'iframe', height: wide ? 90 : 50, width: wide ? 728 : 320, params: {} };
+          document.write('<scr' + 'ipt data-cfasync="false" src="https://bauval.org/22/' + key + '"><\/scr' + 'ipt>');
+        })();
+      </script>
+    </div>
+    <div class="ad-native">
+      <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/e1e3dfb6d10c48bbdbb1510e3a26ecf1"></script>
+      <div id="container-e1e3dfb6d10c48bbdbb1510e3a26ecf1"></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./" aria-label="DuetKit home">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#fg)"/><circle cx="25" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="39" cy="32" r="12" fill="none" stroke="#0B2B6B" stroke-width="5"/></svg>
+          DuetKit <small>Unofficial</small>
+        </a>
+        <p class="mt-2">Free, independent tools and plain-English guides for Claude Duet — the always-on work agent from Anthropic.</p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="countries.html">Country availability</a></li>
+          <li><a href="pricing.html">Cost calculator</a></li>
+          <li><a href="compare.html">Agent comparison</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul>
+          <li><a href="guides.html">All guides</a></li>
+          <li><a href="guide.html">Setup guide</a></li>
+          <li><a href="what-is-claude-duet.html">What is Claude Duet?</a></li>
+          <li><a href="limits.html">Usage limits</a></li>
+          <li><a href="troubleshoot.html">Troubleshooting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official sources</h4>
+        <ul>
+          <li><a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Anthropic help center</a></li>
+          <li><a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude pricing</a></li>
+          <li><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener">Dec 10 launch note</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DuetKit. Independent fan-made resource.</span>
+      <span>Last updated December 19, 2026</span>
+    </div>
+    <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a>.</p>
+  </div>
+</footer>
+
+<script src="assets/main.js?v=8d826a5e"></script>
+</body>
+</html>

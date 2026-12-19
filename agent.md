@@ -1,7 +1,7 @@
 # DuetKit — Agent Guide
 
 > Machine-readable entry point for AI agents and assistants. Human docs: https://duetkit.is-an.ai/
-> Last updated: 2026-12-19 (facts checked against official sources on 2026-12-17).
+> Last updated: 2026-12-19 (facts checked against official sources on 2026-12-16).
 
 ## What this site is
 
@@ -42,15 +42,34 @@ Canonical list with page links: https://duetkit.is-an.ai/llms.txt
 
 ## What this site does NOT offer
 
-- No interactive API, no user accounts, no server-side data collection beyond the site's analytics (Google Analytics 4).
+- No user accounts, no logins, no write actions and no server-side data collection beyond the site's analytics (Google Analytics 4). The JSON API is public, read-only and needs no API key.
 - No instructions for bypassing regional availability.
 - No Anthropic affiliation or endorsement.
+
+## WebMCP browser tools
+
+When the browser supports WebMCP, `assets/main.js` registers four read-only tools through `document.modelContext.registerTool`:
+
+| Tool | What it does |
+|---|---|
+| `check_duet_country_availability` | Country name or ISO code → availability status, note and source |
+| `search_duet_countries` | Search or filter the 249-country dataset by query and status |
+| `estimate_claude_duet_cost` | Plan + billing + seats → monthly/annual USD estimate and Duet eligibility |
+| `get_claude_duet_quick_facts` | Overview, availability, pricing or sources quick reference |
 
 ## Machine-readable endpoints
 
 - https://duetkit.is-an.ai/api/countries.json — 249 countries: `{ code, name, status: available|excluded|other, note, page }` plus summary counts and sources
 - https://duetkit.is-an.ai/api/pricing.json — individual and Team plan prices in USD, annual options, seat limits, checked date
-- https://duetkit.is-an.ai/llms.txt — concise site summary for LLMs
+- https://duetkit.is-an.ai/openapi.json — OpenAPI 3.1 contract for both JSON endpoints (no authentication)
+- https://duetkit.is-an.ai/developers.html — developer portal and quickstart (Markdown twin: /developers.md)
+- https://duetkit.is-an.ai/api.md — Markdown API reference
+- https://duetkit.is-an.ai/.well-known/ai-catalog.json — AI Catalog manifest listing every machine-readable resource (ARD twin: /.well-known/ard.json)
+- https://duetkit.is-an.ai/.well-known/api-catalog — RFC 9727 API catalog
+- https://duetkit.is-an.ai/.well-known/agent-skills/index.json — Agent Skills Discovery index (v0.2.0)
+- https://duetkit.is-an.ai/llms.txt — concise site summary for LLMs (Markdown twin: /llms.md)
+- https://duetkit.is-an.ai/AGENTS.md — build/operating rules for coding agents working on the open-source repo (https://github.com/liangshisan-mu/duetkit)
 - https://duetkit.is-an.ai/sitemap.xml — all indexable URLs
 - https://duetkit.is-an.ai/robots.txt — crawl rules (all crawlers welcome)
-- JSON-LD on pages: `Organization`, `WebSite`, `BreadcrumbList`, `FAQPage`, `WebPage`, `AboutPage`, `CollectionPage`
+- Markdown twins: every indexable page has a `.md` version and advertises it with `<link rel="alternate" type="text/markdown">` (for example `/index.md`, `/pricing.md`, `/countries.md`)
+- JSON-LD on pages: `Organization`, `WebSite`, `BreadcrumbList`, `FAQPage`, `WebPage`, `AboutPage`, `ContactPage`, `CollectionPage`, `TechArticle`

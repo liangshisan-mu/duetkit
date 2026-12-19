@@ -2,8 +2,15 @@ User-agent: *
 Allow: /
 
 # LLM / agent resources
-# llms.txt: https://duetkit.is-an.ai/llms.txt
-# agent.md:  https://duetkit.is-an.ai/agent.md
-# data:      https://duetkit.is-an.ai/api/countries.json · /api/pricing.json
+# llms.txt:     https://duetkit.is-an.ai/llms.txt
+# agent.md:     https://duetkit.is-an.ai/agent.md
+# AGENTS.md:    https://duetkit.is-an.ai/AGENTS.md
+# OpenAPI:      https://duetkit.is-an.ai/openapi.json
+# AI Catalog:   https://duetkit.is-an.ai/.well-known/ai-catalog.json
+# Agent Skills: https://duetkit.is-an.ai/.well-known/agent-skills/index.json
+# data:         https://duetkit.is-an.ai/api/countries.json · /api/pricing.json
+# Every content page also has a Markdown twin (append .md to the page URL).
+
+Agentmap: https://duetkit.is-an.ai/.well-known/ai-catalog.json
 
 Sitemap: https://duetkit.is-an.ai/sitemap.xml

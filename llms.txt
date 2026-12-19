@@ -1,10 +1,11 @@
 # DuetKit — Claude Duet tools and guide (unofficial)
 
-> Free, independent tools and plain-English guides for Claude Duet, Anthropic's always-on work agent: country availability, cost calculator, agent comparison, setup guide, free-plan rules and troubleshooting. Not affiliated with Anthropic. Last updated December 17, 2026.
+> Free, independent tools and plain-English guides for Claude Duet, Anthropic's always-on work agent: country availability, cost calculator, agent comparison, setup guide, free-plan rules and troubleshooting. Not affiliated with Anthropic. Last updated December 19, 2026.
 
 > Agent quick-reference (tools, key facts, citation rules): https://duetkit.is-an.ai/agent.md
 > Sitemap: https://duetkit.is-an.ai/sitemap.xml · Site language: English · No login, all tools run in the browser.
-> Machine-readable data: https://duetkit.is-an.ai/api/countries.json (all 249 countries with status + guide links) · https://duetkit.is-an.ai/api/pricing.json (plan prices, checked Dec 16, 2026)
+> Machine-readable data: https://duetkit.is-an.ai/api/countries.json (all 249 countries with status + guide links) · https://duetkit.is-an.ai/api/pricing.json (plan prices, checked Dec 16, 2026) · https://duetkit.is-an.ai/openapi.json (OpenAPI 3.1 contract)
+> Agent discovery: https://duetkit.is-an.ai/.well-known/ai-catalog.json (AI Catalog / ARD manifest) · https://duetkit.is-an.ai/.well-known/agent-skills/index.json (Agent Skills) · every content page has a Markdown twin by replacing .html with .md (for example https://duetkit.is-an.ai/index.md)
 
 ## Key facts
 
@@ -37,6 +38,17 @@
 - [Team plan rollout](https://duetkit.is-an.ai/team.html): Team admins enable or opt out before Dec 17, 2026 default activation
 - [Waitlist lifted](https://duetkit.is-an.ai/waitlist.html): no waitlist, no invite code — how to get Claude Duet access now
 - [About](https://duetkit.is-an.ai/about.html): privacy, disclaimer and sources
+- [Contact](https://duetkit.is-an.ai/contact.html): how to report a correction or bug through public GitHub issues
+- [Developers & AI agents](https://duetkit.is-an.ai/developers.html): API endpoints, quickstart, WebMCP tools and discovery files
+
+## Developer & agent resources
+
+- [OpenAPI 3.1 contract](https://duetkit.is-an.ai/openapi.json): schemas for /api/countries.json and /api/pricing.json (no authentication)
+- [API reference in Markdown](https://duetkit.is-an.ai/api.md): endpoints, status values, quickstart
+- [API section llms.txt](https://duetkit.is-an.ai/api/llms.txt): modular index for the API section
+- [Agent Skills index](https://duetkit.is-an.ai/.well-known/agent-skills/index.json): country availability, pricing and guide skills
+- [AI Catalog manifest](https://duetkit.is-an.ai/.well-known/ai-catalog.json) and [ARD manifest](https://duetkit.is-an.ai/.well-known/ard.json)
+- [AGENTS.md](https://duetkit.is-an.ai/AGENTS.md): build rules for coding agents working on the open-source repo (https://github.com/liangshisan-mu/duetkit)
 
 ## Country pages
 

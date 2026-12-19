@@ -1,0 +1,22 @@
+# DuetKit API — llms.txt
+
+> Section index for DuetKit's public data endpoints and agent integration files. Last updated December 19, 2026.
+
+## API docs
+
+- [Developer guide](https://duetkit.is-an.ai/developers.html): endpoints, quickstart, WebMCP tools and discovery files
+- [API reference (Markdown)](https://duetkit.is-an.ai/api.md): endpoints, status values, pricing rules
+- [OpenAPI 3.1 contract](https://duetkit.is-an.ai/openapi.json): machine-readable schema for both JSON endpoints
+
+## Data endpoints
+
+- [Countries JSON](https://duetkit.is-an.ai/api/countries.json): 249 countries, 153 available, 32 not yet available, checked 2026-12-16
+- [Pricing JSON](https://duetkit.is-an.ai/api/pricing.json): Claude plan prices in USD excluding tax, checked 2026-12-16
+
+## Agent discovery
+
+- [Agent quick reference](https://duetkit.is-an.ai/agent.md)
+- [Agent Skills index](https://duetkit.is-an.ai/.well-known/agent-skills/index.json)
+- [AI Catalog manifest](https://duetkit.is-an.ai/.well-known/ai-catalog.json)
+- [ARD manifest](https://duetkit.is-an.ai/.well-known/ard.json)
+- [Full site llms.txt](https://duetkit.is-an.ai/llms.txt)
