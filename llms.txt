@@ -2,6 +2,9 @@
 
 > Free, independent tools and plain-English guides for Claude Duet, Anthropic's always-on work agent: country availability, cost calculator, agent comparison, setup guide, free-plan rules and troubleshooting. Not affiliated with Anthropic. Last updated December 17, 2026.
 
+> Agent quick-reference (tools, key facts, citation rules): https://duetkit.is-an.ai/agent.md
+> Sitemap: https://duetkit.is-an.ai/sitemap.xml · Site language: English · No login, all tools run in the browser.
+
 ## Key facts
 
 - Claude Duet is available in 153 countries for paid Claude Pro, Max, Ultra and Team plans. Not available on the Free plan.

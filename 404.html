@@ -3,10 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Page not found — DuetKit</title>
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#1558e0">
+<script>
+  // Theme boot: apply saved or system theme before first paint (no FOUC).
+  (function () {
+    try {
+      var t = localStorage.getItem("duetkit-theme");
+      if (t !== "dark" && t !== "light") t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      if (t === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", "#061326");
+      }
+    } catch (e) {}
+  })();
+</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/styles.css?v=88d15c82">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CVE8RLJ3WK"></script>
 <script>

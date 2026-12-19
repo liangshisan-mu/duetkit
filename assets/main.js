@@ -1,8 +1,54 @@
-/* DuetKit shared helpers */
+/* DuetKit shared helpers: theme toggle, analytics events, navigation, country data. */
 (function () {
   "use strict";
 
-  // Mobile navigation
+  var api = window.DuetKit || {};
+
+  // Analytics helper — safe no-op when gtag is blocked or absent.
+  // Funnel: page_view -> country_check -> pricing_calc -> outbound_official
+  api.track = function (name, params) {
+    try {
+      if (typeof window.gtag === "function") window.gtag("event", name, params || {});
+    } catch (e) { /* never break the UI for analytics */ }
+  };
+
+  // ---------- Theme (light / dark) ----------
+  var root = document.documentElement;
+  var themeMeta = document.querySelector('meta[name="theme-color"]:not([media])');
+
+  function currentTheme() {
+    return root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+  }
+
+  function syncToggleLabel() {
+    var theme = currentTheme();
+    document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+      var next = theme === "dark" ? "light" : "dark";
+      btn.setAttribute("aria-label", "Switch to " + next + " theme");
+      btn.setAttribute("title", "Switch to " + next + " theme");
+      btn.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+    });
+  }
+
+  function applyTheme(theme, persist) {
+    root.setAttribute("data-theme", theme);
+    if (themeMeta) themeMeta.setAttribute("content", theme === "dark" ? "#061326" : "#1558e0");
+    if (persist) {
+      try { localStorage.setItem("duetkit-theme", theme); } catch (e) {}
+    }
+    syncToggleLabel();
+  }
+
+  document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var next = currentTheme() === "dark" ? "light" : "dark";
+      applyTheme(next, true);
+      api.track("theme_toggle", { theme: next });
+    });
+  });
+  syncToggleLabel();
+
+  // ---------- Mobile navigation ----------
   var toggle = document.querySelector(".nav-toggle");
   var menu = document.getElementById("mobile-menu");
   if (toggle && menu) {
@@ -10,6 +56,14 @@
       var open = menu.classList.toggle("open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && menu.classList.contains("open")) {
+        menu.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open menu");
+        toggle.focus();
+      }
     });
   }
 
@@ -19,6 +73,25 @@
     var href = (a.getAttribute("href") || "").split("#")[0].split("/").pop();
     if (href && href === path) a.setAttribute("aria-current", "page");
   });
+
+  // ---------- Outbound official-link tracking ----------
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    if (!/^https?:\/\//i.test(href)) return;
+    var host = "";
+    try { host = new URL(href).hostname.replace(/^www\./, ""); } catch (err) { return; }
+    if (/(^|\.)(claude\.com|claude\.ai|anthropic\.com)$/.test(host)) {
+      api.track("outbound_official", {
+        link_url: href,
+        link_text: (a.textContent || "").trim().slice(0, 80),
+        page_path: location.pathname
+      });
+    }
+  });
+
+  window.DuetKit = api;
 
   if (!window.DUET_COUNTRIES) return;
   var raw = window.DUET_COUNTRIES;
@@ -102,7 +175,7 @@
     return "Not listed";
   }
 
-  window.DuetKit = {
+  Object.assign(api, {
     countries: countries,
     supportedCount: supported.size,
     excludedCount: excluded.size,
@@ -113,5 +186,6 @@
     usd: function (n) {
       return "$" + Number(n).toLocaleString("en-US", { maximumFractionDigits: 2, minimumFractionDigits: n % 1 === 0 ? 0 : 2 });
     }
-  };
+  });
+  window.DuetKit = api;
 })();

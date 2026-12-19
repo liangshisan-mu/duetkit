@@ -3,19 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Claude Duet in the UK: Not Available Yet (2026 Status)</title>
-<meta name="description" content="No — Claude Duet is not yet available for plans billed in the United Kingdom. See why, what Anthropic has said, whether a VPN helps and what you can use instead.">
+<meta name="description" content="No — Claude Duet is not yet available for plans billed in the UK. See why, what Anthropic has said, whether a VPN helps and what you can use instead.">
 <link rel="canonical" href="https://duetkit.is-an.ai/claude-duet-united-kingdom.html">
 <meta name="theme-color" content="#1558e0">
+<script>
+  // Theme boot: apply saved or system theme before first paint (no FOUC).
+  (function () {
+    try {
+      var t = localStorage.getItem("duetkit-theme");
+      if (t !== "dark" && t !== "light") t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      if (t === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", "#061326");
+      }
+    } catch (e) {}
+  })();
+</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DuetKit">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="Claude Duet in the UK: Not Available Yet (2026 Status)">
 <meta property="og:description" content="No — Claude Duet is not yet available for plans billed in the United Kingdom. See why, what Anthropic has said, whether a VPN helps and what you can use instead.">
 <meta property="og:url" content="https://duetkit.is-an.ai/claude-duet-united-kingdom.html">
 <meta property="og:image" content="https://duetkit.is-an.ai/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/styles.css">
+<meta name="twitter:title" content="Claude Duet in the UK: Not Available Yet (2026 Status)">
+<meta name="twitter:description" content="No — Claude Duet is not yet available for plans billed in the United Kingdom. See why, what Anthropic has said, whether a VPN helps and what you can use instead.">
+<meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
+<meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
+<link rel="stylesheet" href="assets/styles.css?v=88d15c82">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -76,7 +99,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Claude Duet in the United Kingdom",
+      "name": "United Kingdom",
       "item": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html"
     }
   ]
@@ -117,9 +140,12 @@
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
+    </div>
   </div>
   <div class="mobile-menu" id="mobile-menu">
     <a href="countries.html">Countries</a>
@@ -383,6 +409,6 @@
   </div>
 </footer>
 
-<script src="assets/main.js"></script>
+<script src="assets/main.js?v=ba7c3719"></script>
 </body>
 </html>

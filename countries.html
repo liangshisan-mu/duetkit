@@ -3,19 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claude Duet Countries 2026: 153 Supported Countries (Searchable)</title>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Claude Duet Countries 2026: 153 Supported, 249 Searchable</title>
 <meta name="description" content="Is Claude Duet available in your country? Search 249 countries and regions against Anthropic's official 153-country list. Not yet: UK, Switzerland and the EEA.">
 <link rel="canonical" href="https://duetkit.is-an.ai/countries.html">
 <meta name="theme-color" content="#1558e0">
+<script>
+  // Theme boot: apply saved or system theme before first paint (no FOUC).
+  (function () {
+    try {
+      var t = localStorage.getItem("duetkit-theme");
+      if (t !== "dark" && t !== "light") t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      if (t === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", "#061326");
+      }
+    } catch (e) {}
+  })();
+</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DuetKit">
-<meta property="og:title" content="Claude Duet Countries 2026: 153 Supported Countries (Searchable)">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Claude Duet Countries 2026: 153 Supported, 249 Searchable">
 <meta property="og:description" content="Search every country and region against Anthropic's official Claude Duet availability list.">
 <meta property="og:url" content="https://duetkit.is-an.ai/countries.html">
 <meta property="og:image" content="https://duetkit.is-an.ai/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/styles.css">
+<meta name="twitter:title" content="Claude Duet Countries 2026: 153 Supported, 249 Searchable">
+<meta name="twitter:description" content="Search every country and region against Anthropic's official Claude Duet availability list.">
+<meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
+<meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
+<link rel="stylesheet" href="assets/styles.css?v=88d15c82">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,18 +67,6 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "\">Home<",
-      "item": "https://duetkit.is-an.ai/countries.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "a>",
-      "item": "https://duetkit.is-an.ai/countries.html"
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
       "name": "Countries",
       "item": "https://duetkit.is-an.ai/countries.html"
     }
@@ -97,9 +108,12 @@
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
+    </div>
   </div>
   <div class="mobile-menu" id="mobile-menu">
     <a href="countries.html">Countries</a>
@@ -392,8 +406,8 @@
   </div>
 </footer>
 
-<script src="assets/countries.js"></script>
-<script src="assets/main.js"></script>
+<script src="assets/countries.js?v=84163432"></script>
+<script src="assets/main.js?v=ba7c3719"></script>
 <script>
 (function () {
   var K = window.DuetKit;
@@ -460,11 +474,22 @@
   }
 
   tabs.forEach(function (t) {
-    t.addEventListener("click", function () { filter = t.getAttribute("data-filter"); syncTabs(); render(); });
+    t.addEventListener("click", function () {
+      filter = t.getAttribute("data-filter"); syncTabs(); render();
+      if (K.track) K.track("country_filter", { filter: filter, page_path: location.pathname });
+    });
   });
+  var searchTimer = null;
   search.addEventListener("input", function () {
     if (search.value.trim() && filter !== "all") { filter = "all"; syncTabs(); }
     render();
+    clearTimeout(searchTimer);
+    var q = search.value.trim();
+    if (!q) return;
+    searchTimer = setTimeout(function () {
+      var matches = K.matchCountries(q);
+      if (matches.length && K.track) K.track("country_search", { query_length: q.length, matches: matches.length, first_status: matches[0].status, page_path: location.pathname });
+    }, 700);
   });
   render();
 })();

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <script>
   // is-an.ai hosting falls back to index.html with HTTP 200 for any unknown path.
   // Send those requests to the real 404 page instead of showing a soft-404 copy of the homepage.
@@ -15,26 +16,69 @@
   })();
 </script>
 <title>Claude Duet: Countries, Cost Calculator &amp; Setup Guide (2026)</title>
-<meta name="description" content="Free, independent tools for Claude Duet: check if it works in your country, calculate the real monthly cost, and compare it with OpenAI Dots, Meta Muse and Grok Bot.">
+<meta name="description" content="Free, independent tools for Claude Duet: check your country, calculate the real monthly cost, and compare it with OpenAI Dots, Meta Muse, Grok Bot and Cowork.">
 <link rel="canonical" href="https://duetkit.is-an.ai/">
 <meta name="theme-color" content="#1558e0">
+<script>
+  // Theme boot: apply saved or system theme before first paint (no FOUC).
+  (function () {
+    try {
+      var t = localStorage.getItem("duetkit-theme");
+      if (t !== "dark" && t !== "light") t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      if (t === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", "#061326");
+      }
+    } catch (e) {}
+  })();
+</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DuetKit">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="Claude Duet: Countries, Cost Calculator &amp; Setup Guide (2026)">
 <meta property="og:description" content="Check Claude Duet availability in 153 countries, calculate what it really costs, and see how it compares with the new always-on AI agents.">
 <meta property="og:url" content="https://duetkit.is-an.ai/">
 <meta property="og:image" content="https://duetkit.is-an.ai/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/styles.css">
+<meta name="twitter:title" content="Claude Duet: Countries, Cost Calculator &amp; Setup Guide (2026)">
+<meta name="twitter:description" content="Check Claude Duet availability in 153 countries, calculate what it really costs, and see how it compares with the new always-on AI agents.">
+<meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
+<meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
+<link rel="stylesheet" href="assets/styles.css?v=88d15c82">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "DuetKit",
-  "url": "https://duetkit.is-an.ai/",
-  "description": "Independent tools and plain-English guides for Claude Duet.",
-  "inLanguage": "en"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://duetkit.is-an.ai/#organization",
+      "name": "DuetKit",
+      "url": "https://duetkit.is-an.ai/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://duetkit.is-an.ai/og.png",
+        "width": 1200,
+        "height": 630
+      },
+      "description": "Independent, unofficial tools and plain-English guides for Claude Duet."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://duetkit.is-an.ai/#website",
+      "name": "DuetKit",
+      "url": "https://duetkit.is-an.ai/",
+      "description": "Independent tools and plain-English guides for Claude Duet.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://duetkit.is-an.ai/#organization"
+      }
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -84,9 +128,12 @@
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
+    </div>
   </div>
   <div class="mobile-menu" id="mobile-menu">
     <a href="countries.html">Countries</a>
@@ -417,8 +464,8 @@
   </div>
 </footer>
 
-<script src="assets/countries.js"></script>
-<script src="assets/main.js"></script>
+<script src="assets/countries.js?v=84163432"></script>
+<script src="assets/main.js?v=ba7c3719"></script>
 <script>
 (function () {
   var input = document.getElementById("hero-country");
@@ -432,11 +479,18 @@
     });
   }
 
+  var lastTracked = "";
   function show(c) {
     if (!c) {
+      lastTracked = "";
       result.className = "quick-result";
       result.innerHTML = '<div class="qr-title">No match found</div><div class="qr-note">Try the full country name, or <a href="countries.html">browse all 249 countries</a>.</div>';
       return;
+    }
+    var sig = c.code + ":" + c.status;
+    if (sig !== lastTracked) {
+      lastTracked = sig;
+      if (K.track) K.track("country_check", { country_code: c.code, country_name: c.name, status: c.status, source: "home_quick_check" });
     }
     result.className = "quick-result " + c.status;
     var pillClass = c.status === "available" ? "pill-green" : (c.status === "excluded" ? "pill-amber" : "pill-gray");
@@ -469,7 +523,11 @@
     show(matches[0] || null);
   }
 
-  input.addEventListener("input", update);
+  var inputTimer = null;
+  input.addEventListener("input", function () {
+    clearTimeout(inputTimer);
+    inputTimer = setTimeout(update, 400);
+  });
   document.querySelectorAll(".chip[data-country]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var c = K.byCode(btn.getAttribute("data-country"));
