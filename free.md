@@ -1,6 +1,6 @@
 # Is Claude Duet free? No — here is the cheapest way in
 
-> Source: https://duetkit.is-an.ai/free.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/free.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / Is it free?
 
@@ -18,7 +18,7 @@
  
  Not on Free 
  Cheapest individual plan: Pro, $20/month 
- Checked December 16, 2026 
+ Checked December 22, 2026 
 
 
 
@@ -171,7 +171,7 @@
 
 
 
- Source: [claude.com/pricing](https://claude.com/pricing), checked December 16, 2026. Enterprise pricing is custom and Duet is available to Enterprise customers through Anthropic's private beta.
+ Source: [claude.com/pricing](https://claude.com/pricing), checked December 22, 2026. Enterprise pricing is custom and Duet is available to Enterprise customers through Anthropic's private beta.
 
 
 
@@ -270,7 +270,7 @@
 
 - For one person, start with **Claude Pro at $20/month**; choose annual billing only if you are ready to commit $200 up front.
 
-- On Team, ask an owner to enable Duet under **Organization settings → Products → Claude Duet**, or wait for the default switch on December 17, 2026.
+- On Team, ask an owner to turn Duet on under **Organization settings → Products → Claude Duet** — eligible Team plans switched it on by default on December 17, 2026 unless the owner opted out.
 
 - Open **claude.ai/duet** or the iOS, Android or Mac app using the same paid account — there is no separate Duet login.
 

@@ -4,7 +4,7 @@
     "title": "DuetKit API — Claude Duet country availability & pricing",
     "version": "1.0.0",
     "summary": "Free, read-only JSON endpoints for Claude Duet country eligibility and plan pricing.",
-    "description": "DuetKit is an independent, unofficial reference for Claude Duet. This API serves two static JSON documents: Claude Duet availability for all 249 countries and regions (153 available, 32 not yet available, 64 not listed) and a structured pricing reference for Claude Pro, Max, Ultra, Team and Enterprise plans. No authentication, API key or account is required. All endpoints are HTTP GET and return application/json. Prices are in USD, exclude tax, and were checked against claude.com/pricing on December 16, 2026. Country eligibility is determined by the billing country of a paid Claude plan and was checked against Anthropic's Help Center on December 16, 2026. Versioning: major version is pinned in the path (/v1/countries.json, /v1/pricing.json); the unversioned /api/* paths and /v1/* serve the same immutable static JSON until a breaking v2 is published.",
+    "description": "DuetKit is an independent, unofficial reference for Claude Duet. This API serves two static JSON documents: Claude Duet availability for all 249 countries and regions (153 available, 32 not yet available, 64 not listed) and a structured pricing reference for Claude Pro, Max, Ultra, Team and Enterprise plans. No authentication, API key or account is required. All endpoints are HTTP GET and return application/json. Prices are in USD, exclude tax, and were checked against claude.com/pricing on December 22, 2026. Country eligibility is determined by the billing country of a paid Claude plan and was checked against Anthropic's Help Center on December 22, 2026. Versioning: major version is pinned in the path (/v1/countries.json, /v1/pricing.json); the unversioned /api/* paths and /v1/* serve the same immutable static JSON until a breaking v2 is published.",
     "contact": {
       "name": "DuetKit",
       "url": "https://github.com/liangshisan-mu/duetkit/issues"
@@ -52,7 +52,7 @@
                   "name": "DuetKit — Claude Duet country availability",
                   "source": "https://duetkit.is-an.ai/countries.html",
                   "officialSource": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-                  "checked": "2026-12-16",
+                  "checked": "2026-12-22",
                   "summary": {
                     "total": 249,
                     "available": 153,
@@ -102,7 +102,7 @@
                   "name": "DuetKit — Claude Duet cost reference",
                   "source": "https://duetkit.is-an.ai/pricing.html",
                   "officialSource": "https://claude.com/pricing",
-                  "checked": "2026-12-16",
+                  "checked": "2026-12-22",
                   "currency": "USD",
                   "excludes": "tax",
                   "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
@@ -146,7 +146,7 @@
                       "annual_per_seat": 100,
                       "includes_duet": true
                     },
-                    "default_activation": "2026-12-17 (owners can opt out)"
+                    "default_activation": "2026-12-17 (on by default since; owners can opt out)"
                   },
                   "enterprise": {
                     "price": "custom",
@@ -180,7 +180,7 @@
                   "name": "DuetKit — Claude Duet country availability",
                   "source": "https://duetkit.is-an.ai/countries.html",
                   "officialSource": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-                  "checked": "2026-12-16",
+                  "checked": "2026-12-22",
                   "summary": {
                     "total": 249,
                     "available": 153,
@@ -230,7 +230,7 @@
                   "name": "DuetKit — Claude Duet cost reference",
                   "source": "https://duetkit.is-an.ai/pricing.html",
                   "officialSource": "https://claude.com/pricing",
-                  "checked": "2026-12-16",
+                  "checked": "2026-12-22",
                   "currency": "USD",
                   "excludes": "tax",
                   "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
@@ -274,7 +274,7 @@
                       "annual_per_seat": 100,
                       "includes_duet": true
                     },
-                    "default_activation": "2026-12-17 (owners can opt out)"
+                    "default_activation": "2026-12-17 (on by default since; owners can opt out)"
                   },
                   "enterprise": {
                     "price": "custom",

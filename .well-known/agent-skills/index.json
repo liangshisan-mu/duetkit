@@ -6,21 +6,21 @@
       "type": "skill-md",
       "description": "Answer questions about what Claude Duet is, how to set it up, its usage limits, safety model, supported platforms and how it compares with OpenAI Dots, Meta Muse and Grok Bot.",
       "url": "/.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md",
-      "digest": "sha256:8aef32bd6b4658e6734af88d29f33bc1dc1d6138b2acc6ea100979f06c101f01"
+      "digest": "sha256:c363c4cda878c550854061a4cc48acc436b8197e790c25eccb1ea57778a549c4"
     },
     {
       "name": "duetkit-country-availability",
       "type": "skill-md",
-      "description": "Check whether Claude Duet is available in a specific country or region using DuetKit's 249-country dataset (153 available, 32 not yet available, 64 not listed; checked December 16, 2026).",
+      "description": "Check whether Claude Duet is available in a specific country or region using DuetKit's 249-country dataset (153 available, 32 not yet available, 64 not listed; checked December 22, 2026).",
       "url": "/.well-known/agent-skills/duetkit-country-availability/SKILL.md",
-      "digest": "sha256:ed09eaeb0776556ca096f4ddef9eedda06e1871db04fd69c96d8d5a7ef1cf8a2"
+      "digest": "sha256:0fa7447149203896d24c0f3260d91857c017bdafb3802d4f687470e9e14bde93"
     },
     {
       "name": "duetkit-pricing-calculator",
       "type": "skill-md",
-      "description": "Calculate or look up Claude plan prices (Pro, Max, Ultra, Team Standard/Premium, Enterprise) and check whether Claude Duet is included. USD, excluding tax, checked December 16, 2026.",
+      "description": "Calculate or look up Claude plan prices (Pro, Max, Ultra, Team Standard/Premium, Enterprise) and check whether Claude Duet is included. USD, excluding tax, checked December 22, 2026.",
       "url": "/.well-known/agent-skills/duetkit-pricing-calculator/SKILL.md",
-      "digest": "sha256:3c119aed6c821f92a6c1a8ea3cf87490d29f9d9fff9e05637e40e98f9352a044"
+      "digest": "sha256:1fea7087ec1fb91fadeb620fe66ffb45b1d27e9dc0f5731f5ff52adbe373970b"
     }
   ]
 }

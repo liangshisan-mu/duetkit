@@ -1,6 +1,6 @@
 # How to set up Claude Duet (iPhone, Android, Mac & web)
 
-> Source: https://duetkit.is-an.ai/guide.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/guide.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / Setup guide
 
@@ -16,7 +16,7 @@
 
 
  
- Updated December 16, 2026 
+ Updated December 22, 2026 
  Based on Anthropic's official help center and December 10 launch notes 
 
 
@@ -154,7 +154,7 @@
 ## How to turn Claude Duet on — or off — for your Team
 
 
- Anthropic is switching Claude Duet on for eligible Team organizations by default on **December 17, 2026**. Before that, or any time after, an owner can set it:
+ Anthropic switched Claude Duet on for eligible Team organizations by default on **December 17, 2026**. An owner can change it at any time:
 
 
 
@@ -358,7 +358,7 @@
  
  
  Does Claude Duet work on Windows? 
- Yes, through the web at `claude.ai/duet`. Anthropic offers dedicated apps for iPhone, Android and Mac, but no native Windows app as of December 16, 2026.
+ Yes, through the web at `claude.ai/duet`. Anthropic offers dedicated apps for iPhone, Android and Mac, but no native Windows app as of December 22, 2026.
 
 
  

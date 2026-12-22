@@ -1,6 +1,6 @@
 # Claude Duet waitlist is gone — here is how to get access now
 
-> Source: https://duetkit.is-an.ai/waitlist.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/waitlist.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / Waitlist lifted
 
@@ -17,7 +17,7 @@
 
  
  No waitlist since Dec 10, 2026 
- Checked against Anthropic's launch note, December 16, 2026 
+ Checked against Anthropic's launch note, December 22, 2026 
 
 
 
@@ -129,7 +129,7 @@
 | 
  **Dec 17, 2026** | 
  Default activation for eligible Team organizations | 
- Team admins can enable now or opt out; otherwise Duet switches on by default — with some exemptions. [Team rollout details →](https://duetkit.is-an.ai/team.html) | 
+ Team admins could enable early or opt out; otherwise Duet switched on by default — with some exemptions. Owners can still turn it off. [Team rollout details →](https://duetkit.is-an.ai/team.html) | 
  |
 
 
@@ -195,7 +195,7 @@
 ### Sign in at claude.ai/duet or in the app
 
 
- Open **claude.ai/duet** in a browser, or use the iPhone, Android or Mac app, with the same Claude account that holds the paid plan. On Team, an owner must enable Duet — or it switches on by default on December 17, 2026.
+ Open **claude.ai/duet** in a browser, or use the iPhone, Android or Mac app, with the same Claude account that holds the paid plan. On Team, an owner can turn Duet on or off; eligible Team plans switched it on by default on December 17, 2026 unless the owner opted out.
 
 
 
@@ -303,7 +303,7 @@
  
  
  How do I get Claude Duet now? 
- Confirm you have an eligible paid plan and billing country, then open **claude.ai/duet** or sign in on the iOS, Android or Mac app with that same Claude account. Team members also need a workspace owner to enable Duet, or wait for default activation on December 17, 2026.
+ Confirm you have an eligible paid plan and billing country, then open **claude.ai/duet** or sign in on the iOS, Android or Mac app with that same Claude account. Team members also need Duet turned on for the workspace; eligible Team plans switched it on by default on December 17, 2026 unless an owner opted out.
 
 
  
@@ -328,7 +328,7 @@
 ## Eligible? Start with the country checker.
 
 
- Then pick a plan, or check your Team admin switch before December 17.
+ Then pick a plan, or check your Team admin switch.
 
 
 

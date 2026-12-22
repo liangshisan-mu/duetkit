@@ -1,6 +1,6 @@
 # Claude Duet countries: is it available where you live?
 
-> Source: https://duetkit.is-an.ai/countries.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/countries.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / Countries
 
@@ -18,7 +18,7 @@
  
  153 supported 
  32 not yet: UK, Switzerland & EEA 
- Official list last checked December 16, 2026 
+ Official list last checked December 22, 2026 
 
 
 
@@ -60,7 +60,7 @@
 
 - **Billing country matters:** Anthropic checks the country your paid plan is billed in. A VPN does not change billing eligibility — and we do not advise trying to bypass regional limits.
 
-- **Team plan may need a switch:** owners can enable Claude Duet under *Organization settings → Products → Claude Duet*, or let it turn on by default on December 17, 2026.
+- **Team plan may need a switch:** owners can turn Claude Duet on or off under *Organization settings → Products → Claude Duet*; eligible Team plans switched it on by default on December 17, 2026 unless the owner opted out.
 
 
 
@@ -97,7 +97,7 @@
  ** Not listed — not on the official list 
 
 
- Note: Ukraine is supported except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions, per Anthropic. Territories that are not separately listed are shown as "Not listed" — check Anthropic's help center for your situation. Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (accessed Dec 16, 2026).
+ Note: Ukraine is supported except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions, per Anthropic. Territories that are not separately listed are shown as "Not listed" — check Anthropic's help center for your situation. Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (accessed Dec 22, 2026).
 
 
 
@@ -149,7 +149,7 @@
 ### 3. You're on a Team plan and an owner hasn't turned it on
 
 
- Owners can enable it in *Organization settings → Products → Claude Duet*. If no choice is made, it switches on by default on **December 17, 2026**. Some organizations with network egress off or trusted devices on are not auto-enabled.
+ Owners can turn Duet on or off in *Organization settings → Products → Claude Duet*. If no choice was made, it switched on by default on **December 17, 2026**; owners can still disable it. Some organizations with network egress off or trusted devices on were not auto-enabled.
 
 
 

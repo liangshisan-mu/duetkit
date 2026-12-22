@@ -1,6 +1,6 @@
 # DuetKit developer docs — llms.txt
 
-> Developer section index. Last updated December 19, 2026.
+> Developer section index. Last updated December 22, 2026.
 
 - [Developer guide](https://duetkit.is-an.ai/developers.html): quickstart, endpoints, WebMCP tools
 - [API reference (Markdown)](https://duetkit.is-an.ai/api.md)

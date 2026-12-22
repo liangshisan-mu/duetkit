@@ -1,6 +1,6 @@
 # Is Claude Duet available in Switzerland?
 
-> Source: https://duetkit.is-an.ai/claude-duet-switzerland.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-switzerland.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / Switzerland
 
@@ -12,11 +12,11 @@
 
  Not yet
  UK, Switzerland & EEA block
- Official list checked December 16, 2026
+ Official list checked December 22, 2026
 
 ### Short answer: not yet
 
- As of December 16, 2026, Claude Duet is not available for paid plans billed in Switzerland. Anthropic has not announced a date, and a VPN does not change eligibility because Anthropic uses your plan's **billing country**.
+ As of December 22, 2026, Claude Duet is not available for paid plans billed in Switzerland. Anthropic has not announced a date, and a VPN does not change eligibility because Anthropic uses your plan's **billing country**.
 
  Why not?
 
@@ -84,7 +84,7 @@
 
 ## Claude Duet in Switzerland: common questions
 
- Short answers checked against Anthropic's official help center on December 16, 2026.
+ Short answers checked against Anthropic's official help center on December 22, 2026.
 
  Is Claude Duet available in Switzerland?
  Not yet. Anthropic says Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA — and Switzerland is named separately alongside the UK and the EEA. Claude Duet is available in 153 other countries.

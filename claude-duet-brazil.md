@@ -1,6 +1,6 @@
 # Is Claude Duet available in Brazil?
 
-> Source: https://duetkit.is-an.ai/claude-duet-brazil.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-brazil.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / Brazil
 
@@ -12,7 +12,7 @@
 
  Available
  153-country official list
- Official list checked December 16, 2026
+ Official list checked December 22, 2026
 
 ### Short answer: yes
 
@@ -34,7 +34,7 @@
 
 ### An iPhone, Android, Mac or browser
 
- Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 16, 2026.
+ Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 22, 2026.
 
  Step by step
 
@@ -80,7 +80,7 @@
 
 ## Claude Duet in Brazil: common questions
 
- Short answers checked against Anthropic's official help center on December 16, 2026.
+ Short answers checked against Anthropic's official help center on December 22, 2026.
 
  Is Claude Duet available in Brazil?
  Yes. Brazil is on Anthropic's official 153-country list, so Claude Duet is available to paid Claude Pro, Max, Ultra and Team plans billed in Brazil. There is no waitlist or invite code as of December 10, 2026.

@@ -1,6 +1,6 @@
 # DuetKit API — llms.txt
 
-> Section index for DuetKit's public data endpoints and agent integration files. Last updated December 19, 2026.
+> Section index for DuetKit's public data endpoints and agent integration files. Last updated December 22, 2026.
 
 ## API docs
 
@@ -10,8 +10,8 @@
 
 ## Data endpoints
 
-- [Countries JSON](https://duetkit.is-an.ai/api/countries.json): 249 countries, 153 available, 32 not yet available, checked 2026-12-16
-- [Pricing JSON](https://duetkit.is-an.ai/api/pricing.json): Claude plan prices in USD excluding tax, checked 2026-12-16
+- [Countries JSON](https://duetkit.is-an.ai/api/countries.json): 249 countries, 153 available, 32 not yet available, checked 2026-12-22
+- [Pricing JSON](https://duetkit.is-an.ai/api/pricing.json): Claude plan prices in USD excluding tax, checked 2026-12-22
 
 ## Agent discovery
 

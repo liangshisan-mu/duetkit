@@ -1,6 +1,6 @@
 # DuetKit API for developers and AI agents
 
-> Source: https://duetkit.is-an.ai/developers.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/developers.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / Developers
 
@@ -46,7 +46,7 @@ const data = await (await fetch( "https://duetkit.is-an.ai/api/countries.json" )
 
 ## What you can call
 
- Checked December 16, 2026 against Anthropic's Help Center and Claude pricing page.
+ Checked December 22, 2026 against Anthropic's Help Center and Claude pricing page.
 
 |
  Method |
@@ -154,6 +154,6 @@ const data = await (await fetch( "https://duetkit.is-an.ai/api/countries.json" )
 
 ## Citation
 
- Cite the dataset and the checked date: "DuetKit, Claude Duet country availability (checked December 16, 2026), https://duetkit.is-an.ai/api/countries.json". For prices use "DuetKit, Claude Duet pricing reference (checked December 16, 2026)".
+ Cite the dataset and the checked date: "DuetKit, Claude Duet country availability (checked December 22, 2026), https://duetkit.is-an.ai/api/countries.json". For prices use "DuetKit, Claude Duet pricing reference (checked December 22, 2026)".
 
  [Report a wrong price or missing country →](https://duetkit.is-an.ai/contact.html)

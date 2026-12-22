@@ -1,7 +1,7 @@
 # DuetKit — Agent Guide
 
 > Machine-readable entry point for AI agents and assistants. Human docs: https://duetkit.is-an.ai/
-> Last updated: 2026-12-19 (facts checked against official sources on 2026-12-16).
+> Last updated: 2026-12-22 (facts checked against official sources on 2026-12-22).
 
 ## What this site is
 
@@ -23,14 +23,14 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 | Cost calculator | https://duetkit.is-an.ai/pricing.html | Monthly and annual cost for individual and Team plans |
 | Agent comparison | https://duetkit.is-an.ai/compare.html | Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot vs Gemini Agent |
 
-## Key facts (as of December 16–17, 2026)
+## Key facts (as of December 22, 2026)
 
 - Available in **153 countries** for paid Claude **Pro ($20/mo, or $17/mo equivalent on annual), Max ($100/mo), Ultra ($200/mo) and Team** plans. **Not included on Free.**
 - **Not yet available** for plans billed in the **UK, Switzerland or the EEA** (27 EU countries + Iceland, Liechtenstein, Norway). Anthropic says it is working on these regions; no date announced.
-- **Team plans**: Standard $25/seat/mo ($20 annual), Premium $125/seat/mo ($100 annual); 2–150 seats; Duet enabled by default on Dec 17, 2026 unless an owner opts out.
+- **Team plans**: Standard $25/seat/mo ($20 annual), Premium $125/seat/mo ($100 annual); 2–150 seats; Duet has been on by default since Dec 17, 2026 unless an owner opts out, and owners can still turn it off in Organization settings → Products → Claude Duet.
 - **Waitlist lifted** at general launch on **December 10, 2026** — no invite code needed where available.
 - **Usage**: shares the Claude usage pool with Chat and Code; background briefs and check-ins count toward the **weekly** limit, not the 5-hour limit.
-- **Devices**: iPhone, Android, Mac apps and web at claude.ai/duet; no separate Windows app listed as of Dec 16, 2026.
+- **Devices**: iPhone, Android, Mac apps and web at claude.ai/duet; no separate Windows app listed as of Dec 22, 2026.
 
 Canonical list with page links: https://duetkit.is-an.ai/llms.txt
 

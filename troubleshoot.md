@@ -1,6 +1,6 @@
 # Claude Duet not showing up? Check these 7 things first
 
-> Source: https://duetkit.is-an.ai/troubleshoot.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/troubleshoot.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / Troubleshooting
 
@@ -17,7 +17,7 @@
 
  
  Official-based checks 
- Verified against Anthropic's help center, December 16, 2026 
+ Verified against Anthropic's help center, December 22, 2026 
 
 
 
@@ -83,7 +83,7 @@
  For Team workspaces, an **owner** controls availability under **Organization settings → Products → Claude Duet**. Owners can choose *Enable now* or *Keep disabled*.
 
 
- Claude Duet switches on by default for Team plans on **December 17, 2026**, unless an owner opted out. Some organizations are not switched on automatically — including those that turned off network egress or turned on trusted devices.
+ Claude Duet switched on by default for Team plans on **December 17, 2026**, unless an owner opted out. Some organizations were not switched on automatically — including those that turned off network egress or turned on trusted devices. Owners can still change the setting.
 
 
  Ask your workspace owner to check the Products setting. Owners can also decide whether Duet may access members' chats, projects, Claude Code sessions and Cowork tasks.
@@ -295,7 +295,7 @@
  
  
  Is Claude Duet available in the UK or EU yet? 
- No. As of December 16, 2026, Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Anthropic says it is working on expansion but has not announced a date.
+ No. As of December 22, 2026, Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Anthropic says it is working on expansion but has not announced a date.
 
 
  

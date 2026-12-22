@@ -1,6 +1,6 @@
 # Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot
 
-> Source: https://duetkit.is-an.ai/compare.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/compare.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / Compare
 
@@ -16,7 +16,7 @@
 
 
  
- Updated December 16, 2026 
+ Updated December 22, 2026 
  Duet and Dots facts cross-checked with official pages; rivals with vendor docs and third-party reviews 
 
 
@@ -244,7 +244,7 @@
 
 
 
- Last verified December 16, 2026. Dash (—) means not officially confirmed.
+ Last verified December 22, 2026. Dash (—) means not officially confirmed.
 
 
 
@@ -405,7 +405,7 @@
 ### Also on the radar: Google Gemini Agent
 
 
- On December 9, 2026, Google announced a global rollout of its Gemini Agent, optimized for Gemini 4 Neon and positioned inside Google Workspace with specialist "minis". It is a different shape from Duet — a co-worker inside Google's productivity suite rather than a standalone proactive app — and we could not verify a consumer price as of December 16, 2026. If your life runs on Gmail, Calendar, Docs and Drive, it is worth watching. We have not included it in the table above for that reason.
+ On December 9, 2026, Google announced a global rollout of its Gemini Agent, optimized for Gemini 4 Neon and positioned inside Google Workspace with specialist "minis". It is a different shape from Duet — a co-worker inside Google's productivity suite rather than a standalone proactive app — and we could not verify a consumer price as of December 22, 2026. If your life runs on Gmail, Calendar, Docs and Drive, it is worth watching. We have not included it in the table above for that reason.
 
 
 
@@ -533,7 +533,7 @@
 
 
 
-- **Claude Duet:** official [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet), [Claude pricing](https://claude.com/pricing) and [Dec 10 launch note](https://claude.com/resources/articles/claude-duet-waitlist-lifted), checked Dec 16, 2026.
+- **Claude Duet:** official [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet), [Claude pricing](https://claude.com/pricing) and [Dec 10 launch note](https://claude.com/resources/articles/claude-duet-waitlist-lifted), checked Dec 22, 2026.
 
 - **OpenAI Dots:** OpenAI product pages and coverage of the Dec 2 UK/EEA/Switzerland rollout; cross-checked with [BetterClaw's Dec 11 comparison](https://www.betterclaw.io/blog/openai-dots-vs-meta-muse-vs-grok-bot).
 

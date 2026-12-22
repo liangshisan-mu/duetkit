@@ -1,6 +1,6 @@
 # Claude Duet review: proactive and useful — but not the right $20 for everyone
 
-> Source: https://duetkit.is-an.ai/review.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/review.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / Claude Duet review
 
@@ -17,7 +17,7 @@
 
  
  Documentation-based review 
- Checked December 16, 2026 
+ Checked December 22, 2026 
 
 
 
@@ -28,7 +28,7 @@
  
  
  
- **How this review was done.** DuetKit has not run a paid benchmark or scored outputs. This is an independent editorial review built from Anthropic's official help center, release notes and public product documentation as of December 16, 2026. We say what is documented, flag what is still unknown, and link to the [primary source](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
+ **How this review was done.** DuetKit has not run a paid benchmark or scored outputs. This is an independent editorial review built from Anthropic's official help center, release notes and public product documentation as of December 22, 2026. We say what is documented, flag what is still unknown, and link to the [primary source](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
 
 
 
@@ -415,7 +415,7 @@
  
  
  Can people in the UK or EU use Claude Duet? 
- Not yet, as of December 16, 2026. Plans billed in the UK, Switzerland or the EEA are not supported. Anthropic says it is working on those regions but has not given a date. [Search your country →](https://duetkit.is-an.ai/countries.html)
+ Not yet, as of December 22, 2026. Plans billed in the UK, Switzerland or the EEA are not supported. Anthropic says it is working on those regions but has not given a date. [Search your country →](https://duetkit.is-an.ai/countries.html)
 
 
  

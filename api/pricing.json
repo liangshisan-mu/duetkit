@@ -2,7 +2,7 @@
   "name": "DuetKit — Claude Duet cost reference",
   "source": "https://duetkit.is-an.ai/pricing.html",
   "officialSource": "https://claude.com/pricing",
-  "checked": "2026-12-16",
+  "checked": "2026-12-22",
   "currency": "USD",
   "excludes": "tax",
   "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
@@ -46,7 +46,7 @@
       "annual_per_seat": 100,
       "includes_duet": true
     },
-    "default_activation": "2026-12-17 (owners can opt out)"
+    "default_activation": "2026-12-17 (on by default since; owners can opt out)"
   },
   "enterprise": {
     "price": "custom",

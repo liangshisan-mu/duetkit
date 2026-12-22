@@ -519,4 +519,5 @@ details .faq-a p:last-child { margin-bottom: 0; }
 .ad-shell{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 16px;border:1px dashed var(--line-strong);border-radius:16px;background:var(--surface-2)}
 .ad-label{font-size:11px;line-height:1;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700}
 .ad-slot{display:flex;justify-content:center;align-items:center;width:100%;min-height:50px}
+.ad-slot-250{min-height:250px}
 .ad-native{width:100%;min-height:80px}

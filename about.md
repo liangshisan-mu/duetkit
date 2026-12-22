@@ -1,6 +1,6 @@
 # About DuetKit
 
-> Source: https://duetkit.is-an.ai/about.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/about.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / About
 
@@ -120,7 +120,7 @@
 
 
 
- All official facts were checked on December 16, 2026. Rival details rely on third-party reporting and may lag vendor changes.
+ All official facts were checked on December 22, 2026. Rival details rely on third-party reporting and may lag vendor changes.
 
 
 
@@ -134,7 +134,7 @@
 
 
 
-- [Get started with Claude Duet — Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (updated Dec 16, 2026): 153-country list, platforms, Team setup, usage limits, safety rules.
+- [Get started with Claude Duet — Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (updated Dec 22, 2026): 153-country list, platforms, Team setup, usage limits, safety rules.
 
 - [Claude pricing](https://claude.com/pricing): all plan prices, annual billing, credits, shared usage.
 
@@ -223,6 +223,8 @@
 - **December 16, 2026 — Search and traffic tooling.** Verified the site in Google Search Console and Bing Webmaster Tools, submitted the sitemap and all key URLs, and connected Google Analytics 4 to understand aggregate traffic.
 
 - **December 17, 2026 — Post-launch cleanup.** Removed the temporary sitemap files, added structured data to the About, Guides and Privacy pages, sent unknown URLs to the 404 page, and split the overlapping app and download pages into distinct guides.
+
+- **December 22, 2026 — Team rollout update and freshness pass.** Rewrote the Team rollout guide for the post-December 17 state, refreshed checked dates across guides and data files, and sharpened titles and descriptions on the highest-priority pages.
 
 
 

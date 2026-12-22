@@ -1,6 +1,6 @@
 # What is Claude Duet? Anthropic's always-on work agent explained
 
-> Source: https://duetkit.is-an.ai/what-is-claude-duet.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/what-is-claude-duet.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / What is Claude Duet?
 
@@ -17,7 +17,7 @@
 
  
  Plain-English guide 
- Checked against Anthropic's help center, December 16, 2026 
+ Checked against Anthropic's help center, December 22, 2026 
 
 
 
@@ -230,7 +230,7 @@
 
  153
 
- Countries where Claude Duet is available as of December 16, 2026. It is not yet available for plans billed in the UK, Switzerland or the EEA.
+ Countries where Claude Duet is available as of December 22, 2026. It is not yet available for plans billed in the UK, Switzerland or the EEA.
 
 
  $0
@@ -279,7 +279,7 @@
 ### Apps and devices
 
 
- Anthropic lists apps for iPhone, Android and Mac, plus the web at **claude.ai/duet**. As of December 16, 2026, there is no separate Windows Duet app; Windows users open the web app in a browser. [Claude Duet app guide →](https://duetkit.is-an.ai/app.html) [Download & login →](https://duetkit.is-an.ai/download.html)
+ Anthropic lists apps for iPhone, Android and Mac, plus the web at **claude.ai/duet**. As of December 22, 2026, there is no separate Windows Duet app; Windows users open the web app in a browser. [Claude Duet app guide →](https://duetkit.is-an.ai/app.html) [Download & login →](https://duetkit.is-an.ai/download.html)
 
 
 
@@ -327,7 +327,7 @@
  
  
  Does Claude Duet work in the UK, Switzerland or the EEA? 
- Not yet for plans billed there, as of December 16, 2026. Eligibility is based on your paid plan's billing country, so a VPN does not change it. [Troubleshooting →](https://duetkit.is-an.ai/troubleshoot.html)
+ Not yet for plans billed there, as of December 22, 2026. Eligibility is based on your paid plan's billing country, so a VPN does not change it. [Troubleshooting →](https://duetkit.is-an.ai/troubleshoot.html)
 
 
  

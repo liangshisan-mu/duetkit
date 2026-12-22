@@ -1,6 +1,6 @@
 # Authentication for DuetKit
 
-> DuetKit has no accounts, no API keys and no authentication. Every public endpoint is a read-only `GET`. Last updated December 19, 2026.
+> DuetKit has no accounts, no API keys and no authentication. Every public endpoint is a read-only `GET`. Last updated December 22, 2026.
 
 ## Discover
 

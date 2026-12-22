@@ -1,6 +1,6 @@
 # Claude Duet download and login: where to get it on every device
 
-> Source: https://duetkit.is-an.ai/download.html · Unofficial Claude Duet reference · Last updated December 19, 2026
+> Source: https://duetkit.is-an.ai/download.html · Unofficial Claude Duet reference · Last updated December 22, 2026
 
 [Home](https://duetkit.is-an.ai/) / Download & login
 
@@ -17,7 +17,7 @@
 
  
  Official routes only 
- Checked against Anthropic's help center, December 16, 2026 
+ Checked against Anthropic's help center, December 22, 2026 
 
 
 
@@ -231,7 +231,7 @@
 
 
 
- Prices exclude tax and are checked against Claude's pricing page on December 16, 2026. [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html)
+ Prices exclude tax and are checked against Claude's pricing page on December 22, 2026. [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html)
 
 
 
@@ -263,7 +263,7 @@
  
  
  Can I use Claude Duet on Windows? 
- Yes, through the web app at **claude.ai/duet**. As of December 16, 2026, Anthropic does not list a separate Windows Duet app. The Claude Cowork desktop app for Windows is a different product.
+ Yes, through the web app at **claude.ai/duet**. As of December 22, 2026, Anthropic does not list a separate Windows Duet app. The Claude Cowork desktop app for Windows is a different product.
 
 
  
