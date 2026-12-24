@@ -96,7 +96,7 @@
 
 - **December 16, 2026 — Search and traffic tooling.** Verified the site in Google Search Console and Bing Webmaster Tools, submitted the sitemap and all key URLs, and connected Google Analytics 4 to understand aggregate traffic.
 
-- **December 24, 2026 — Freshness and accuracy pass.** Re-checked the country list and pricing against Anthropic's official pages; corrected the UK/EEA/Switzerland guidance to reflect the regional waitlist now open on the official product page; added Link and Shop Pay payment coverage; refreshed all checked dates.
+- **December 24, 2026 — Freshness, accuracy and trust pass.** Re-checked the country list and pricing against Anthropic's official pages; corrected the UK/EEA/Switzerland guidance to reflect the regional waitlist now open on the official product page; added Link and Shop Pay payment coverage; refreshed all checked dates; and removed all third-party display advertising after Google flagged deceptive ad content, to clear visitor security warnings and restore indexing.
 
 - **December 17, 2026 — Post-launch cleanup.** Removed the temporary sitemap files, added structured data to the About, Guides and Privacy pages, sent unknown URLs to the 404 page, and split the overlapping app and download pages into distinct guides.
 
