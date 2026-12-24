@@ -1,6 +1,6 @@
 ---
 name: duetkit-country-availability
-description: Check whether Claude Duet is available in a specific country or region using DuetKit's 249-country dataset (153 available, 32 not yet available, 64 not listed; checked December 22, 2026).
+description: Check whether Claude Duet is available in a specific country or region using DuetKit's 249-country dataset (153 available, 32 not yet available, 64 not listed; checked December 24, 2026).
 ---
 
 # Claude Duet country availability
@@ -16,7 +16,7 @@ Use this skill when someone asks whether Claude Duet works in a country, which c
    - `excluded` — not yet available: the UK, Switzerland and the EEA (32 countries total). Anthropic has not announced a date.
    - `other` — not on Anthropic's official 153-country list (64 countries and regions).
 4. If `page` is not null, that URL is a dedicated DuetKit guide for the country. Otherwise link `https://duetkit.is-an.ai/countries.html`.
-5. Quote the `checked` date (2026-12-22) and note that eligibility depends on the billing country of the paid Claude plan. Do not advise VPNs or region changes.
+5. Quote the `checked` date (2026-12-24) and note that eligibility depends on the billing country of the paid Claude plan. Do not advise VPNs or region changes.
 
 ## Official source
 

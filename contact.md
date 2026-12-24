@@ -1,6 +1,6 @@
 # Contact DuetKit
 
-> Source: https://duetkit.is-an.ai/contact.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/contact.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / Contact
 

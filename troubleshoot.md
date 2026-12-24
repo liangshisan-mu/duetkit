@@ -1,6 +1,6 @@
 # Claude Duet not showing up? Check these 7 things first
 
-> Source: https://duetkit.is-an.ai/troubleshoot.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/troubleshoot.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / Troubleshooting
 
@@ -17,7 +17,7 @@
 
  
  Official-based checks 
- Verified against Anthropic's help center, December 22, 2026 
+ Verified against Anthropic's help center, December 24, 2026 
 
 
 
@@ -295,7 +295,7 @@
  
  
  Is Claude Duet available in the UK or EU yet? 
- No. As of December 22, 2026, Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Anthropic says it is working on expansion but has not announced a date.
+ No. As of December 24, 2026, Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Anthropic says it is working on expansion but has not announced a date.
 
 
  

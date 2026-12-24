@@ -1,6 +1,6 @@
 # DuetKit public API
 
-> Free, read-only JSON API for Claude Duet country availability and plan pricing. Unofficial and not affiliated with Anthropic. Last updated December 22, 2026.
+> Free, read-only JSON API for Claude Duet country availability and plan pricing. Unofficial and not affiliated with Anthropic. Last updated December 24, 2026.
 
 ## Base URL
 
@@ -42,7 +42,7 @@ console.log(uk.status, uk.note);
 | status | Meaning | Count |
 |---|---|---|
 | `available` | Included with paid Claude Pro, Max, Ultra and Team plans billed in that country. | 153 |
-| `excluded` | Not yet available: the UK, Switzerland and the EEA. No date announced. | 32 |
+| `excluded` | Not yet available: the UK, Switzerland and the EEA. No date announced; a regional waitlist is open at claude.com/product/claude-duet. | 32 |
 | `other` | Not on Anthropic's official 153-country list. | 64 |
 
 Each country object has `code`, `name`, `status`, `note` and `page` (a dedicated guide URL or `null`).
@@ -52,7 +52,7 @@ Each country object has `code`, `name`, `status`, `note` and `page` (a dedicated
 - Claude Duet has no separate fee; it is included with paid plans in supported countries and not on the Free plan.
 - Pro $20/month (or $200/year up front, about $16.67/month), Max $100/month, Ultra $200/month.
 - Team Standard $25/seat/month ($20 annual), Team Premium $125/seat/month ($100 annual), 2–150 seats.
-- Prices are USD and exclude tax; checked 2026-12-22 against https://claude.com/pricing.
+- Prices are USD and exclude tax; checked 2026-12-24 against https://claude.com/pricing.
 
 ## Errors
 

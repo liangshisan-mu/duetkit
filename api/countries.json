@@ -2,8 +2,8 @@
   "name": "DuetKit — Claude Duet country availability",
   "source": "https://duetkit.is-an.ai/countries.html",
   "officialSource": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-  "checked": "2026-12-22",
-  "generated": "2026-12-22",
+  "checked": "2026-12-24",
+  "generated": "2026-12-24",
   "note": "Unofficial. Availability depends on the billing country of your paid Claude plan. Status values: available | excluded (UK, Switzerland, EEA) | other (not listed).",
   "summary": {
     "total": 249,
@@ -117,7 +117,7 @@
       "code": "AT",
       "name": "Austria",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-austria.html"
     },
     {
@@ -166,7 +166,7 @@
       "code": "BE",
       "name": "Belgium",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-belgium.html"
     },
     {
@@ -257,7 +257,7 @@
       "code": "BG",
       "name": "Bulgaria",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
@@ -397,7 +397,7 @@
       "code": "HR",
       "name": "Croatia",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
@@ -418,21 +418,21 @@
       "code": "CY",
       "name": "Cyprus",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
       "code": "CZ",
       "name": "Czechia",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
       "code": "DK",
       "name": "Denmark",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-denmark.html"
     },
     {
@@ -502,7 +502,7 @@
       "code": "EE",
       "name": "Estonia",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
@@ -544,14 +544,14 @@
       "code": "FI",
       "name": "Finland",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-finland.html"
     },
     {
       "code": "FR",
       "name": "France",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-france.html"
     },
     {
@@ -600,7 +600,7 @@
       "code": "DE",
       "name": "Germany",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-germany.html"
     },
     {
@@ -621,7 +621,7 @@
       "code": "GR",
       "name": "Greece",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
@@ -719,14 +719,14 @@
       "code": "HU",
       "name": "Hungary",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
       "code": "IS",
       "name": "Iceland",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
@@ -761,7 +761,7 @@
       "code": "IE",
       "name": "Ireland",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-ireland.html"
     },
     {
@@ -782,7 +782,7 @@
       "code": "IT",
       "name": "Italy",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-italy.html"
     },
     {
@@ -859,7 +859,7 @@
       "code": "LV",
       "name": "Latvia",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
@@ -894,21 +894,21 @@
       "code": "LI",
       "name": "Liechtenstein",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
       "code": "LT",
       "name": "Lithuania",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
       "code": "LU",
       "name": "Luxembourg",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
@@ -957,7 +957,7 @@
       "code": "MT",
       "name": "Malta",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
@@ -1090,7 +1090,7 @@
       "code": "NL",
       "name": "Netherlands",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-netherlands.html"
     },
     {
@@ -1167,7 +1167,7 @@
       "code": "NO",
       "name": "Norway",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-norway.html"
     },
     {
@@ -1244,14 +1244,14 @@
       "code": "PL",
       "name": "Poland",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-poland.html"
     },
     {
       "code": "PT",
       "name": "Portugal",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-portugal.html"
     },
     {
@@ -1286,7 +1286,7 @@
       "code": "RO",
       "name": "Romania",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
@@ -1377,14 +1377,14 @@
       "code": "SK",
       "name": "Slovakia",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
       "code": "SI",
       "name": "Slovenia",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": null
     },
     {
@@ -1433,7 +1433,7 @@
       "code": "ES",
       "name": "Spain",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-spain.html"
     },
     {
@@ -1517,14 +1517,14 @@
       "code": "SE",
       "name": "Sweden",
       "status": "excluded",
-      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced.",
+      "note": "Not yet available — EEA country. Anthropic is working on this region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-sweden.html"
     },
     {
       "code": "CH",
       "name": "Switzerland",
       "status": "excluded",
-      "note": "Not yet available — Anthropic is working on the Switzerland region. No date announced.",
+      "note": "Not yet available — Anthropic is working on the Switzerland region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-switzerland.html"
     },
     {
@@ -1671,7 +1671,7 @@
       "code": "GB",
       "name": "United Kingdom",
       "status": "excluded",
-      "note": "Not yet available — Anthropic is working on the UK region. No date announced.",
+      "note": "Not yet available — Anthropic is working on the UK region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
       "page": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html"
     },
     {

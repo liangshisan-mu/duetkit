@@ -1,6 +1,6 @@
 # Is Claude Duet free? No — here is the cheapest way in
 
-> Source: https://duetkit.is-an.ai/free.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/free.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / Is it free?
 
@@ -18,7 +18,7 @@
  
  Not on Free 
  Cheapest individual plan: Pro, $20/month 
- Checked December 22, 2026 
+ Checked December 24, 2026 
 
 
 
@@ -171,7 +171,7 @@
 
 
 
- Source: [claude.com/pricing](https://claude.com/pricing), checked December 22, 2026. Enterprise pricing is custom and Duet is available to Enterprise customers through Anthropic's private beta.
+ Source: [claude.com/pricing](https://claude.com/pricing), checked December 24, 2026. Enterprise pricing is custom and Duet is available to Enterprise customers through Anthropic's private beta.
 
 
 

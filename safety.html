@@ -50,7 +50,8 @@
     {"@type": "Question", "name": "Does Claude Duet ask before sending emails or spending money?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic says Claude Duet is designed to ask for approval before sending messages, paying, signing or deleting. It also says Duet never trades securities or moves money between accounts."}},
     {"@type": "Question", "name": "What apps can Claude Duet access?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Duet can work with connectors you have already connected in Claude, such as Gmail, Google Calendar, Google Drive and Slack. You can disconnect an app from Claude settings at any time."}},
     {"@type": "Question", "name": "Can Claude Duet access my local files?", "acceptedAnswer": {"@type": "Answer", "text": "The Mac app can read folders and use apps you allow. The cloud computer runs in its own virtual machine, so work can continue after you close your laptop."}},
-    {"@type": "Question", "name": "Who can turn on Claude Duet for a Team plan?", "acceptedAnswer": {"@type": "Answer", "text": "An owner turns Claude Duet on or off under Organization settings → Products → Claude Duet. Some organizations with network egress off or trusted devices enabled do not get automatic activation, so an owner may need to check the setting."}}
+    {"@type": "Question", "name": "Who can turn on Claude Duet for a Team plan?", "acceptedAnswer": {"@type": "Answer", "text": "An owner turns Claude Duet on or off under Organization settings → Products → Claude Duet. Some organizations with network egress off or trusted devices enabled do not get automatic activation, so an owner may need to check the setting."}},
+    {"@type": "Question", "name": "Can Claude Duet buy things for me?", "acceptedAnswer": {"@type": "Answer", "text": "Only with your approval per purchase. Claude Duet supports Link (Stripe's wallet) in the US, Brazil, Canada, Japan, Mexico and Singapore, and Shop Pay (Shopify's wallet) in the US, on Pro, Max and Ultra plans. Each purchase uses a one-time card that works once, up to the amount you approved. You connect these wallets inside Claude Duet, not in the connectors directory."}}
   ]
 }
 </script>
@@ -98,7 +99,7 @@
   "headline": "Claude Duet safety and permissions: what it can do — and when it asks",
   "description": "Claude Duet safety guide: what Anthropic says it asks before acting, what connected apps and its cloud computer can access, and a permissions checklist.",
   "inLanguage": "en",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-24",
   "author": {
     "@type": "Organization",
     "name": "DuetKit",
@@ -157,7 +158,7 @@
 
 <div class="announce">
   <div class="container">
-    <span><b>Updated Dec 22, 2026:</b> Anthropic's official list has 153 countries. UK, Switzerland and the EEA are still out.</span>
+    <span><b>Updated Dec 24, 2026:</b> Anthropic's official list has 153 countries. UK, Switzerland and the EEA are still out.</span>
     <a href="countries.html">Search all 249 countries →</a>
   </div>
 </div>
@@ -203,7 +204,7 @@
     <p class="lead">Claude Duet can read connected apps, work in its own cloud computer and prepare real deliverables. Here is the permission model Anthropic describes — and a practical checklist to keep your setup boring and controlled.</p>
     <div class="page-meta">
       <span class="pill pill-blue">Plain-English checklist</span>
-      <span>Checked against Anthropic's help center, December 22, 2026</span>
+      <span>Checked against Anthropic's help center, December 24, 2026</span>
     </div>
   </div>
 </section>
@@ -273,6 +274,29 @@
   <div class="container">
     <div class="section-head">
       <div>
+        <div class="eyebrow">Payments</div>
+        <h2>Paying with Link and Shop Pay: approval per purchase</h2>
+      </div>
+      <p class="muted">Anthropic's checkout wallets for Claude Duet, checked December 24, 2026.</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card soft">
+        <h3>Every purchase asks first</h3>
+        <p class="small mb-0">Claude Duet is designed to ask before each purchase. Each approved purchase uses a <strong>one-time card</strong> that works once, up to the amount you approved — the merchant never gets a reusable card number.</p>
+      </div>
+      <div class="card soft">
+        <h3>Where the wallets work</h3>
+        <p class="small mb-0"><strong>Link</strong> (Stripe's digital wallet) is available in the US, Brazil, Canada, Japan, Mexico and Singapore. <strong>Shop Pay</strong> (Shopify's wallet) is available in the US. Both are Pro, Max and Ultra features for now, and you connect them inside Claude Duet — not in the connectors directory.</p>
+      </div>
+    </div>
+    <p class="small muted mt-2">Link and Shop Pay are separate from the Stripe connector Duet uses to check unpaid invoices. Source: Anthropic Help Center, "Get started with Claude Duet" (updated December 24, 2026).</p>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="container">
+    <div class="section-head">
+      <div>
         <div class="eyebrow">Practical checklist</div>
         <h2>Six ways to keep a new Duet setup controlled</h2>
       </div>
@@ -295,7 +319,7 @@
         <p>Do not type passwords, one-time codes, card numbers or API keys into a task. Duet does not need them to draft or summarize.</p>
       </div>
       <div class="gstep">
-        <h3>Check Team controls before Dec 17</h3>
+        <h3>Review Team controls regularly</h3>
         <p>Team plans switched Claude Duet on by default on December 17, 2026 unless an owner opted out. Owners can review Organization settings and trusted-device rules at any time.</p>
       </div>
       <div class="gstep">
@@ -315,7 +339,7 @@
       </div>
     </div>
     <div class="card soft">
-      <p>This page summarizes permission details Anthropic publishes in its Claude Duet help center and product pages, checked on December 22, 2026. It is not legal, security or compliance advice, and it is not a complete reproduction of Anthropic's terms or privacy policy. For data handling, retention or enterprise requirements, read Anthropic's official documents or contact the vendor.</p>
+      <p>This page summarizes permission details Anthropic publishes in its Claude Duet help center and product pages, checked on December 24, 2026. It is not legal, security or compliance advice, and it is not a complete reproduction of Anthropic's terms or privacy policy. For data handling, retention or enterprise requirements, read Anthropic's official documents or contact the vendor.</p>
       <p class="small muted mb-0">Official starting points: <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Get started with Claude Duet</a> · <a href="https://claude.com/product/claude-duet" target="_blank" rel="noopener">Claude Duet product page</a> · <a href="about.html">DuetKit sources &amp; independence</a>.</p>
     </div>
   </div>
@@ -341,6 +365,10 @@
       <details>
         <summary>Can I disconnect an app later?</summary>
         <div class="faq-a"><p>Yes. Anthropic says you can disconnect an app at any time from Claude settings. Start with the minimum and review connected apps regularly.</p></div>
+      </details>
+      <details>
+        <summary>Can Claude Duet buy things for me?</summary>
+        <div class="faq-a"><p>Only with your approval per purchase. Duet supports <strong>Link</strong> (US, Brazil, Canada, Japan, Mexico, Singapore) and <strong>Shop Pay</strong> (US) on Pro, Max and Ultra plans. Each approved purchase uses a one-time card capped at the amount you approved. You connect the wallets inside Claude Duet itself.</p></div>
       </details>
       <details>
         <summary>Is Claude Duet available on the Free plan?</summary>
@@ -440,7 +468,7 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 DuetKit. Independent fan-made resource.</span>
-      <span>Last updated December 22, 2026</span>
+      <span>Last updated December 24, 2026</span>
     </div>
     <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a> · <a href="contact.html" style="display:inline;font-size:inherit;">Contact</a> · <a href="developers.html" style="display:inline;font-size:inherit;">Developer API</a> · <a href="llms.txt" style="display:inline;font-size:inherit;">llms.txt</a> · <a href="agent.md" style="display:inline;font-size:inherit;">agent.md</a> · <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener" style="display:inline;font-size:inherit;">GitHub</a>.</p>
   </div>

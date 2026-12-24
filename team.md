@@ -1,6 +1,6 @@
 # Claude Duet on Team plans: on by default since Dec 17
 
-> Source: https://duetkit.is-an.ai/team.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/team.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / Team plan rollout
 
@@ -11,7 +11,7 @@
  Claude Duet switched on by default for eligible Team organizations in supported countries on **December 17, 2026**. Here is what that means now, who was exempt, and how owners can still turn it off.
 
  On by default since Dec 17, 2026
- Checked against Anthropic's help center, December 22, 2026
+ Checked against Anthropic's help center, December 24, 2026
 
  **If the owner did nothing, Duet is now on.** For eligible Team organizations in supported billing countries, Claude Duet switched on for the whole workspace on December 17, 2026. Owners who want it off can still select **Keep disabled** under Organization settings → Products → Claude Duet at any time.
 
@@ -91,7 +91,7 @@
  Request private beta access through your Anthropic account team or sales |
  |
 
- Source: Anthropic Help Center, "Get started with Claude Duet" (checked December 22, 2026). Settings and rollout rules can change — confirm in your own workspace.
+ Source: Anthropic Help Center, "Get started with Claude Duet" (checked December 24, 2026). Settings and rollout rules can change — confirm in your own workspace.
 
  Cost and access
 

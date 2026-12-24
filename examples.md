@@ -1,6 +1,6 @@
 # Claude Duet examples: 8 practical workflows to try first
 
-> Source: https://duetkit.is-an.ai/examples.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/examples.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Examples
 
@@ -11,7 +11,7 @@
  Claude Duet is designed to work before you ask. These eight workflows show what that looks like in practice, with a simple first prompt and the approval boundary to watch.
 
  Documentation-based examples
- Not a hands-on test · Checked December 22, 2026
+ Not a hands-on test · Checked December 24, 2026
 
  **How to read this page:** these are illustrative workflows based on Anthropic's published description of Claude Duet — morning briefs, background check-ins and a cloud computer — not results from our own hands-on test. Actual output depends on your connected apps, plan and usage limits. [How we source pages →](https://duetkit.is-an.ai/about.html)
 

@@ -1,6 +1,6 @@
 # Claude Duet vs Claude Cowork: which Claude agent should you use?
 
-> Source: https://duetkit.is-an.ai/vs-cowork.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/vs-cowork.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / Claude Duet vs Claude Cowork
 
@@ -16,7 +16,7 @@
 
 
  
- Updated Dec 22, 2026 
+ Updated Dec 24, 2026 
  Checked against Anthropic's Duet and Cowork help articles 
 
 
@@ -94,7 +94,7 @@
 
 
 
- Based on Anthropic's official help documentation as of December 22, 2026.
+ Based on Anthropic's official help documentation as of December 24, 2026.
 
 
 
@@ -390,7 +390,7 @@
  
  
  Does Claude Cowork work on Windows while Duet has no Windows app? 
- Correct as of December 22, 2026. Cowork has a Claude Desktop app for macOS, Windows and Linux (beta). Claude Duet is available on iPhone, Android, Mac and the web at claude.ai/duet; no separate Windows Duet app is listed. [Claude Duet download and login guide →](https://duetkit.is-an.ai/download.html)
+ Correct as of December 24, 2026. Cowork has a Claude Desktop app for macOS, Windows and Linux (beta). Claude Duet is available on iPhone, Android, Mac and the web at claude.ai/duet; no separate Windows Duet app is listed. [Claude Duet download and login guide →](https://duetkit.is-an.ai/download.html)
 
 
  

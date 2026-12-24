@@ -1,6 +1,6 @@
 # Claude Duet usage limits: how your quota is actually spent
 
-> Source: https://duetkit.is-an.ai/limits.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/limits.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Usage limits
 
@@ -11,7 +11,7 @@
  Claude Duet has no separate meter. It draws from the same usage pool as Claude Chat and Claude Code — and proactive work counts toward your weekly limit, not the 5-hour one. Here is how the rules work in practice.
 
  Plain-English guide
- Checked against Anthropic's help center, December 22, 2026
+ Checked against Anthropic's help center, December 24, 2026
 
  **In one sentence:** there is no “Duet quota” — Duet spends the same limits as the rest of your Claude plan, its background briefs and check-ins count against your **weekly** limit (not the 5-hour limit), and everything proactive pauses when you hit the cap.
 
@@ -47,7 +47,7 @@
 
 | Claude Chat and Claude Code | Yes | Yes | |
 
- Source: Anthropic's “Get started with Claude Duet” help article and DuetKit's [setup guide](https://duetkit.is-an.ai/guide.html#limits) (checked December 22, 2026).
+ Source: Anthropic's “Get started with Claude Duet” help article and DuetKit's [setup guide](https://duetkit.is-an.ai/guide.html#limits) (checked December 24, 2026).
 
  At the cap
 

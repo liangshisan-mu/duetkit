@@ -1,6 +1,6 @@
 # Claude Duet countries: is it available where you live?
 
-> Source: https://duetkit.is-an.ai/countries.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/countries.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / Countries
 
@@ -18,7 +18,7 @@
  
  153 supported 
  32 not yet: UK, Switzerland & EEA 
- Official list last checked December 22, 2026 
+ Official list last checked December 24, 2026 
 
 
 
@@ -97,7 +97,7 @@
  ** Not listed — not on the official list 
 
 
- Note: Ukraine is supported except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions, per Anthropic. Territories that are not separately listed are shown as "Not listed" — check Anthropic's help center for your situation. Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (accessed Dec 22, 2026).
+ Note: Ukraine is supported except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions, per Anthropic. Territories that are not separately listed are shown as "Not listed" — check Anthropic's help center for your situation. Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (accessed Dec 24, 2026).
 
 
 
@@ -139,7 +139,7 @@
 ### 2. Your plan is billed in the UK, Switzerland or the EEA
 
 
- Anthropic says it is working to bring Duet to these regions, but hasn't given a date. Eligibility follows your **billing country**, so traveling or using a VPN elsewhere does not change it.
+ Anthropic says it is working to bring Duet to these regions, but hasn't given a date. A regional waitlist is open on the [official product page](https://claude.com/product/claude-duet). Eligibility follows your **billing country**, so traveling or using a VPN elsewhere does not change it.
 
 
 
@@ -195,7 +195,7 @@
  
  
  Is Claude Duet available in the UK or the EU? 
- Not yet. Anthropic says Claude Duet is unavailable for paid plans billed in the **UK, Switzerland or the EEA** — all 27 EU countries plus Iceland, Liechtenstein and Norway. The company says it is working to add support there, with no date announced.
+ Not yet. Anthropic says Claude Duet is unavailable for paid plans billed in the **UK, Switzerland or the EEA** — all 27 EU countries plus Iceland, Liechtenstein and Norway. The company says it is working to add support there, with no date announced. A regional waitlist is open on the official Claude Duet product page. [Waitlist details →](https://duetkit.is-an.ai/waitlist.html)
 
 
  

@@ -1,6 +1,6 @@
 ---
 name: duetkit-pricing-calculator
-description: Calculate or look up Claude plan prices (Pro, Max, Ultra, Team Standard/Premium, Enterprise) and check whether Claude Duet is included. USD, excluding tax, checked December 22, 2026.
+description: Calculate or look up Claude plan prices (Pro, Max, Ultra, Team Standard/Premium, Enterprise) and check whether Claude Duet is included. USD, excluding tax, checked December 24, 2026.
 ---
 
 # Claude Duet cost and plan pricing
@@ -19,7 +19,7 @@ Use this skill when someone asks how much Claude Duet costs, which Claude plan i
    - Team Premium: $125/seat/month monthly or $100/seat/month annually. Duet included.
    - Enterprise: custom, annual billing, private beta.
 3. For Team estimates multiply seats by the per-seat price; annual total is the annual per-seat rate × seats × 12.
-4. Claude Duet has no separate fee. Prices are USD and exclude tax. Quote the `checked` date (2026-12-22). Point people to `https://duetkit.is-an.ai/pricing.html` for the interactive calculator.
+4. Claude Duet has no separate fee. Prices are USD and exclude tax. Quote the `checked` date (2026-12-24). Point people to `https://duetkit.is-an.ai/pricing.html` for the interactive calculator.
 
 ## Official source
 

@@ -1,6 +1,6 @@
 # How to set up Claude Duet (iPhone, Android, Mac & web)
 
-> Source: https://duetkit.is-an.ai/guide.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/guide.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / Setup guide
 
@@ -16,7 +16,7 @@
 
 
  
- Updated December 22, 2026 
+ Updated December 24, 2026 
  Based on Anthropic's official help center and December 10 launch notes 
 
 
@@ -358,7 +358,7 @@
  
  
  Does Claude Duet work on Windows? 
- Yes, through the web at `claude.ai/duet`. Anthropic offers dedicated apps for iPhone, Android and Mac, but no native Windows app as of December 22, 2026.
+ Yes, through the web at `claude.ai/duet`. Anthropic offers dedicated apps for iPhone, Android and Mac, but no native Windows app as of December 24, 2026.
 
 
  

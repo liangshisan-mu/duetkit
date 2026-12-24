@@ -4,7 +4,7 @@
     "title": "DuetKit API — Claude Duet country availability & pricing",
     "version": "1.0.0",
     "summary": "Free, read-only JSON endpoints for Claude Duet country eligibility and plan pricing.",
-    "description": "DuetKit is an independent, unofficial reference for Claude Duet. This API serves two static JSON documents: Claude Duet availability for all 249 countries and regions (153 available, 32 not yet available, 64 not listed) and a structured pricing reference for Claude Pro, Max, Ultra, Team and Enterprise plans. No authentication, API key or account is required. All endpoints are HTTP GET and return application/json. Prices are in USD, exclude tax, and were checked against claude.com/pricing on December 22, 2026. Country eligibility is determined by the billing country of a paid Claude plan and was checked against Anthropic's Help Center on December 22, 2026. Versioning: major version is pinned in the path (/v1/countries.json, /v1/pricing.json); the unversioned /api/* paths and /v1/* serve the same immutable static JSON until a breaking v2 is published.",
+    "description": "DuetKit is an independent, unofficial reference for Claude Duet. This API serves two static JSON documents: Claude Duet availability for all 249 countries and regions (153 available, 32 not yet available, 64 not listed) and a structured pricing reference for Claude Pro, Max, Ultra, Team and Enterprise plans. No authentication, API key or account is required. All endpoints are HTTP GET and return application/json. Prices are in USD, exclude tax, and were checked against claude.com/pricing on December 24, 2026. Country eligibility is determined by the billing country of a paid Claude plan and was checked against Anthropic's Help Center on December 24, 2026. Versioning: major version is pinned in the path (/v1/countries.json, /v1/pricing.json); the unversioned /api/* paths and /v1/* serve the same immutable static JSON until a breaking v2 is published.",
     "contact": {
       "name": "DuetKit",
       "url": "https://github.com/liangshisan-mu/duetkit/issues"
@@ -52,7 +52,7 @@
                   "name": "DuetKit — Claude Duet country availability",
                   "source": "https://duetkit.is-an.ai/countries.html",
                   "officialSource": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-                  "checked": "2026-12-22",
+                  "checked": "2026-12-24",
                   "summary": {
                     "total": 249,
                     "available": 153,
@@ -64,7 +64,7 @@
                       "code": "GB",
                       "name": "United Kingdom",
                       "status": "excluded",
-                      "note": "Not yet available — Anthropic is working on the UK region. No date announced.",
+                      "note": "Not yet available — Anthropic is working on the UK region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
                       "page": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html"
                     },
                     {
@@ -102,7 +102,7 @@
                   "name": "DuetKit — Claude Duet cost reference",
                   "source": "https://duetkit.is-an.ai/pricing.html",
                   "officialSource": "https://claude.com/pricing",
-                  "checked": "2026-12-22",
+                  "checked": "2026-12-24",
                   "currency": "USD",
                   "excludes": "tax",
                   "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
@@ -180,7 +180,7 @@
                   "name": "DuetKit — Claude Duet country availability",
                   "source": "https://duetkit.is-an.ai/countries.html",
                   "officialSource": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-                  "checked": "2026-12-22",
+                  "checked": "2026-12-24",
                   "summary": {
                     "total": 249,
                     "available": 153,
@@ -192,7 +192,7 @@
                       "code": "GB",
                       "name": "United Kingdom",
                       "status": "excluded",
-                      "note": "Not yet available — Anthropic is working on the UK region. No date announced.",
+                      "note": "Not yet available — Anthropic is working on the UK region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
                       "page": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html"
                     },
                     {
@@ -230,7 +230,7 @@
                   "name": "DuetKit — Claude Duet cost reference",
                   "source": "https://duetkit.is-an.ai/pricing.html",
                   "officialSource": "https://claude.com/pricing",
-                  "checked": "2026-12-22",
+                  "checked": "2026-12-24",
                   "currency": "USD",
                   "excludes": "tax",
                   "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",

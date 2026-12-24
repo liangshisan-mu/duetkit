@@ -1,6 +1,6 @@
 # Claude Duet alternatives: what to use when Duet isn't available
 
-> Source: https://duetkit.is-an.ai/alternatives.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/alternatives.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Alternatives
 
@@ -11,7 +11,7 @@
  If your Claude plan is billed in the UK, Switzerland or the EEA — or you simply want a different always-on agent — these are the options that exist in December 2026, and which one fits your situation.
 
  Comparison guide
- Rival details checked against vendor pages, December 22, 2026
+ Rival details checked against vendor pages, December 24, 2026
 
  **Quick answer:** Claude Duet is not available yet for paid plans billed in the UK, Switzerland or the EEA. [OpenAI Dots](https://duetkit.is-an.ai/compare.html) is already available in those regions with ChatGPT Plus (since December 2, 2026), Grok Bot has a global rollout, and Meta Muse is live in a handful of countries including the UK. If you are in a supported country and already pay for Claude, stick with Duet.
 
@@ -98,7 +98,7 @@
  Meta Muse has a free start for most use, with paid plans for more usage. It is live in the US, Canada, Japan, Singapore, Australia and the UK. Claude Duet itself has no free tier — it requires a paid Claude plan. [Why Claude Duet isn't free →](https://duetkit.is-an.ai/free.html)
 
  Can UK and EU users get Claude Duet yet?
- No. Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA. Anthropic says it is working on those regions but has not announced a date. [Check your country →](https://duetkit.is-an.ai/countries.html)
+ No. Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA. Anthropic says it is working on those regions but has not announced a date; you can join a regional waitlist on the official product page. [Check your country →](https://duetkit.is-an.ai/countries.html)
 
  Does Claude Cowork replace Claude Duet?
  No. Claude Duet is proactive: it watches your inbox and calendar and messages you first. Claude Cowork is task-based: you hand it a job and it works on files and deliverables. [Duet vs Cowork compared →](https://duetkit.is-an.ai/vs-cowork.html)

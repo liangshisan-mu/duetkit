@@ -1,6 +1,6 @@
 # Is Claude Duet available where you are — and what will it really cost?
 
-> Source: https://duetkit.is-an.ai/ · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/ · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 Claude Duet, explained with tools
 
@@ -15,7 +15,7 @@ Claude Duet, explained with tools
 
 - Runs in your browser
 
-- Checked against official docs on Dec 22, 2026
+- Checked against official docs on Dec 24, 2026
 
  Instant country check
 
@@ -44,7 +44,7 @@ Claude Duet, explained with tools
 
  32
 
- countries not yet supported: the 30 EEA countries, the UK and Switzerland. No date announced.
+ countries not yet supported: the 30 EEA countries, the UK and Switzerland. No date announced; a regional waitlist is open.
 
  $20 /mo
 
@@ -171,7 +171,7 @@ Claude Duet, explained with tools
  No. There is no separate Claude Duet subscription, but it requires a paid Claude plan: Pro ($20/month, or $17/month billed annually at $200 up front), Max ($100/month), Ultra ($200/month) or Team. It is **not included on the Claude Free plan**. Having a paid plan also doesn't make Duet "unlimited" — it uses your plan's shared usage limits. [Full free-plan breakdown →](https://duetkit.is-an.ai/free.html)
 
  Which countries can use Claude Duet?
- As of December 22, 2026, **153 countries** are supported, including the US, Canada, Australia, India, Japan, Singapore, Brazil and most of the world. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported; Anthropic says it is working on those regions but has not given a date. [Search your country →](https://duetkit.is-an.ai/countries.html)
+ As of December 24, 2026, **153 countries** are supported, including the US, Canada, Australia, India, Japan, Singapore, Brazil and most of the world. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported; Anthropic says it is working on those regions but has not given a date. Users there can join a [regional waitlist](https://duetkit.is-an.ai/waitlist.html) on the official product page. [Search your country →](https://duetkit.is-an.ai/countries.html)
 
  Does it depend on where I am or where I'm billed?
  Anthropic says eligibility depends on the **country your paid plan is billed in**, not where you happen to be standing. If your plan is billed in the UK, Switzerland or the EEA, Duet is not available to you yet. We don't provide advice on circumventing regional availability.

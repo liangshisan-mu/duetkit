@@ -1,6 +1,6 @@
 # What Claude Duet actually costs in 2026
 
-> Source: https://duetkit.is-an.ai/pricing.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/pricing.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / Cost calculator
 
@@ -17,7 +17,7 @@
 
  
  Official prices 
- Checked against claude.com/pricing on December 22, 2026 
+ Checked against claude.com/pricing on December 24, 2026 
  Prices exclude tax 
 
 
@@ -180,7 +180,7 @@
 
 
 
- Prices from claude.com/pricing, checked Dec 22, 2026. Claude Duet availability also depends on your paid plan's billing country. [Check your country →](https://duetkit.is-an.ai/countries.html)
+ Prices from claude.com/pricing, checked Dec 24, 2026. Claude Duet availability also depends on your paid plan's billing country. [Check your country →](https://duetkit.is-an.ai/countries.html)
 
 
 
@@ -447,7 +447,7 @@
  
  
  Where do these prices come from? 
- All prices were checked on [claude.com/pricing](https://claude.com/pricing) on December 22, 2026, and cross-checked with Anthropic's [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) help article. Amounts exclude tax and may change.
+ All prices were checked on [claude.com/pricing](https://claude.com/pricing) on December 24, 2026, and cross-checked with Anthropic's [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) help article. Amounts exclude tax and may change.
 
 
  

@@ -1,6 +1,6 @@
 # Claude Duet safety and permissions: what it can do — and when it asks
 
-> Source: https://duetkit.is-an.ai/safety.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/safety.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Safety & permissions
 
@@ -11,7 +11,7 @@
  Claude Duet can read connected apps, work in its own cloud computer and prepare real deliverables. Here is the permission model Anthropic describes — and a practical checklist to keep your setup boring and controlled.
 
  Plain-English checklist
- Checked against Anthropic's help center, December 22, 2026
+ Checked against Anthropic's help center, December 24, 2026
 
  **The short version:** Anthropic says Claude Duet is designed to ask before sending messages, paying, signing or deleting, and that it never trades securities or moves money between accounts. You still choose which apps to connect, and you should review every consequential action.
 
@@ -53,6 +53,22 @@
 
 | **Team workspace** | Owners enable or opt out under Organization settings → Products → Claude Duet. Some network or trusted-device settings need an owner check. | Read the [Team rollout checklist](https://duetkit.is-an.ai/team.html) before enabling for everyone. | |
 
+ Payments
+
+## Paying with Link and Shop Pay: approval per purchase
+
+ Anthropic's checkout wallets for Claude Duet, checked December 24, 2026.
+
+### Every purchase asks first
+
+ Claude Duet is designed to ask before each purchase. Each approved purchase uses a **one-time card** that works once, up to the amount you approved — the merchant never gets a reusable card number.
+
+### Where the wallets work
+
+ **Link** (Stripe's digital wallet) is available in the US, Brazil, Canada, Japan, Mexico and Singapore. **Shop Pay** (Shopify's wallet) is available in the US. Both are Pro, Max and Ultra features for now, and you connect them inside Claude Duet — not in the connectors directory.
+
+ Link and Shop Pay are separate from the Stripe connector Duet uses to check unpaid invoices. Source: Anthropic Help Center, "Get started with Claude Duet" (updated December 24, 2026).
+
  Practical checklist
 
 ## Six ways to keep a new Duet setup controlled
@@ -73,7 +89,7 @@
 
  Do not type passwords, one-time codes, card numbers or API keys into a task. Duet does not need them to draft or summarize.
 
-### Check Team controls before Dec 17
+### Review Team controls regularly
 
  Team plans switched Claude Duet on by default on December 17, 2026 unless an owner opted out. Owners can review Organization settings and trusted-device rules at any time.
 
@@ -85,7 +101,7 @@
 
 ## What this guide can and cannot tell you
 
- This page summarizes permission details Anthropic publishes in its Claude Duet help center and product pages, checked on December 22, 2026. It is not legal, security or compliance advice, and it is not a complete reproduction of Anthropic's terms or privacy policy. For data handling, retention or enterprise requirements, read Anthropic's official documents or contact the vendor.
+ This page summarizes permission details Anthropic publishes in its Claude Duet help center and product pages, checked on December 24, 2026. It is not legal, security or compliance advice, and it is not a complete reproduction of Anthropic's terms or privacy policy. For data handling, retention or enterprise requirements, read Anthropic's official documents or contact the vendor.
 
  Official starting points: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · [Claude Duet product page](https://claude.com/product/claude-duet) · [DuetKit sources & independence](https://duetkit.is-an.ai/about.html).
 
@@ -101,6 +117,9 @@
 
  Can I disconnect an app later?
  Yes. Anthropic says you can disconnect an app at any time from Claude settings. Start with the minimum and review connected apps regularly.
+
+ Can Claude Duet buy things for me?
+ Only with your approval per purchase. Duet supports **Link** (US, Brazil, Canada, Japan, Mexico, Singapore) and **Shop Pay** (US) on Pro, Max and Ultra plans. Each approved purchase uses a one-time card capped at the amount you approved. You connect the wallets inside Claude Duet itself.
 
  Is Claude Duet available on the Free plan?
  No. It requires a paid Pro, Max, Ultra or Team plan in a supported billing country. [Free-plan rules →](https://duetkit.is-an.ai/free.html)

@@ -2,7 +2,7 @@
   "name": "DuetKit — Claude Duet cost reference",
   "source": "https://duetkit.is-an.ai/pricing.html",
   "officialSource": "https://claude.com/pricing",
-  "checked": "2026-12-22",
+  "checked": "2026-12-24",
   "currency": "USD",
   "excludes": "tax",
   "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",

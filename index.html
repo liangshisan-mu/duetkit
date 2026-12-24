@@ -99,7 +99,7 @@
   "@type": "FAQPage",
   "mainEntity": [
     {"@type": "Question", "name": "Is Claude Duet free?", "acceptedAnswer": {"@type": "Answer", "text": "No. Claude Duet has no separate fee, but it requires a paid Claude Pro ($20/month or $17/month billed annually), Max ($100/month), Ultra ($200/month) or Team plan. It is not included on the Free plan."}},
-    {"@type": "Question", "name": "Which countries can use Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "As of December 22, 2026, Claude Duet is available in 153 countries, including the US, Canada, Australia, India, Japan, Singapore and most of Europe's neighbors. It is not yet available for plans billed in the UK, Switzerland or the EEA. Eligibility depends on the billing country of your paid plan."}},
+    {"@type": "Question", "name": "Which countries can use Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "As of December 24, 2026, Claude Duet is available in 153 countries, including the US, Canada, Australia, India, Japan, Singapore and most of Europe's neighbors. It is not yet available for plans billed in the UK, Switzerland or the EEA; a regional waitlist for those regions is open on the official Claude Duet product page. Eligibility depends on the billing country of your paid plan."}},
     {"@type": "Question", "name": "When did Claude Duet launch?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Duet opened as a waitlisted research preview on October 21, 2026. Anthropic lifted the waitlist and made it generally available on December 10, 2026. Team plans switched it on by default on December 17, 2026 unless an owner opted out."}},
     {"@type": "Question", "name": "What is the cheapest way to get Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "The cheapest individual route is Claude Pro at $20 per month, or about $17 per month if billed annually ($200 up front). If you are on a Team plan, Duet is included with both Standard and Premium seats."}}
   ]
@@ -120,8 +120,8 @@
 
 <div class="announce">
   <div class="container">
-    <span><b>Updated Dec 22, 2026:</b> Team plans get Claude Duet by default on Dec 17 — see how to enable or opt out.</span>
-    <a href="team.html">Team rollout checklist →</a>
+    <span><b>Updated Dec 24, 2026:</b> UK, Switzerland and the EEA can now join a regional waitlist for Claude Duet.</span>
+    <a href="waitlist.html">Regional waitlist details →</a>
   </div>
 </div>
 
@@ -171,7 +171,7 @@
       <ul class="hero-points">
         <li>Free, no sign-up</li>
         <li>Runs in your browser</li>
-        <li>Checked against official docs on Dec 22, 2026</li>
+        <li>Checked against official docs on Dec 24, 2026</li>
       </ul>
     </div>
 
@@ -204,7 +204,7 @@
   <div class="container">
     <div class="stat-row">
       <div class="stat"><div class="n">153</div><div class="l">countries where Claude Duet is available — eligibility follows your paid plan's billing country.</div></div>
-      <div class="stat"><div class="n">32</div><div class="l">countries not yet supported: the 30 EEA countries, the UK and Switzerland. No date announced.</div></div>
+      <div class="stat"><div class="n">32</div><div class="l">countries not yet supported: the 30 EEA countries, the UK and Switzerland. No date announced; a regional waitlist is open.</div></div>
       <div class="stat"><div class="n">$20<span style="font-size:1rem;font-weight:700;color:var(--muted);">/mo</span></div><div class="l">cheapest way in: Claude Pro. It drops to $17/mo if billed annually ($200 up front). Free plan isn't eligible.</div></div>
     </div>
     <p class="small" style="margin:12px 0 0;"><a href="claude-duet-statistics.html">See all Claude Duet statistics with sources →</a></p>
@@ -367,7 +367,7 @@
       </details>
       <details>
         <summary>Which countries can use Claude Duet?</summary>
-        <div class="faq-a"><p>As of December 22, 2026, <strong>153 countries</strong> are supported, including the US, Canada, Australia, India, Japan, Singapore, Brazil and most of the world. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported; Anthropic says it is working on those regions but has not given a date. <a href="countries.html">Search your country →</a></p></div>
+        <div class="faq-a"><p>As of December 24, 2026, <strong>153 countries</strong> are supported, including the US, Canada, Australia, India, Japan, Singapore, Brazil and most of the world. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported; Anthropic says it is working on those regions but has not given a date. Users there can join a <a href="waitlist.html">regional waitlist</a> on the official product page. <a href="countries.html">Search your country →</a></p></div>
       </details>
       <details>
         <summary>Does it depend on where I am or where I'm billed?</summary>
@@ -503,7 +503,7 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 DuetKit. Independent fan-made resource.</span>
-      <span>Last updated December 22, 2026</span>
+      <span>Last updated December 24, 2026</span>
     </div>
     <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a> · <a href="contact.html" style="display:inline;font-size:inherit;">Contact</a> · <a href="developers.html" style="display:inline;font-size:inherit;">Developer API</a> · <a href="llms.txt" style="display:inline;font-size:inherit;">llms.txt</a> · <a href="agent.md" style="display:inline;font-size:inherit;">agent.md</a> · <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener" style="display:inline;font-size:inherit;">GitHub</a>.</p>
   </div>
@@ -547,7 +547,7 @@
       if (c.code === "UA") note = "Available, except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions.";
     } else if (c.status === "excluded") {
       title = "Not yet available in " + c.name;
-      note = "Anthropic lists this country in the EEA, UK or Switzerland and says it is working to bring Claude Duet there. No date has been announced.";
+      note = "Anthropic lists this country in the EEA, UK or Switzerland and says it is working to bring Claude Duet there. No date has been announced; a regional waitlist is open at claude.com/product/claude-duet.";
     } else {
       title = c.name + " is not on the official list";
       note = "Anthropic's 153-country list does not include this location. Check the official help center for updates.";

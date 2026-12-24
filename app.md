@@ -1,6 +1,6 @@
 # Claude Duet app: where it is available on every device
 
-> Source: https://duetkit.is-an.ai/app.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/app.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / Claude Duet app
 
@@ -12,12 +12,12 @@
 
 
 
- Claude Duet has official apps for iPhone, Android and Mac, plus a web app at claude.ai/duet. As of December 22, 2026, there is no separate Windows Duet app — Windows users open the web app.
+ Claude Duet has official apps for iPhone, Android and Mac, plus a web app at claude.ai/duet. As of December 24, 2026, there is no separate Windows Duet app — Windows users open the web app.
 
 
  
  Official routes only 
- Checked against Anthropic's help center, December 22, 2026 
+ Checked against Anthropic's help center, December 24, 2026 
 
 
 
@@ -75,7 +75,7 @@
 | **Mac** | Claude Duet Mac app | Anthropic has a separate install and use guide for Mac. The Mac app can read folders and use apps you allow. | |
 
 
-| **Windows** | [claude.ai/duet](https://claude.ai/duet) in a browser | No standalone Windows Duet app is listed as of December 22, 2026. Claude Cowork is a different product with a Windows app. | |
+| **Windows** | [claude.ai/duet](https://claude.ai/duet) in a browser | No standalone Windows Duet app is listed as of December 24, 2026. Claude Cowork is a different product with a Windows app. | |
 
 
 | **Web / Chromebook** | [claude.ai/duet](https://claude.ai/duet) | Works in a modern browser and uses the same account, threads and plan limits. | |
@@ -216,7 +216,7 @@
 
 
 
- Prices exclude tax and are checked against Claude's pricing page on December 22, 2026. [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html)
+ Prices exclude tax and are checked against Claude's pricing page on December 24, 2026. [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html)
 
 
 
@@ -248,7 +248,7 @@
  
  
  Can I use Claude Duet on Windows? 
- Yes, through the web app at claude.ai/duet. As of December 22, 2026, Anthropic does not list a separate Windows Duet app. Claude Cowork for Windows is a different product.
+ Yes, through the web app at claude.ai/duet. As of December 24, 2026, Anthropic does not list a separate Windows Duet app. Claude Cowork for Windows is a different product.
 
 
  

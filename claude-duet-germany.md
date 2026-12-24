@@ -1,6 +1,6 @@
 # Is Claude Duet available in Germany?
 
-> Source: https://duetkit.is-an.ai/claude-duet-germany.html · Unofficial Claude Duet reference · Last updated December 22, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-germany.html · Unofficial Claude Duet reference · Last updated December 24, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / Germany
 
@@ -12,11 +12,11 @@
 
  Not yet
  UK, Switzerland & EEA block
- Official list checked December 22, 2026
+ Official list checked December 24, 2026
 
 ### Short answer: not yet
 
- As of December 22, 2026, Claude Duet is not available for paid plans billed in Germany. Anthropic has not announced a date, and a VPN does not change eligibility because Anthropic uses your plan's **billing country**.
+ As of December 24, 2026, Claude Duet is not available for paid plans billed in Germany. Anthropic has not announced a date, but a regional waitlist is open on the official product page. A VPN does not change eligibility because Anthropic uses your plan's **billing country**.
 
  Why not?
 
@@ -30,7 +30,7 @@
 
 ### No launch date announced
 
- Anthropic says it is working to bring Claude Duet to these regions, but it has not given a date. Any “Germany launch date” claim without an official source is a guess.
+ Anthropic says it is working to bring Claude Duet to these regions, but it has not given a date. A regional waitlist is open on the official product page — joining it does not unlock access today. Any “Germany launch date” claim without an official source is a guess.
 
 ### Billing country, not location
 
@@ -46,9 +46,9 @@
 
  Three practical options while Anthropic works on the region.
 
-### Watch the official page
+### Join the regional waitlist
 
- Anthropic's “Get started with Claude Duet” help article is the first place the country list changes. We update this page when it does. [Open the help article →](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+ Anthropic now offers a waitlist for the UK, Switzerland and the EEA on the official Claude Duet product page. Join it to hear when the region opens, and watch the help article for country-list changes. [Join the waitlist →](https://claude.com/product/claude-duet) [Help article →](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 
 ### Try an agent that works here now
 
@@ -84,13 +84,13 @@
 
 ## Claude Duet in Germany: common questions
 
- Short answers checked against Anthropic's official help center on December 22, 2026.
+ Short answers checked against Anthropic's official help center on December 24, 2026.
 
  Is Claude Duet available in Germany?
  Not yet. Anthropic says Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA — and Germany is part of the European Economic Area (EEA). Claude Duet is available in 153 other countries.
 
  When will Claude Duet be available in Germany?
- Anthropic has not announced a date. It says it is working to bring Claude Duet to these regions, so the official Claude Duet help page is the best place to watch for changes.
+ Anthropic has not announced a date. It says it is working to bring Claude Duet to these regions, and it now offers a regional waitlist on the official Claude Duet product page (claude.com/product/claude-duet) — join it to hear when access opens.
 
  Does a VPN make Claude Duet available in Germany?
  No. Eligibility follows the country your paid Claude plan is billed in, so a VPN or a different app store does not change it. DuetKit does not provide advice on circumventing regional availability.
