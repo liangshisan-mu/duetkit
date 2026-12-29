@@ -1,20 +1,18 @@
 # Contact DuetKit
 
-> Source: https://duetkit.is-an.ai/contact.html · Unofficial Claude Duet reference · Last updated December 24, 2026
+> Source: https://duetkit.is-an.ai/contact.html · Unofficial Claude Duet reference · Last updated December 29, 2026
 
 [Home](https://duetkit.is-an.ai/) / Contact
 
- Contact & corrections
+Contact & corrections
 
-
-
- DuetKit is a small, independently maintained static site with no support inbox or mailing list. The reliable way to reach the maintainer is a public issue on GitHub — it keeps corrections, evidence and fixes in one place.
+DuetKit is a small, independently maintained static site with no support inbox or mailing list. The reliable way to reach the maintainer is a public issue on GitHub — it keeps corrections, evidence and fixes in one place.
 
 ## Report a correction or bug
 
- Open an issue at [github.com/liangshisan-mu/duetkit/issues](https://github.com/liangshisan-mu/duetkit/issues). You do not need any special access; a free GitHub account is enough to post.
+Open an issue at [github.com/liangshisan-mu/duetkit/issues](https://github.com/liangshisan-mu/duetkit/issues). You do not need any special access; a free GitHub account is enough to post.
 
- To make a fix fast, please include:
+To make a fix fast, please include:
 
 - The page URL or API endpoint that is wrong.
 
@@ -24,7 +22,7 @@
 
 - For layout or tool bugs: your browser and device, plus a screenshot if you can.
 
- Corrections are checked against Anthropic's official pages and then shipped as site updates. The [About page](https://duetkit.is-an.ai/about.html) records the sources behind every section.
+Corrections are checked against Anthropic's official pages and then shipped as site updates. The [About page](https://duetkit.is-an.ai/about.html) records the sources behind every section.
 
 ### What DuetKit cannot help with
 
@@ -36,23 +34,23 @@
 
 - **Support tickets.** For account problems, use Anthropic's official Help Center.
 
- Need Claude support? Contact Anthropic through its [Claude Duet help article](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) or the in-app help menu.
+Need Claude support? Contact Anthropic through its [Claude Duet help article](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) or the in-app help menu.
 
 ## For data and API users
 
- If you use the [DuetKit JSON API](https://duetkit.is-an.ai/developers.html) or the [OpenAPI contract](https://duetkit.is-an.ai/openapi.json), bug reports about field names, status values or missing country pages are just as welcome in the issue tracker. The source data lives in `countries.js` and the pricing constants in `scripts/gen-api.mjs`.
+If you use the [DuetKit JSON API](https://duetkit.is-an.ai/developers.html) or the [OpenAPI contract](https://duetkit.is-an.ai/openapi.json), bug reports about field names, status values or missing country pages are just as welcome in the issue tracker. The source data lives in `countries.js` and the pricing constants in `scripts/gen-api.mjs`.
 
- The site is open source at [github.com/liangshisan-mu/duetkit](https://github.com/liangshisan-mu/duetkit). Pull requests with factual corrections are welcome; changes must cite an Anthropic official source.
+The site is open source at [github.com/liangshisan-mu/duetkit](https://github.com/liangshisan-mu/duetkit). Pull requests with factual corrections are welcome; changes must cite an Anthropic official source.
 
 ## Privacy
 
- GitHub issues are public and hosted by GitHub, so anything you post there is visible to everyone. Do not include personal account details, order numbers or anything you want kept private. DuetKit itself does not collect contact details and has no mailing list.
+GitHub issues are public and hosted by GitHub, so anything you post there is visible to everyone. Do not include personal account details, order numbers or anything you want kept private. DuetKit itself does not collect contact details and has no mailing list.
 
- See the [privacy policy](https://duetkit.is-an.ai/privacy.html) for what analytics the site uses and the [About page](https://duetkit.is-an.ai/about.html) for the full disclaimer.
+See the [privacy policy](https://duetkit.is-an.ai/privacy.html) for what analytics the site uses and the [About page](https://duetkit.is-an.ai/about.html) for the full disclaimer.
 
 ## Spotted something off?
 
- Open an issue with the page URL and the official source — it usually takes less than a minute.
+Open an issue with the page URL and the official source — it usually takes less than a minute.
 
- [Open a GitHub issue](https://github.com/liangshisan-mu/duetkit/issues)
- [Read about & sources](https://duetkit.is-an.ai/about.html)
+[Open a GitHub issue](https://github.com/liangshisan-mu/duetkit/issues)
+[Read about & sources](https://duetkit.is-an.ai/about.html)

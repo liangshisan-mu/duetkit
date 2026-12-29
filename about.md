@@ -1,22 +1,20 @@
 # About DuetKit
 
-> Source: https://duetkit.is-an.ai/about.html · Unofficial Claude Duet reference · Last updated December 24, 2026
+> Source: https://duetkit.is-an.ai/about.html · Unofficial Claude Duet reference · Last updated December 29, 2026
 
 [Home](https://duetkit.is-an.ai/) / About
 
- About, privacy & sources
+About, privacy & sources
 
-
-
- DuetKit is a free, independent set of tools and plain-English guides for Claude Duet — built because launch coverage was long on hype and short on "does it work in my country, and what does it actually cost?"
+DuetKit is a free, independent set of tools and plain-English guides for Claude Duet — built because launch coverage was long on hype and short on "does it work in my country, and what does it actually cost?"
 
 ## Why this site exists
 
- Claude Duet left research preview on December 10, 2026, opening to 153 countries with a Mac app and a standalone iPhone and Android app. Most launch articles repeated the headline features but were vague on the things that decide whether you can use it today: **your billing country**, whether your plan includes it, and how it consumes your shared usage limits.
+Claude Duet left research preview on December 10, 2026, opening to 153 countries with a Mac app and a standalone iPhone and Android app. Most launch articles repeated the headline features but were vague on the things that decide whether you can use it today: **your billing country**, whether your plan includes it, and how it consumes your shared usage limits.
 
- We made three things we wanted ourselves: a searchable country checker, a cost calculator that handles Team seats and annual billing, and a comparison with the three rival agents that launched around it — OpenAI Dots, Meta Muse and Grok Bot.
+We made three things we wanted ourselves: a searchable country checker, a cost calculator that handles Team seats and annual billing, and a comparison with the three rival agents that launched around it — OpenAI Dots, Meta Muse and Grok Bot.
 
- The site launched on **December 16, 2026**. It is maintained by an independent developer and has no affiliate links, no sponsor and no account system.
+The site launched on **December 16, 2026**. It is maintained by an independent developer and has no affiliate links, no sponsor and no account system.
 
 ### What's inside
 
@@ -30,29 +28,29 @@
 
 ## Privacy
 
- **We do not ask for personal data.** There are no accounts, no email forms and no first-party cookies set by DuetKit. We use Google Analytics 4 and the Google Ads tag to understand aggregate page traffic and measure whether our own site links work. Google sets its own cookies and processes usage data (such as pages viewed, approximate location, referral source and device type) on our behalf; see [Google's privacy policy](https://policies.google.com/privacy) and [how Google uses data for ads](https://policies.google.com/technologies/ads). We do not use tracking pixels or third-party fonts.
+**We do not ask for personal data.** There are no accounts, no email forms and no first-party cookies set by DuetKit. We use Google Analytics 4 and the Google Ads tag to understand aggregate page traffic and measure whether our own site links work. Google sets its own cookies and processes usage data (such as pages viewed, approximate location, referral source and device type) on our behalf; see [Google's privacy policy](https://policies.google.com/privacy) and [how Google uses data for ads](https://policies.google.com/technologies/ads). We do not use tracking pixels or third-party fonts.
 
- The country search and cost calculator run entirely in your browser. Whatever you type is processed locally and is not sent to us or stored.
+The country search and cost calculator run entirely in your browser. Analytics may record actions such as the selected country, plan and seat counts. We keep raw search text, hourly values and the draft memo out of custom events. [Privacy details](https://duetkit.is-an.ai/privacy.html).
 
- DuetKit is hosted as static files through is-an.ai's free subdomain and static hosting service. The hosting provider may log basic request data such as IP addresses and browser user agents in its server logs for security and uptime, under its own privacy policy. If you leave DuetKit via an outbound link, the destination site's privacy policy applies.
+DuetKit is hosted as static files through is-an.ai's free subdomain and static hosting service. The hosting provider may log basic request data such as IP addresses and browser user agents in its server logs for security and uptime, under its own privacy policy. If you leave DuetKit via an outbound link, the destination site's privacy policy applies.
 
 ## Disclaimer
 
- **DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic**, OpenAI, Meta, xAI or Google. Claude, Claude Duet, ChatGPT, Dots, Meta Muse, Grok and all other product names and trademarks belong to their respective owners.
+**DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic**, OpenAI, Meta, xAI or Google. Claude, Claude Duet, ChatGPT, Dots, Meta Muse, Grok and all other product names and trademarks belong to their respective owners.
 
- We do not advise on circumventing regional availability. Anthropic determines eligibility by the billing country of your paid plan; a VPN does not change that.
+We do not advise on circumventing regional availability. Anthropic determines eligibility by the billing country of your paid plan; a VPN does not change that.
 
- This site is informational. Prices, plan names, features and country lists change quickly and may be out of date by the time you read them. Always confirm on the vendor's official pages before spending money. Our estimates are rounded to cents, exclude tax, and are not financial advice.
+This site is informational. Prices, plan names, features and country lists change quickly and may be out of date by the time you read them. Always confirm on the vendor's official pages before spending money. Our estimates are rounded to cents, exclude tax, and are not financial advice.
 
- Transparency
+Transparency
 
 ## Sources behind every page
 
- All official facts were checked on December 24, 2026. Rival details rely on third-party reporting and may lag vendor changes.
+Country eligibility and subscription prices were checked on December 29, 2026. Rival details rely on third-party reporting and may lag vendor changes.
 
 ### Official Claude sources
 
-- [Get started with Claude Duet — Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (updated Dec 24, 2026): 153-country list, platforms, Team setup, usage limits, safety rules.
+- [Get started with Claude Duet — Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (updated Dec 29, 2026): 153-country list, platforms, Team setup, usage limits, safety rules.
 
 - [Claude pricing](https://claude.com/pricing): all plan prices, annual billing, credits, shared usage.
 
@@ -82,11 +80,13 @@
 
 ## Corrections & updates
 
- Spotted a wrong price, a missing country or a typo? DuetKit is a static, independently maintained reference site with no mailing list or support inbox. Corrections are checked against Anthropic's official help center and pricing pages, then shipped as site updates.
+Spotted a wrong price, a missing country or a typo? DuetKit is a static, independently maintained reference site with no mailing list or support inbox. Corrections are checked against Anthropic's official help center and pricing pages, then shipped as site updates.
 
- Prices, country eligibility and product features change quickly. The official Claude pages linked above always take precedence over any summary on this site.
+Prices, country eligibility and product features change quickly. The official Claude pages linked above always take precedence over any summary on this site.
 
 ## Changelog
+
+- **December 29, 2026 — Billing and plan checks.** Updated model selection guidance, refined ambiguous country results and added a [team budget and pilot memo](https://duetkit.is-an.ai/team-budget.html). Rechecked the supported list and seat prices.
 
 - **December 16, 2026 — Initial launch.** Country checker (153 supported / 32 not yet / 249 total), cost calculator with Team seats and annual billing, four-agent comparison, six-step setup guide, privacy and sources.
 
@@ -98,13 +98,13 @@
 
 - **December 24, 2026 — Freshness, accuracy and trust pass.** Re-checked the country list and pricing against Anthropic's official pages; corrected the UK/EEA/Switzerland guidance to reflect the regional waitlist now open on the official product page; added Link and Shop Pay payment coverage; refreshed all checked dates; and removed all third-party display advertising after Google flagged deceptive ad content, to clear visitor security warnings and restore indexing.
 
-- **December 17, 2026 — Post-launch cleanup.** Removed the temporary sitemap files, added structured data to the About, Guides and Privacy pages, sent unknown URLs to the 404 page, and split the overlapping app and download pages into distinct guides.
+- **December 17, 2026 — Post-launch cleanup.** Removed the temporary sitemap files, added structured data to the About, Guides and Privacy pages, added a dedicated 404 page, and split the overlapping app and download pages into distinct guides.
 
 - **December 24, 2026 — Team rollout update and freshness pass.** Rewrote the Team rollout guide for the post-December 17 state, refreshed checked dates across guides and data files, and sharpened titles and descriptions on the highest-priority pages.
 
 ## Start with the two questions that matter.
 
- Does it work where you're billed — and what does it cost?
+Does it work where you're billed — and what does it cost?
 
- [Check country](https://duetkit.is-an.ai/countries.html)
- [Open calculator](https://duetkit.is-an.ai/pricing.html)
+[Check country](https://duetkit.is-an.ai/countries.html)
+[Open calculator](https://duetkit.is-an.ai/pricing.html)

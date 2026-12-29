@@ -8,7 +8,7 @@ Static, single-language (English) reference site for Claude Duet, deployed to ht
 
 ## Commands
 
-Run from the repository root:
+This repository contains the static output. From the parent operator workspace, run the following commands.
 
 ```bash
 npm run build     # enhance pages -> generate JSON API -> AgentReady files -> stamp asset hashes

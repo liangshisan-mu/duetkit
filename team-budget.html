@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Claude Team Cost Calculator &amp; Pilot Approval Memo</title>
+<meta name="description" content="Compare Standard and Premium seats, monthly and annual costs and break-even hours. Draft a one-month Claude Team budget request with your numbers.">
+<link rel="canonical" href="https://duetkit.is-an.ai/team-budget.html">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="alternate" type="text/markdown" href="https://duetkit.is-an.ai/team-budget.md">
+<meta name="theme-color" content="#1558e0">
+<script>
+  // Theme boot: apply saved or system theme before first paint (no FOUC).
+  (function () {
+    try {
+      var t = localStorage.getItem("duetkit-theme");
+      if (t !== "dark" && t !== "light") t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      if (t === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", "#061326");
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DuetKit">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Claude Team Cost Calculator &amp; Pilot Approval Memo">
+<meta property="og:description" content="Compare Standard and Premium seats, monthly and annual costs and break-even hours. Draft a one-month Claude Team budget request with your numbers.">
+<meta property="og:url" content="https://duetkit.is-an.ai/team-budget.html">
+<meta property="og:image" content="https://duetkit.is-an.ai/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude Team Cost Calculator &amp; Pilot Approval Memo">
+<meta name="twitter:description" content="Compare Standard and Premium seats, monthly and annual costs and break-even hours. Draft a one-month Claude Team budget request with your numbers.">
+<meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
+<meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="stylesheet" href="assets/styles.css?v=aade65b8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CVE8RLJ3WK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CVE8RLJ3WK');
+  gtag('config', 'AW-18638722195');
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://duetkit.is-an.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://duetkit.is-an.ai/guides.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Team budget",
+      "item": "https://duetkit.is-an.ai/team-budget.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Claude Team Cost Calculator & Pilot Approval Memo",
+  "description": "Compare Standard and Premium seats, monthly and annual costs and break-even hours. Draft a one-month Claude Team budget request with your numbers.",
+  "url": "https://duetkit.is-an.ai/team-budget.html",
+  "operatingSystem": "Any",
+  "applicationCategory": "BusinessApplication",
+  "inLanguage": "en",
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "USD"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "DuetKit",
+    "url": "https://duetkit.is-an.ai/"
+  }
+}
+</script>
+<!-- geo-article -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What would a one-month pilot cost?",
+  "description": "Compare Standard and Premium seats, monthly and annual costs and break-even hours. Draft a one-month Claude Team budget request with your numbers.",
+  "inLanguage": "en",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Organization",
+    "name": "DuetKit",
+    "url": "https://duetkit.is-an.ai/about.html",
+    "sameAs": [
+      "https://github.com/liangshisan-mu/duetkit"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DuetKit",
+    "url": "https://duetkit.is-an.ai/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://duetkit.is-an.ai/og.png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://duetkit.is-an.ai/team-budget.html"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "DuetKit",
+    "url": "https://duetkit.is-an.ai/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Claude Duet",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "iPhone, Android, macOS, Web",
+    "author": {
+      "@type": "Organization",
+      "name": "Anthropic"
+    }
+  },
+  "citation": [
+    "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+    "https://claude.com/pricing",
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".lead",
+      ".callout p"
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announce">
+  <div class="container">
+    <span><b>Updated Dec 29, 2026:</b> Anthropic's official list has 153 countries. UK, Switzerland and the EEA are still out.</span>
+    <a href="countries.html">Search all 249 countries →</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="./" aria-label="DuetKit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#0B2B6B"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#bg)"/><circle cx="25" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="39" cy="32" r="12" fill="none" stroke="#7DD3FC" stroke-width="5"/></svg>
+      DuetKit <small>Unofficial</small>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="countries.html">Countries</a></li>
+        <li><a href="pricing.html">Cost calculator</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="guide.html">Setup guide</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="countries.html">Countries</a>
+    <a href="pricing.html">Cost calculator</a>
+    <a href="compare.html">Compare agents</a>
+    <a href="guide.html">Setup guide</a>
+    <a href="about.html">About &amp; sources</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-head budget-head">
+  <div class="container">
+    <div class="breadcrumb"><a href="./">Home</a> / <a href="guides.html">Guides</a> / Team budget</div>
+    <div class="eyebrow">Claude Team cost calculator</div>
+    <h1>What would a one-month pilot cost?</h1>
+    <p class="lead">Compare two seat mixes. Find the time each person would need to save, then copy a budget request for your manager.</p>
+  </div>
+</section>
+<section class="section tight pilot-section">
+  <div class="container">
+    <div class="pilot-grid">
+      <div class="calc-panel">
+        <h2>Choose your seats</h2>
+        <p class="small muted">Both tiers include Duet in <a href="countries.html">eligible billing countries</a> if your organization enables it. Premium gives you more usage.</p>
+        <div class="pilot-fields">
+          <label>Standard<input type="number" id="standard" min="0" max="150" step="1" value="8" inputmode="numeric"><span>$25 a month</span></label>
+          <label>Premium<input type="number" id="premium" min="0" max="150" step="1" value="2" inputmode="numeric"><span>$125 a month</span></label>
+        </div>
+        <div class="chips" aria-label="Example seat mixes">
+          <button type="button" class="chip" data-mix="5,0">5 Standard</button>
+          <button type="button" class="chip" data-mix="8,2">8 + 2 Premium</button>
+          <button type="button" class="chip" data-mix="27,3">27 + 3 Premium</button>
+        </div>
+        <label for="hourly">Value of one hour of work (USD)</label>
+        <input type="number" id="hourly" min="0.01" step="0.01" value="50" inputmode="decimal" aria-describedby="hourly-note">
+        <p id="hourly-note" class="tiny muted">Use a planning estimate for the average team member. No salary or personal information is needed.</p>
+        <p class="seat-error" id="input-error" role="alert" hidden></p>
+        <p class="tiny muted mb-0">USD before tax. Base subscriptions only, with a constant headcount of 2–150. <a href="https://claude.com/pricing">Official pricing</a> checked December 29, 2026.</p>
+      </div>
+      <div class="calc-result pilot-result" id="summary" aria-live="polite">
+        <div class="res-label" id="seat-total">10 seats · one month</div>
+        <div class="res-big" id="cost">$450</div>
+        <p class="res-sub" id="threshold">Break-even at $50/hour is 9 hours across the team, or 54 minutes per person this month.</p>
+        <ul class="res-breakdown">
+          <li><span>All Standard, one month</span><b id="base">$250</b></li>
+          <li><span>Extra for Premium seats</span><b id="increment">$200</b></li>
+          <li><span>12 monthly payments</span><b id="monthly-year">$5,400</b></li>
+          <li><span>Annual prepayment</span><b id="annual">$4,320</b></li>
+          <li><span>Annual savings at this mix</span><b id="difference">$1,080</b></li>
+        </ul>
+        <p class="res-note" id="increment-time">Each Premium upgrade costs $100 extra per month. At $50 per hour, that seat needs to save two additional hours a month.</p>
+        <a class="btn btn-secondary memo-link" href="#memo">Read the approval request ↓</a>
+      </div>
+    </div>
+    <noscript><p>The figures shown are an example for eight Standard and two Premium seats. Turn on JavaScript to change the estimate.</p></noscript>
+    <article id="memo" class="card memo-paper">
+      <div class="eyebrow">A draft for your manager</div>
+      <h2>One-month pilot request</h2>
+      <div id="letter">
+        <p id="request">Please approve $450 before tax for one month of Claude Team with 8 Standard and 2 Premium seats.</p>
+        <p id="measure">At $50 per hour, we would need to save 9 hours across the team to cover the subscription. We will measure time saved on recurring tasks after review and correction.</p>
+        <p id="renewal">Before renewal, we will review active seats, compare Premium usage with Standard and remove unnecessary spend.</p>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="copy" type="button">Copy request</button>
+        <button class="btn btn-secondary" id="print" type="button">Print or save PDF</button>
+      </div>
+      <p class="small muted" id="copied" role="status"></p>
+    </article>
+    <aside id="pilot-kit" class="kit-box">
+      <div class="eyebrow">Optional · DuetKit templates</div>
+      <h2>Run the first 30 days</h2>
+      <p>The estimate and memo above are free. The editable pilot kit is designed for the person who also has to assign seats, collect results and explain a renewal decision.</p>
+      <details id="kit-preview">
+        <summary>Preview the proposed $9 pilot kit</summary>
+        <div class="kit-preview-body">
+          <p><strong>Example review.</strong> Suppose one person on Premium saves 75 minutes beyond what Standard allowed. At $50 per hour that is $62.50 of additional time value, below the $100 monthly upgrade. Check whether that work has another measurable benefit before keeping the upgrade.</p>
+          <ul>
+            <li>An editable approval document for a manager and budget owner.</li>
+            <li>A seat budget, usage log and renewal worksheet with formulas.</li>
+            <li>A launch checklist and decision guide for your 30-day review.</li>
+          </ul>
+          <!-- purchase-start -->
+          <p class="small muted">Planned one-time price of $9 USD. The kit is not on sale yet. No signup or payment is required to use the tools on this page.</p>
+          <!-- purchase-end -->
+        </div>
+      </details>
+    </aside>
+  </div>
+</section>
+<section class="section soft">
+  <div class="container">
+    <h2>How to read these estimates</h2>
+    <div class="grid grid-2">
+      <div class="card"><h3>Where the $450 example comes from</h3>
+        <p>Eight Standard seats at $25 cost $200. Two Premium seats at $125 add $250. All ten on Standard would cost $250, so upgrading two adds $200 per month.</p>
+        <p class="mb-0">Annual rates are $20 and $100 per seat per month. The same mix costs (8 × $20 + 2 × $100) × 12 = $4,320 up front. Twelve monthly bills would total $5,400. With this mix, prepaying costs more than nine months of monthly billing.</p>
+      </div>
+      <div class="card"><h3>What the time estimate leaves out</h3>
+        <p>Divide the subscription by your hourly estimate. This gives the hours of productive time you would need to recover. Hours saved do not automatically reduce payroll or increase revenue.</p>
+        <p class="mb-0">For a fuller estimate, add setup, training, usage credits, applicable taxes and any existing contract costs. Check <a href="https://support.claude.com/en/articles/12004354-purchase-and-manage-seats-on-team-plans">seat changes and billing</a> before you commit.</p>
+      </div>
+    </div>
+    <p class="small mt-2">Before paying, check your <a href="countries.html">billing country</a> and <a href="team.html">organization settings</a>. For a single user, see the <a href="pricing.html">individual plan calculator</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./" aria-label="DuetKit home">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#fg)"/><circle cx="25" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="39" cy="32" r="12" fill="none" stroke="#0B2B6B" stroke-width="5"/></svg>
+          DuetKit <small>Unofficial</small>
+        </a>
+        <p class="mt-2">Free, independent tools and plain-English guides for Claude Duet — the always-on work agent from Anthropic.</p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="countries.html">Country availability</a></li>
+          <li><a href="pricing.html">Cost calculator</a></li>
+          <li><a href="compare.html">Agent comparison</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul>
+          <li><a href="guides.html">All guides</a></li>
+          <li><a href="limits.html">Usage limits</a></li>
+          <li><a href="alternatives.html">Claude Duet alternatives</a></li>
+          <li><a href="guide.html">Setup guide</a></li>
+          <li><a href="what-is-claude-duet.html">What is Claude Duet?</a></li>
+          <li><a href="claude-duet-statistics.html">Claude Duet statistics</a></li>
+          <li><a href="app.html">Claude Duet app</a></li>
+          <li><a href="download.html">Download &amp; login</a></li>
+          <li><a href="vs-cowork.html">Duet vs Cowork</a></li>
+          <li><a href="examples.html">Examples</a></li>
+          <li><a href="safety.html">Safety &amp; permissions</a></li>
+          <li><a href="review.html">Review</a></li>
+          <li><a href="team.html">Team plan rollout</a></li>
+          <li><a href="waitlist.html">Waitlist lifted</a></li>
+          <li><a href="guide.html#limits">Usage limits</a></li>
+          <li><a href="free.html">Is Claude Duet free?</a></li>
+          <li><a href="troubleshoot.html">Troubleshooting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official sources</h4>
+        <ul>
+          <li><a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Anthropic help center</a></li>
+          <li><a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude pricing</a></li>
+          <li><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener">Dec 10 launch note</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DuetKit. Independent fan-made resource.</span>
+      <span>Last updated December 29, 2026</span>
+    </div>
+    <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a> · <a href="contact.html" style="display:inline;font-size:inherit;">Contact</a> · <a href="developers.html" style="display:inline;font-size:inherit;">Developer API</a> · <a href="llms.txt" style="display:inline;font-size:inherit;">llms.txt</a> · <a href="agent.md" style="display:inline;font-size:inherit;">agent.md</a> · <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener" style="display:inline;font-size:inherit;">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="assets/main.js?v=57d4489e"></script>
+<script>
+(function () {
+  "use strict";
+  const el = id => document.getElementById(id);
+  const K = window.DuetKit;
+  const usd = n => "$" + n.toLocaleString("en-US",{maximumFractionDigits:2});
+  const roundUp = n => (Math.ceil(n*100-1e-8)/100).toLocaleString("en-US",{maximumFractionDigits:2});
+  const seats = value => value + (value === 1 ? " seat" : " seats");
+  const hours = n => roundUp(n) + (roundUp(n) === "1" ? " hour" : " hours");
+  const fromPrice = /^#seats=(\d{1,3}),(\d{1,3})$/.exec(location.hash);
+  function setMix(s,p) { el("standard").value=s; el("premium").value=p; }
+  if (fromPrice) setMix(+fromPrice[1],+fromPrice[2]);
+  let timer, last;
+  function update(initial) {
+    clearTimeout(timer);
+    const [s,p,rate] = ["standard","premium","hourly"].map(k=>el(k).valueAsNumber);
+    const n = s+p;
+    const validSeats = [s,p].every(v=>Number.isInteger(v) && v>=0) && n>=2 && n<=150;
+    const error = !validSeats ? "Enter whole numbers of seats, with 2 to 150 in total." :
+      (!el("hourly").validity.valid || !Number.isFinite(rate) || rate<0.01 || rate>100000 ? "Use an hourly estimate of $0.01 to $100,000 with up to two decimals." : "");
+    el("input-error").textContent = error;
+    el("input-error").hidden = !error;
+    el("copied").textContent = "";
+    el("summary").hidden = el("memo").hidden = !!error;
+    if (error) return;
+    const month = s*25 + p*125, yearly = (s*20+p*100)*12, extra = p*100;
+    const mix = [s ? s+" Standard" : "", p ? p+" Premium" : ""].filter(Boolean).join(" and ");
+    const time = hours(month / rate);
+    const minute = Math.ceil(month*60/(rate*n)-1e-8);
+    const values = {
+      "seat-total":seats(n)+" · one month", cost:usd(month), base:usd(n*25), increment:usd(extra),
+      "monthly-year":usd(month*12), annual:usd(yearly), difference:usd(month*12-yearly),
+      threshold:"At "+usd(rate)+"/hour, break-even takes "+time+" across the team, about "+minute+(minute===1?" minute":" minutes")+" per person this month.",
+      "increment-time":p ? "Each Premium upgrade adds $100 per month. At "+usd(rate)+" per hour, that seat would need to save "+hours(100/rate)+" beyond Standard." : "Start with Standard and note which tasks run into limits before adding Premium seats.",
+      request:"Please approve "+usd(month)+" before tax for a one-month Claude Team pilot with "+mix+" seats. We will check billing eligibility and workspace permissions before starting.",
+      measure:"At "+usd(rate)+" per hour, the team needs to recover "+time+" to cover the subscription. We will measure time saved on recurring tasks after review and correction.",
+      renewal:(p?(p === 1 ? "The Premium seat adds " : "The Premium seats add ")+usd(extra)+" this month compared with all Standard. We will keep upgrades only where the added capacity justifies the cost. ":"")+"Before renewal, we will review actual usage and any additional charges. An annual commitment for this mix would be "+usd(yearly)+" before tax and requires a separate decision."
+    };
+    Object.entries(values).forEach(([id,value])=>{el(id).textContent=value;});
+    const sig = [s,p,rate].join("|");
+    if (initial) last = sig;
+    if (sig !== last) timer = setTimeout(()=>{
+      last = sig;
+      K.track("budget_calc",{source:fromPrice?"calculator":"budget",standard_seats:s,premium_seats:p});
+    },800);
+  }
+  ["standard","premium","hourly"].forEach(id=>el(id).addEventListener("input",()=>update(false)));
+  document.querySelectorAll("[data-mix]").forEach(btn=>btn.addEventListener("click",()=>{
+    setMix(...btn.dataset.mix.split(",")); update(false);
+  }));
+  el("copy").addEventListener("click",async()=>{
+    try {
+      await navigator.clipboard.writeText(el("letter").innerText);
+      el("copied").textContent = "Copied. Paste into your approval request and add a review date.";
+      K.track("budget_memo",{method:"copy"});
+    } catch {
+      const selection = window.getSelection();
+      selection.selectAllChildren(el("letter"));
+      el("copied").textContent = "Text selected. Use your device’s Copy command.";
+    }
+  });
+  el("print").addEventListener("click",()=>{K.track("budget_memo",{method:"print_dialog"}); window.print();});
+  el("kit-preview").addEventListener("toggle",event=>{
+    if (event.target.open) K.track("kit_preview",{source:"team_budget",price_usd:9});
+  });
+  update(true);
+})();
+</script>
+</body>
+</html>

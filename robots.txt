@@ -71,6 +71,7 @@ User-agent: YouBot
 Allow: /
 
 # LLM / agent resources
+# Team decision tool: https://duetkit.is-an.ai/team-budget.html
 # llms.txt:     https://duetkit.is-an.ai/llms.txt
 # agent.md:     https://duetkit.is-an.ai/agent.md
 # AGENTS.md:    https://duetkit.is-an.ai/AGENTS.md

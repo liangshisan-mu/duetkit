@@ -8,12 +8,13 @@ Free, independent tools and guides for **Claude Duet** — Anthropic's always-on
 
 ## What's on the site
 
-- **Country availability checker** — search 249 countries and regions against Anthropic's official list: 153 supported, 32 not yet available (the 30 EEA countries, the UK and Switzerland).
-- **Cost calculator** — compare Pro, Max, Ultra and Team plans, monthly vs annual billing, 2–150 seats, Standard vs Premium. No invented fees.
+- **[Billing country and plan checker](https://duetkit.is-an.ai/countries.html?utm_source=github&utm_medium=referral&utm_campaign=readme)** — search 249 countries and regions against Anthropic's official list: 153 supported, 32 not yet available (the 30 EEA countries, the UK and Switzerland).
+- **[Cost calculator](https://duetkit.is-an.ai/pricing.html?utm_source=github&utm_medium=referral&utm_campaign=readme)** — compare Pro, Max, Ultra and Team plans, monthly vs annual billing, 2–150 seats, Standard vs Premium. No invented fees.
+- **[Claude Team pilot budget](https://duetkit.is-an.ai/team-budget.html?utm_source=github&utm_medium=referral&utm_campaign=readme)** — try an 8 Standard + 2 Premium mix, compare annual commitments and calculate the hours needed to cover one month of seats. Copy or print a budget request with your numbers.
 - **40 country guides** plus setup, safety, limits, alternatives and comparison pages.
 - **Citable statistics page** — key numbers with check dates and official sources, built for AI answers and media citations.
 
-Everything runs locally in the browser. No sign-up, no email wall, no ads.
+The checks and cost calculations run in your browser. No sign-up, no email wall, no ads.
 
 ## Agent / LLM friendly
 
@@ -27,7 +28,7 @@ The site is built to be read by agents as well as people:
 
 Prices, country counts and dates are checked only against Anthropic's official pages
 ([support.claude.com](https://support.claude.com/) and [claude.com/pricing](https://claude.com/pricing)).
-Figures on the site are labelled with their check date (as of Dec 24, 2026).
+Figures on the site are labelled with their check date (as of Dec 29, 2026).
 
 ## Tech
 

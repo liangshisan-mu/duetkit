@@ -4,15 +4,12 @@
 
   var api = window.DuetKit || {};
 
-  // Analytics helper — safe no-op when gtag is blocked or absent.
-  // Funnel: page_view -> country_check -> pricing_calc -> outbound_official
   api.track = function (name, params) {
     try {
       if (typeof window.gtag === "function") window.gtag("event", name, params || {});
     } catch (e) { /* never break the UI for analytics */ }
   };
 
-  // ---------- Theme (light / dark) ----------
   var root = document.documentElement;
   var themeMeta = document.querySelector('meta[name="theme-color"]:not([media])');
 
@@ -48,7 +45,6 @@
   });
   syncToggleLabel();
 
-  // ---------- Mobile navigation ----------
   var toggle = document.querySelector(".nav-toggle");
   var menu = document.getElementById("mobile-menu");
   if (toggle && menu) {
@@ -67,14 +63,12 @@
     });
   }
 
-  // Active nav state (also set server-side via aria-current where helpful)
   var path = location.pathname.split("/").pop() || "index.html";
   document.querySelectorAll(".nav-links a, .mobile-menu a").forEach(function (a) {
     var href = (a.getAttribute("href") || "").split("#")[0].split("/").pop();
     if (href && href === path) a.setAttribute("aria-current", "page");
   });
 
-  // ---------- Outbound official-link tracking ----------
   document.addEventListener("click", function (e) {
     var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
     if (!a) return;
@@ -91,39 +85,33 @@
     }
   });
 
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("[data-dk-event]");
+    if (a) api.track(a.dataset.dkEvent, { page_path: location.pathname, source: a.dataset.source || "page" });
+  });
   window.DuetKit = api;
 
-  // ---------- WebMCP tools (browser agents) ----------
   function registerWebMcpTools() {
     if (window.__duetMcpRegistered) return;
     var mc = document.modelContext || (typeof navigator !== "undefined" && navigator.modelContext);
     if (!mc || typeof mc.registerTool !== "function") return;
     window.__duetMcpRegistered = true;
     var ANN = { readOnlyHint: true, untrustedContentHint: false, consequentialHint: false };
-    var CHECKED = "2026-12-16";
+    var CHECKED = "2026-12-29";
     var OFFICIAL_COUNTRIES = "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet";
     var OFFICIAL_PRICING = "https://claude.com/pricing";
     var SITE = "https://duetkit.is-an.ai";
     var NO_DATA = "Country data is not loaded on this page. Fetch " + SITE + "/api/countries.json or open " + SITE + "/countries.html.";
 
-    function register(spec) {
-      if (document.modelContext && typeof document.modelContext.registerTool === "function") {
-        return document.modelContext.registerTool(spec);
-      }
-      if (typeof navigator !== "undefined" && navigator.modelContext && typeof navigator.modelContext.registerTool === "function") {
-        return navigator.modelContext.registerTool(spec);
-      }
-    }
-
     var jobs = [
       {
         name: "check_duet_country_availability",
-        description: "Check if Claude Duet is available in a country using DuetKit's 249-country dataset (153 available, 32 not yet, 64 not listed). Use when asked whether Claude Duet works in a country or billing country. Returns status, note, checked date and source.",
+        description: "Check Claude Duet access for a billing country or ISO code.",
         inputSchema: {
           type: "object",
           additionalProperties: false,
           properties: {
-            country: { type: "string", minLength: 1, description: "Country name, alias or ISO 3166-1 alpha-2 code, e.g. 'United Kingdom', 'UK', 'GB'." }
+            country: { type: "string", minLength: 1, description: "Country name or two-letter code." }
           },
           required: ["country"]
         },
@@ -136,9 +124,10 @@
           }
           var list = api.matchCountries(q);
           if (!list.length) {
-            return { found: false, query: q, note: "No matching country or region in the 249-entry list. Try the full English name or ISO code.", checked: CHECKED, source: SITE + "/countries.html" };
+            return { found: false, query: q, note: "Try a full country name or ISO code.", checked: CHECKED, source: SITE + "/countries.html" };
           }
-          var c = list[0];
+          var c = api.resolveCountry(q);
+          if (!c) return { found: false, choices: list.map(function (x) { return x.name; }), note: "Choose an exact country or code." };
           return {
             found: true,
             code: c.code,
@@ -155,7 +144,7 @@
       },
       {
         name: "search_duet_countries",
-        description: "Search or filter the 249-country Claude Duet availability dataset by name, alias or status (available, excluded, other). Use for lists such as 'which EEA countries are excluded' or 'does Duet work in India, Japan or Brazil'.",
+        description: "Search billing regions by name, code or availability.",
         inputSchema: {
           type: "object",
           additionalProperties: false,
@@ -187,7 +176,7 @@
       },
       {
         name: "estimate_claude_duet_cost",
-        description: "Estimate the monthly or annual cost of a Claude plan and whether Claude Duet is included. Covers Free, Pro, Max, Ultra and Team Standard/Premium per seat. USD, excluding tax, checked December 16, 2026. Use for 'how much does Claude Duet cost' or 'cheapest plan with Duet'.",
+        description: "Calculate Claude seat costs in USD before tax. Compare monthly billing and annual prepayment.",
         inputSchema: {
           type: "object",
           additionalProperties: false,
@@ -202,21 +191,21 @@
         execute: function (args) {
           var plan = String((args && args.plan) || "").toLowerCase();
           var billing = args && args.billing === "annual" ? "annual" : "monthly";
-          var seats = parseInt(args && args.seats, 10) || 2;
+          var seats = args && args.seats != null ? Number(args.seats) : 2;
           var out = { plan: plan, billing: billing, includes_duet: true, currency: "USD", excludes: "tax", checked: CHECKED, source: SITE + "/pricing.html", official_source: OFFICIAL_PRICING };
           if (plan === "free") {
-            return Object.assign(out, { billing: "monthly", monthly_usd: 0, annual_upfront_usd: 0, includes_duet: false, note: "Claude Free does not include Claude Duet. The cheapest plan with Duet is Claude Pro at $20/month." });
+            return Object.assign(out, { billing: "monthly", monthly_usd: 0, annual_upfront_usd: 0, yearly_total_usd: 0, includes_duet: false, note: "Claude Free does not include Claude Duet. The cheapest plan with Duet is Claude Pro at $20/month." });
           }
           if (plan === "pro") {
-            if (billing === "annual") return Object.assign(out, { monthly_usd: 20, monthly_equivalent_usd: 16.67, annual_upfront_usd: 200, annual_savings_usd: 40, note: "Pro annual billing is $200 up front, equivalent to about $16.67/month." });
-            return Object.assign(out, { monthly_usd: 20, annual_upfront_usd: 240, monthly_equivalent_usd: 20, note: "Pro billed monthly at $20; annual billing ($200 up front) drops it to about $16.67/month." });
+            if (billing === "annual") return Object.assign(out, { monthly_usd: 20, monthly_equivalent_usd: 16.67, annual_upfront_usd: 200, yearly_total_usd: 200, annual_savings_usd: 40, note: "Annual prepayment." });
+            return Object.assign(out, { monthly_usd: 20, annual_upfront_usd: 0, yearly_total_usd: 240, monthly_equivalent_usd: 20, note: "Monthly billing." });
           }
           if (plan === "max" || plan === "ultra") {
             var price = plan === "max" ? 100 : 200;
-            return Object.assign(out, { billing: "monthly", monthly_usd: price, annual_upfront_usd: price * 12, monthly_equivalent_usd: price, note: "Billed monthly only. Excludes tax." });
+            return Object.assign(out, { billing: "monthly", monthly_usd: price, annual_upfront_usd: 0, yearly_total_usd: price * 12, monthly_equivalent_usd: price, note: "Billed monthly only. Excludes tax." });
           }
           if (plan === "team-standard" || plan === "team-premium") {
-            if (!(seats >= 2 && seats <= 150)) throw new Error("Claude Team plans require 2 to 150 seats.");
+            if (!Number.isInteger(seats) || seats < 2 || seats > 150) throw new Error("Claude Team plans require 2 to 150 seats.");
             var isStd = plan === "team-standard";
             var monthlyRate = isStd ? 25 : 125;
             var annualRate = isStd ? 20 : 100;
@@ -227,7 +216,8 @@
               per_seat_monthly_usd: rate,
               monthly_usd: monthly,
               monthly_equivalent_usd: monthly,
-              annual_upfront_usd: billing === "annual" ? monthly * 12 : monthly * 12,
+              annual_upfront_usd: billing === "annual" ? monthly * 12 : 0,
+              yearly_total_usd: monthly * 12,
               annual_savings_usd: billing === "annual" ? (monthlyRate - annualRate) * seats * 12 : 0,
               note: billing === "annual" ? "Annual billing is paid up front for 12 months." : "Billed monthly; switch to annual billing to save per seat."
             });
@@ -237,7 +227,7 @@
       },
       {
         name: "get_claude_duet_quick_facts",
-        description: "Return DuetKit's checked quick reference for Claude Duet: availability, prices, launch dates, key links and official Anthropic sources. Use for general questions like 'what is Claude Duet' or 'when did it launch'.",
+        description: "Get checked facts and official sources for Claude Duet.",
         inputSchema: {
           type: "object",
           additionalProperties: false,
@@ -249,7 +239,7 @@
         execute: function (args) {
           var section = (args && args.section) || "overview";
           var facts = {
-            overview: { what: "Claude Duet is Anthropic's always-on work agent, generally available since Dec 10, 2026 (preview from Oct 21, 2026).", included: "Included with paid Pro, Max, Ultra and Team plans billed in a supported country; not on Free.", limits: "Shares the usage pool with Claude Chat and Claude Code.", team: "Team plans enable Duet by default on Dec 17, 2026 unless an owner opts out." },
+            overview: { what: "Claude Duet is Anthropic's always-on work agent, generally available since Dec 10, 2026 (preview from Oct 21, 2026).", included: "Included with paid Pro, Max, Ultra and Team plans billed in a supported country; not on Free.", limits: "Shares the usage pool with Claude Chat and Claude Code.", team: "Most eligible teams have Duet on by default. Check organization settings." },
             availability: { supported: 153, not_yet: "UK, Switzerland and EEA (32 countries total); no date announced.", total: 249, rule: "Eligibility follows the billing country of the paid plan.", data: SITE + "/api/countries.json" },
             pricing: { free: "$0, Duet not included", pro: "$20/mo, or $200/yr (about $16.67/mo), Duet included", max: "$100/mo, Duet included", ultra: "$200/mo, Duet included", team_standard: "$25/seat/mo or $20 annual, Duet included, 2-150 seats", team_premium: "$125/seat/mo or $100 annual, Duet included", currency: "USD excluding tax", data: SITE + "/api/pricing.json" },
             sources: { help_center: OFFICIAL_COUNTRIES, pricing: OFFICIAL_PRICING, waitlist: "https://claude.com/resources/articles/claude-duet-waitlist-lifted", pages: [SITE + "/countries.html", SITE + "/pricing.html", SITE + "/guide.html", SITE + "/compare.html"], llms: SITE + "/llms.txt", agent: SITE + "/agent.md", disclaimer: "Independent, not affiliated with Anthropic." }
@@ -262,7 +252,7 @@
 
     var pending = [];
     for (var i = 0; i < jobs.length; i++) {
-      try { pending.push(Promise.resolve(register(jobs[i]))); } catch (e) { /* never break the page */ }
+      try { pending.push(Promise.resolve(mc.registerTool(jobs[i]))); } catch (e) { /* never break the page */ }
     }
     if (typeof mc.waitForToolsUntil === "function") {
       try { mc.waitForToolsUntil(Promise.allSettled(pending)); } catch (e) { /* optional API */ }
@@ -311,10 +301,10 @@
     "uk": "GB", "u k": "GB", "britain": "GB", "great britain": "GB", "england": "GB", "scotland": "GB", "wales": "GB",
     "usa": "US", "us": "US", "u s": "US", "america": "US", "united states of america": "US",
     "uae": "AE", "u a e": "AE", "holland": "NL", "the netherlands": "NL",
-    "korea": "KR", "republic of korea": "KR", "czech republic": "CZ",
+    "republic of korea": "KR", "czech republic": "CZ",
     "ivory coast": "CI", "cote d ivoire": "CI", "vatican": "VA", "holy see": "VA",
-    "russia": "RU", "turkey": "TR", "türkiye": "TR", "viet nam": "VN",
-    "drc": "CD", "congo": "CG", "palestinian territories": "PS", "hong kong": "HK", "macau": "MO"
+    "russia": "RU", "turkey": "TR", "turkiye": "TR", "viet nam": "VN",
+    "drc": "CD", "palestinian territories": "PS", "hong kong": "HK", "macau": "MO"
   };
 
   function normalize(s) {
@@ -357,6 +347,11 @@
     supportedCount: supported.size,
     excludedCount: excluded.size,
     matchCountries: matchCountries,
+    resolveCountry: function (query) {
+      var q = normalize(query);
+      if (!q) return;
+      return byCode(aliases[q] || q.toUpperCase()) || countries.find(function (c) { return normalize(c.name) === q; });
+    },
     byCode: byCode,
     normalize: normalize,
     statusLabel: statusLabel,

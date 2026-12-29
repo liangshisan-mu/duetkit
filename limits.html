@@ -41,7 +41,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
 <meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="assets/styles.css?v=04cc635c">
+<link rel="stylesheet" href="assets/styles.css?v=aade65b8">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -49,9 +49,9 @@
   "mainEntity": [
     {"@type": "Question", "name": "Do Claude Duet briefs use my 5-hour limit?", "acceptedAnswer": {"@type": "Answer", "text": "No. Background briefs and check-ins count toward your weekly limit, not the 5-hour limit. Duet still shares the same overall usage pool as Claude Chat and Claude Code."}},
     {"@type": "Question", "name": "Does Claude Duet have its own separate quota?", "acceptedAnswer": {"@type": "Answer", "text": "No. Claude Duet draws from the same usage limits as Claude Chat, Claude Code and other Claude features, including the 5-hour limit and weekly limits."}},
-    {"@type": "Question", "name": "Why did my Claude Duet morning brief stop?", "acceptedAnswer": {"@type": "Answer", "text": "You may have hit your weekly limit. Briefs and check-ins pause until the limit resets. Routines keep running only if usage credits are on. You can also turn proactive work off or on in Duet settings."}},
+    {"@type": "Question", "name": "Why did my Claude Duet morning brief stop?", "acceptedAnswer": {"@type": "Answer", "text": "You may have hit your weekly limit. Briefs and check-ins normally pause until the reset. A Team admin may allow usage credits for them. Routines keep running only if usage credits are on. You can also turn proactive work off or on in Duet settings."}},
     {"@type": "Question", "name": "Did the Claude Duet research preview bonus limit expire?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Anthropic's bonus limit reset for the research preview expired on December 15, 2026."}},
-    {"@type": "Question", "name": "How often are Claude Duet usage limits checked?", "acceptedAnswer": {"@type": "Answer", "text": "Usage is checked every few hours rather than in real time, so a brief or check-in may pause shortly after you reach the weekly cap rather than instantly."}}
+    {"@type": "Question", "name": "How can I reduce Claude Duet usage?", "acceptedAnswer": {"@type": "Answer", "text": "Turn off the morning brief or check-ins, stop unused routines, or pause proactive work in settings."}}
   ]
 }
 </script>
@@ -98,7 +98,7 @@
   "headline": "Claude Duet usage limits: how your quota is actually spent",
   "description": "Claude Duet shares your Claude usage limits. See why briefs and check-ins count toward the weekly limit, what pauses at the cap, and how to plan around it.",
   "inLanguage": "en",
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-29",
   "author": {
     "@type": "Organization",
     "name": "DuetKit",
@@ -157,7 +157,7 @@
 
 <div class="announce">
   <div class="container">
-    <span><b>Updated Dec 24, 2026:</b> Anthropic's official list has 153 countries. UK, Switzerland and the EEA are still out.</span>
+    <span><b>Updated Dec 29, 2026:</b> Anthropic's official list has 153 countries. UK, Switzerland and the EEA are still out.</span>
     <a href="countries.html">Search all 249 countries →</a>
   </div>
 </div>
@@ -203,7 +203,7 @@
     <p class="lead">Claude Duet has no separate meter. It draws from the same usage pool as Claude Chat and Claude Code — and proactive work counts toward your weekly limit, not the 5-hour one. Here is how the rules work in practice.</p>
     <div class="page-meta">
       <span class="pill pill-blue">Plain-English guide</span>
-      <span>Checked against Anthropic's help center, December 24, 2026</span>
+      <span>Checked against Anthropic's help center, December 29, 2026</span>
     </div>
   </div>
 </section>
@@ -211,7 +211,7 @@
 <section class="section tight" style="padding-top:28px;">
   <div class="container">
     <div class="callout">
-      <p class="mb-0"><strong>In one sentence:</strong> there is no “Duet quota” — Duet spends the same limits as the rest of your Claude plan, its background briefs and check-ins count against your <strong>weekly</strong> limit (not the 5-hour limit), and everything proactive pauses when you hit the cap.</p>
+      <p class="mb-0"><strong>In one sentence:</strong> there is no “Duet quota” — Duet spends the same limits as the rest of your Claude plan, its background briefs and check-ins count against your <strong>weekly</strong> limit (not the 5-hour limit), and briefs and check-ins normally pause at the cap unless a Team admin allows usage credits for them.</p>
     </div>
   </div>
 </section>
@@ -230,7 +230,7 @@
         <li><strong>One shared pool.</strong> Duet draws from the same limits as Claude Chat, Claude Code and other Claude features — including the 5-hour limit and weekly limits.</li>
         <li><strong>Proactive work counts weekly, not 5-hourly.</strong> The morning brief and background check-ins count against your weekly limit.</li>
         <li><strong>Big tasks cost more.</strong> Financial models, slide decks, Fable 5.2 and higher effort levels use more quota than a simple brief or check-in.</li>
-        <li><strong>When you hit the cap:</strong> briefs and check-ins pause until it resets. Routines continue only if usage credits are on. Limits are checked every few hours, not in real time.</li>
+        <li><strong>When you hit the cap:</strong> briefs and check-ins normally pause until the reset. Team admins can let them use usage credits. Routines need credits to continue past a limit.</li>
         <li><strong>The research preview gift is gone.</strong> Anthropic's bonus limit reset for the research preview expired on December 15, 2026.</li>
       </ul>
     </div>
@@ -257,7 +257,7 @@
         </tbody>
       </table>
     </div>
-    <p class="small muted mt-2">Source: Anthropic's “Get started with Claude Duet” help article and DuetKit's <a href="guide.html#limits">setup guide</a> (checked December 24, 2026).</p>
+    <p class="small muted mt-2">Source: Anthropic's “Get started with Claude Duet” help article and DuetKit's <a href="guide.html#limits">setup guide</a> (checked December 29, 2026).</p>
   </div>
 </section>
 
@@ -273,15 +273,15 @@
     <div class="grid grid-3">
       <div class="card soft">
         <h3>Briefs and check-ins pause</h3>
-        <p class="small mb-0">Proactive messages stop until your weekly limit resets. You do not need to reinstall anything or contact support.</p>
+        <p class="small mb-0">Briefs and check-ins normally resume after the limit resets. On Team, admins can allow usage credits for this background work. Check your organization’s setting before assuming there is an outage.</p>
       </div>
       <div class="card soft">
         <h3>Routines keep going — only with credits on</h3>
         <p class="small mb-0">Scheduled routines continue through a cap only if usage credits are switched on for your account. Without credits, they pause too.</p>
       </div>
       <div class="card soft">
-        <h3>Checks are not instant</h3>
-        <p class="small mb-0">Usage is checked every few hours rather than in real time, so a brief can still land shortly after you cross the cap.</p>
+        <h3>Check your usage</h3>
+        <p class="small mb-0">Open Settings → Usage to check the limits on your plan. Review any credit and spending settings before allowing work to run past the cap.</p>
       </div>
     </div>
   </div>
@@ -336,15 +336,15 @@
       </details>
       <details>
         <summary>Why did my Claude Duet morning brief stop?</summary>
-        <div class="faq-a"><p>You may have hit your weekly limit. Briefs and check-ins pause until the limit resets. Routines keep running only if usage credits are on. You can also turn proactive work off or on in Duet settings. <a href="troubleshoot.html">More checks →</a></p></div>
+        <div class="faq-a"><p>You may have hit your weekly limit. Briefs and check-ins normally pause until the reset. A Team admin may allow usage credits for them. Routines keep running only if usage credits are on. You can also turn proactive work off or on in Duet settings. <a href="troubleshoot.html">More checks →</a></p></div>
       </details>
       <details>
         <summary>Did the research preview bonus limit expire?</summary>
         <div class="faq-a"><p>Yes. Anthropic's bonus limit reset for the research preview expired on December 15, 2026.</p></div>
       </details>
       <details>
-        <summary>How often are usage limits checked?</summary>
-        <div class="faq-a"><p>Every few hours rather than in real time, so a brief or check-in may pause shortly after you reach the weekly cap rather than instantly.</p></div>
+        <summary>How can I reduce Claude Duet usage?</summary>
+        <div class="faq-a"><p>Turn off the morning brief or check-ins, stop unused routines, or pause proactive work in settings.</p></div>
       </details>
     </div>
     <p class="small muted mt-2">More: <a href="guide.html#limits">full setup guide</a> · <a href="free.html">is Claude Duet free?</a> · <a href="pricing.html">cost calculator</a> · <a href="alternatives.html">alternatives</a></p>
@@ -419,12 +419,12 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 DuetKit. Independent fan-made resource.</span>
-      <span>Last updated December 24, 2026</span>
+      <span>Last updated December 29, 2026</span>
     </div>
     <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a> · <a href="contact.html" style="display:inline;font-size:inherit;">Contact</a> · <a href="developers.html" style="display:inline;font-size:inherit;">Developer API</a> · <a href="llms.txt" style="display:inline;font-size:inherit;">llms.txt</a> · <a href="agent.md" style="display:inline;font-size:inherit;">agent.md</a> · <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener" style="display:inline;font-size:inherit;">GitHub</a>.</p>
   </div>
 </footer>
 
-<script src="assets/main.js?v=8d826a5e"></script>
+<script src="assets/main.js?v=57d4489e"></script>
 </body>
 </html>

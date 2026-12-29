@@ -52,7 +52,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
 <meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="assets/styles.css?v=04cc635c">
+<link rel="stylesheet" href="assets/styles.css?v=aade65b8">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -99,7 +99,7 @@
   "@type": "FAQPage",
   "mainEntity": [
     {"@type": "Question", "name": "Is Claude Duet free?", "acceptedAnswer": {"@type": "Answer", "text": "No. Claude Duet has no separate fee, but it requires a paid Claude Pro ($20/month or $17/month billed annually), Max ($100/month), Ultra ($200/month) or Team plan. It is not included on the Free plan."}},
-    {"@type": "Question", "name": "Which countries can use Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "As of December 24, 2026, Claude Duet is available in 153 countries, including the US, Canada, Australia, India, Japan, Singapore and most of Europe's neighbors. It is not yet available for plans billed in the UK, Switzerland or the EEA; a regional waitlist for those regions is open on the official Claude Duet product page. Eligibility depends on the billing country of your paid plan."}},
+    {"@type": "Question", "name": "Which countries can use Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "As of December 29, 2026, Claude Duet is available in 153 countries, including the US, Canada, Australia, India, Japan, Singapore and Malaysia. It is not yet available for plans billed in the UK, Switzerland or the EEA; a regional waitlist for those regions is open on the official Claude Duet product page. Eligibility depends on the billing country of your paid plan."}},
     {"@type": "Question", "name": "When did Claude Duet launch?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Duet opened as a waitlisted research preview on October 21, 2026. Anthropic lifted the waitlist and made it generally available on December 10, 2026. Team plans switched it on by default on December 17, 2026 unless an owner opted out."}},
     {"@type": "Question", "name": "What is the cheapest way to get Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "The cheapest individual route is Claude Pro at $20 per month, or about $17 per month if billed annually ($200 up front). If you are on a Team plan, Duet is included with both Standard and Premium seats."}}
   ]
@@ -120,7 +120,7 @@
 
 <div class="announce">
   <div class="container">
-    <span><b>Updated Dec 24, 2026:</b> UK, Switzerland and the EEA can now join a regional waitlist for Claude Duet.</span>
+    <span><b>Updated Dec 29, 2026:</b> UK, Switzerland and the EEA can now join a regional waitlist for Claude Duet.</span>
     <a href="waitlist.html">Regional waitlist details →</a>
   </div>
 </div>
@@ -161,27 +161,27 @@
 <section class="hero">
   <div class="container hero-inner">
     <div>
-      <div class="eyebrow">Claude Duet, explained with tools</div>
-      <h1>Is Claude Duet available where you are — and what will it really cost?</h1>
-      <p class="lead">Claude Duet is Anthropic's new always-on work agent. It is included with paid Claude plans in 153 countries, but not on Free — and not yet in the UK, Switzerland or the EEA. Check both questions in seconds, free and without signing up.</p>
+      <div class="eyebrow">Free Claude Duet tools</div>
+      <h1>Can you use Claude Duet on your plan?</h1>
+      <p class="lead">Check the country on your Claude bill and the plan you use. See whether you already have access, need an owner to enable it or should wait before paying.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="#quick-check">Check your country</a>
-        <a class="btn btn-secondary" href="pricing.html">Calculate the real cost →</a>
+        <a class="btn btn-secondary" href="pricing.html">Compare plan costs →</a>
       </div>
       <ul class="hero-points">
         <li>Free, no sign-up</li>
         <li>Runs in your browser</li>
-        <li>Checked against official docs on Dec 24, 2026</li>
+        <li>Checked against official docs on Dec 29, 2026</li>
       </ul>
     </div>
 
     <aside class="hero-panel" id="quick-check" aria-labelledby="quick-title">
       <div class="pill pill-blue pill-dot" style="margin-bottom:10px;">Instant country check</div>
-      <h2 id="quick-title">Can I use Claude Duet here?</h2>
-      <p class="small muted" style="margin-bottom:10px;">Type a country or pick one below. We check it against Anthropic's official 153-country list.</p>
+      <h2 id="quick-title">Check your access</h2>
+      <p class="small muted" style="margin-bottom:10px;">Enter the billing country from your invoice. Choose the plan you have or want to compare.</p>
       <div class="quick-search">
-        <label class="sr-only" for="hero-country" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Country name</label>
-        <input id="hero-country" type="search" autocomplete="off" placeholder="e.g. United States, UK, India…">
+        <label class="sr-only" for="hero-country" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Billing country</label>
+        <input id="hero-country" type="search" autocomplete="off" placeholder="Billing country or code, e.g. US">
       </div>
       <div class="chips" aria-label="Quick picks">
         <button class="chip" type="button" data-country="US">United States</button>
@@ -189,8 +189,22 @@
         <button class="chip" type="button" data-country="DE">Germany</button>
         <button class="chip" type="button" data-country="IN">India</button>
         <button class="chip" type="button" data-country="CA">Canada</button>
-        <button class="chip" type="button" data-country="AU">Australia</button>
+        <button class="chip" type="button" data-country="MY">Malaysia</button>
       </div>
+      <!-- access-fields -->
+<div class="access-picks">
+  <label>Your Claude plan
+    <select id="access-plan">
+      <option value="pro">Pro</option><option value="free">Free</option>
+      <option value="max">Max</option><option value="ultra">Ultra</option>
+      <option value="team">Team</option><option value="enterprise">Enterprise</option>
+    </select>
+  </label>
+  <label hidden>Team setting
+    <select id="org-status"><option value="unknown">Not sure</option><option value="on">Enabled</option><option value="off">Disabled</option></select>
+  </label>
+</div>
+<!-- end-access-fields -->
       <div class="quick-result" id="quick-result" aria-live="polite">
         <div class="qr-title">Pick a country to check</div>
         <div class="qr-note">Official list: 153 supported countries. Not yet: UK, Switzerland and the EEA.</div>
@@ -207,6 +221,7 @@
       <div class="stat"><div class="n">32</div><div class="l">countries not yet supported: the 30 EEA countries, the UK and Switzerland. No date announced; a regional waitlist is open.</div></div>
       <div class="stat"><div class="n">$20<span style="font-size:1rem;font-weight:700;color:var(--muted);">/mo</span></div><div class="l">cheapest way in: Claude Pro. It drops to $17/mo if billed annually ($200 up front). Free plan isn't eligible.</div></div>
     </div>
+    <p class="small" style="margin:12px 0 0;"><a href="team-budget.html" data-dk-event="budget_open" data-source="home">Planning a team rollout? Build a one-month budget and approval memo →</a></p>
     <p class="small" style="margin:12px 0 0;"><a href="claude-duet-statistics.html">See all Claude Duet statistics with sources →</a></p>
   </div>
 </section>
@@ -287,7 +302,7 @@
     </div>
     <div class="callout amber mt-3">
       <h3>The catch: "included" is not "free to use"</h3>
-      <p class="small mb-0">Duet spends the same usage pool as Claude Chat and Claude Code. Background briefs and check-ins count toward your <strong>weekly</strong> limit (not the 5-hour limit). Bigger jobs use more. If you hit the limit, the brief and check-ins pause — routines keep running only if usage credits are on.</p>
+      <p class="small mb-0">Duet spends the same usage pool as Claude Chat and Claude Code. Background briefs and check-ins count toward your <strong>weekly</strong> limit (not the 5-hour limit). Bigger jobs use more. If you hit the limit, briefs and check-ins normally pause. Team admins may allow credits for them. Routines also require credits to continue.</p>
     </div>
   </div>
 </section>
@@ -367,7 +382,7 @@
       </details>
       <details>
         <summary>Which countries can use Claude Duet?</summary>
-        <div class="faq-a"><p>As of December 24, 2026, <strong>153 countries</strong> are supported, including the US, Canada, Australia, India, Japan, Singapore, Brazil and most of the world. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported; Anthropic says it is working on those regions but has not given a date. Users there can join a <a href="waitlist.html">regional waitlist</a> on the official product page. <a href="countries.html">Search your country →</a></p></div>
+        <div class="faq-a"><p>As of December 29, 2026, <strong>153 countries</strong> are supported, including the US, Canada, Australia, India, Japan, Singapore, Brazil and most of the world. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported; Anthropic says it is working on those regions but has not given a date. Users there can join a <a href="waitlist.html">regional waitlist</a> on the official product page. <a href="countries.html">Search your country →</a></p></div>
       </details>
       <details>
         <summary>Does it depend on where I am or where I'm billed?</summary>
@@ -485,84 +500,136 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 DuetKit. Independent fan-made resource.</span>
-      <span>Last updated December 24, 2026</span>
+      <span>Last updated December 29, 2026</span>
     </div>
     <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a> · <a href="contact.html" style="display:inline;font-size:inherit;">Contact</a> · <a href="developers.html" style="display:inline;font-size:inherit;">Developer API</a> · <a href="llms.txt" style="display:inline;font-size:inherit;">llms.txt</a> · <a href="agent.md" style="display:inline;font-size:inherit;">agent.md</a> · <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener" style="display:inline;font-size:inherit;">GitHub</a>.</p>
   </div>
 </footer>
 
 <script src="assets/countries.js?v=84163432"></script>
-<script src="assets/main.js?v=8d826a5e"></script>
-<script>
+<script src="assets/main.js?v=57d4489e"></script>
+<script data-billing-check>
+// Shared by the home page and the country directory. Inlined by enhance-site.
 (function () {
-  var input = document.getElementById("hero-country");
-  var result = document.getElementById("quick-result");
-  if (!input || !result || !window.DuetKit) return;
+  "use strict";
   var K = window.DuetKit;
+  var home = document.getElementById("hero-country");
+  var input = home || document.getElementById("country-search");
+  var result = document.getElementById("quick-result");
+  var plan = document.getElementById("access-plan");
+  var org = document.getElementById("org-status");
+  if (!K || !K.resolveCountry || !result || !input) return;
+  var last = "", timer, source = home ? "home_quick_check" : "directory";
+  var help = "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet";
 
-  function escapeHtml(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
+  function element(tag, cls, text) {
+    var el = document.createElement(tag);
+    el.className = cls;
+    el.textContent = text;
+    return el;
   }
-
-  var lastTracked = "";
-  function show(c) {
-    if (!c) {
-      lastTracked = "";
-      result.className = "quick-result";
-      result.innerHTML = '<div class="qr-title">No match found</div><div class="qr-note">Try the full country name, or <a href="countries.html">browse all 249 countries</a>.</div>';
-      return;
-    }
-    var sig = c.code + ":" + c.status;
-    if (sig !== lastTracked) {
-      lastTracked = sig;
-      if (K.track) K.track("country_check", { country_code: c.code, country_name: c.name, status: c.status, source: "home_quick_check" });
-    }
-    result.className = "quick-result " + c.status;
-    var pillClass = c.status === "available" ? "pill-green" : (c.status === "excluded" ? "pill-amber" : "pill-gray");
-    var label = K.statusLabel(c.status);
-    var title, note;
-    if (c.status === "available") {
-      title = "Yes — Claude Duet is available in " + c.name;
-      note = "Included with paid Claude Pro, Max, Ultra and Team plans billed in " + c.name + ". No waitlist since Dec 10, 2026.";
-      if (c.code === "UA") note = "Available, except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions.";
-    } else if (c.status === "excluded") {
-      title = "Not yet available in " + c.name;
-      note = "Anthropic lists this country in the EEA, UK or Switzerland and says it is working to bring Claude Duet there. No date has been announced; a regional waitlist is open at claude.com/product/claude-duet.";
-    } else {
-      title = c.name + " is not on the official list";
-      note = "Anthropic's 153-country list does not include this location. Check the official help center for updates.";
-    }
-    result.innerHTML =
-      '<div class="qr-title">' + escapeHtml(title) + ' <span class="pill ' + pillClass + ' pill-dot">' + label + '</span></div>' +
-      '<div class="qr-note">' + escapeHtml(note) + '</div>';
+  function link(url, text) {
+    var a = element("a", "next-link", text);
+    a.href = url;
+    return a;
   }
-
-  function update() {
+  function choose(code) {
+    var c = K.byCode(code);
+    if (!c) return;
+    input.value = c.name;
+    input.dispatchEvent(new Event("input", { bubbles: true }));
+    clearTimeout(timer);
+    render();
+  }
+  function render() {
     var q = input.value.trim();
-    if (!q) {
-      result.className = "quick-result";
-      result.innerHTML = '<div class="qr-title">Pick a country to check</div><div class="qr-note">Official list: 153 supported countries. Not yet: UK, Switzerland and the EEA.</div>';
+    var c = K.resolveCountry(q);
+    var tier = plan.value;
+    var team = tier === "team";
+    org.parentElement.hidden = !team;
+    result.className = "quick-result";
+    result.replaceChildren();
+    result.hidden = !home && !c;
+    if (!c) {
+      if (!q) last = "";
+      if (!home) return;
+      var options = q ? K.matchCountries(q) : [];
+      var title = !q ? "Which country is on your bill?" : options.length ? "Select a billing country" : "No match found";
+      result.append(element("div", "qr-title", title));
+      if (!options.length) {
+        result.append(element("div", "qr-note", q ? "Try an English country name or a two-letter code." : "Check your Claude invoice or ask your workspace owner."));
+        return;
+      }
+      var list = element("div", "chips candidates", "");
+      options.slice(0,6).forEach(function (opt) {
+        var btn = element("button", "chip", opt.name);
+        btn.type = "button";
+        btn.addEventListener("click", function () { choose(opt.code); plan.focus(); });
+        list.append(btn);
+      });
+      if (options.length > 6) list.append(element("span", "qr-note", "Keep typing for more matches."));
+      result.append(list);
       return;
     }
-    var matches = K.matchCountries(q);
-    show(matches[0] || null);
+    var state = c.status, heading, detail, url, label;
+    if (state === "excluded") {
+      heading = "Not available yet in " + c.name;
+      detail = "A paid upgrade won’t open Duet for this billing country. Anthropic offers a regional waitlist and has not announced a date.";
+      url = "https://claude.com/product/claude-duet";
+      label = "See the official waitlist";
+    } else if (state === "other") {
+      heading = c.name + " is not listed";
+      detail = "Anthropic does not list this location for Duet. Verify eligibility before buying a plan for it.";
+      url = help;
+      label = "Check Anthropic’s list";
+    } else if (tier === "free") {
+      state = "free";
+      heading = "Free doesn’t include Duet";
+      detail = c.name + " is supported. For one person, Pro starts at $20 monthly or $200 paid annually, before tax.";
+      url = "pricing.html#calculator";
+      label = "Compare individual costs";
+    } else if (tier === "enterprise") {
+      state = "beta";
+      heading = "Enterprise access is in private beta";
+      detail = "Your billing country is supported. Ask your account team whether your organization has beta access.";
+      url = help;
+      label = "See the Enterprise requirements";
+    } else if (team && org.value !== "on") {
+      state = "check_owner";
+      heading = org.value === "off" ? "Duet is off for this team" : "Verify your team’s setting";
+      detail = c.name + " is supported. Both seat types include Duet. Ask an owner to check Organization settings → Products → Claude Duet before upgrading.";
+      url = "team.html";
+      label = "See the owner checklist";
+    } else {
+      heading = "Duet is available in " + c.name;
+      detail = team ? "Both Standard and Premium seats include Duet when it is enabled. You don’t need a Premium seat just to get access." : "Included with this plan at no separate fee. Duet shares your Claude usage limits.";
+      if (!team && ["US","BR","CA","JP","MX","SG"].includes(c.code)) detail += c.code === "US" ? " Link and Shop Pay are listed for in-app purchases." : " Link is listed for in-app purchases.";
+      url = team ? "pricing.html#team" : "guide.html";
+      label = team ? "Calculate team costs" : "Set up Duet";
+    }
+    if (c.code === "UA") {
+      heading = "Ukraine has regional exceptions";
+      detail = "Duet excludes Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia. " + detail;
+    }
+    result.classList.add(state === "available" ? "available" : "excluded");
+    result.append(element("div", "qr-title", heading),element("div","qr-note",detail),link(url,label+" →"));
+    var signature = [c.code,tier,team ? org.value : "",state].join("|");
+    if (last !== signature) {
+      if (last.split("|")[0] !== c.code) K.track("country_check",{country_code:c.code,country_name:c.name,status:c.status,source:source});
+      last = signature;
+      K.track("eligibility_result",{country_code:c.code,plan:tier,result:state,source:source});
+    }
   }
-
-  var inputTimer = null;
-  input.addEventListener("input", function () {
-    clearTimeout(inputTimer);
-    inputTimer = setTimeout(update, 400);
+  input.addEventListener("input",function () {
+    clearTimeout(timer);
+    result.hidden = true;
+    timer = setTimeout(render,400);
   });
-  document.querySelectorAll(".chip[data-country]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var c = K.byCode(btn.getAttribute("data-country"));
-      if (c) input.value = c.name;
-      show(c);
-      input.focus();
-    });
+  [plan,org].forEach(function (el) { el.addEventListener("change",function () { clearTimeout(timer); render(); }); });
+  document.querySelectorAll("[data-country]").forEach(function (b) {
+    b.addEventListener("click",function () { choose(b.dataset.country); });
   });
+  render();
 })();
 </script>
 </body>

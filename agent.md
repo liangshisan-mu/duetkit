@@ -1,11 +1,11 @@
 # DuetKit — Agent Guide
 
 > Machine-readable entry point for AI agents and assistants. Human docs: https://duetkit.is-an.ai/
-> Last updated: 2026-12-24 (facts checked against official sources on 2026-12-24).
+> Last updated: 2026-12-29 (facts checked against official sources on 2026-12-29).
 
 ## What this site is
 
-DuetKit is a free, independent, ad-supported reference for **Claude Duet**, Anthropic's always-on work agent.
+DuetKit is an independent, ad-free reference for **Claude Duet**, Anthropic's always-on work agent.
 It answers three questions with interactive tools and plain-English guides:
 
 1. **Is Claude Duet available in a given country?** (153 supported countries; UK, Switzerland and the EEA are not yet supported)
@@ -23,7 +23,7 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 | Cost calculator | https://duetkit.is-an.ai/pricing.html | Monthly and annual cost for individual and Team plans |
 | Agent comparison | https://duetkit.is-an.ai/compare.html | Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot vs Gemini Agent |
 
-## Key facts (as of December 24, 2026)
+## Key facts (as of December 29, 2026)
 
 - Available in **153 countries** for paid Claude **Pro ($20/mo, or $17/mo equivalent on annual), Max ($100/mo), Ultra ($200/mo) and Team** plans. **Not included on Free.**
 - **Not yet available** for plans billed in the **UK, Switzerland or the EEA** (27 EU countries + Iceland, Liechtenstein, Norway). Anthropic says it is working on these regions; no date announced. A **regional waitlist** is open on the official product page (claude.com/product/claude-duet).
@@ -31,9 +31,12 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 - **Waitlist lifted** at general launch on **December 10, 2026** — no invite code needed where available.
 - **Usage**: shares the Claude usage pool with Chat and Code; background briefs and check-ins count toward the **weekly** limit, not the 5-hour limit.
 - **Payments**: Link by Stripe (US, Brazil, Canada, Japan, Mexico, Singapore) and Shop Pay (US) on Pro/Max/Ultra; approval per purchase; one-time card capped at the approved amount; connected inside Claude Duet.
-- **Devices**: iPhone, Android, Mac apps and web at claude.ai/duet; no separate Windows app listed as of Dec 24, 2026.
+- **Devices**: iPhone, Android, Mac apps and web at claude.ai/duet; no separate Windows app listed as of Dec 29, 2026.
 
 Canonical list with page links: https://duetkit.is-an.ai/llms.txt
+
+- **Model choice**: Pro, Max and Ultra users can choose a model and effort level for their chats and tasks. On Team this depends on organization settings. The available models vary by plan. Briefs and scheduled work keep the defaults.
+- **Team budget**: https://duetkit.is-an.ai/team-budget.html generates a free, editable pilot request in the browser. Compare the cost of a mixed team with all Standard seats.
 
 ## How to cite
 

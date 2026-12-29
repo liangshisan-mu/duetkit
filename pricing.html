@@ -41,7 +41,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
 <meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="assets/styles.css?v=04cc635c">
+<link rel="stylesheet" href="assets/styles.css?v=aade65b8">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -93,7 +93,7 @@
   "headline": "What Claude Duet actually costs in 2026",
   "description": "How much does Claude Duet cost? Included with paid Claude plans: Pro $20/mo ($17 annual), Max $100, Ultra $200, Team $25/seat. Calculate your cost.",
   "inLanguage": "en",
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-29",
   "author": {
     "@type": "Organization",
     "name": "DuetKit",
@@ -152,7 +152,7 @@
 
 <div class="announce">
   <div class="container">
-    <span><b>Prices checked Dec 24, 2026:</b> Claude Pro is $20/mo, or $17/mo with annual billing ($200 up front).</span>
+    <span><b>Prices checked Dec 29, 2026:</b> Claude Pro is $20/mo, or $17/mo with annual billing ($200 up front).</span>
     <a href="countries.html">Check if your country qualifies →</a>
   </div>
 </div>
@@ -195,10 +195,10 @@
     <div class="breadcrumb"><a href="./">Home</a> / Cost calculator</div>
     <div class="eyebrow">Claude Duet cost calculator</div>
     <h1>What Claude Duet actually costs in 2026</h1>
-    <p class="lead">There is no separate Claude Duet subscription. It comes free with Claude Pro, Max, Ultra and Team — but annual billing, Team seats and usage limits change the real number. Build your estimate below.</p>
+    <p class="lead">There is no separate Claude Duet subscription. Eligible paid plans include Duet. Compare monthly and annual costs for one person or a mix of Standard and Premium seats.</p>
     <div class="page-meta">
       <span class="pill pill-blue">Official prices</span>
-      <span>Checked against claude.com/pricing on December 24, 2026</span>
+      <span>Checked against claude.com/pricing on December 29, 2026</span>
       <span>Prices exclude tax</span>
     </div>
   </div>
@@ -206,7 +206,7 @@
 
 <section class="section tight" id="calculator" style="padding-top:28px;">
   <div class="container">
-    <div class="calc-wrap">
+    <div class="calc-wrap" id="team">
 
       <div class="calc-panel">
         <h2 style="font-size:1.35rem;margin-bottom:12px;">1. Build your plan</h2>
@@ -229,7 +229,7 @@
               <input type="radio" name="plan" value="pro" checked>
               <span class="plan-name">Pro <span class="pill pill-green">Cheapest</span></span>
               <div class="plan-price">$20 <small>/ month</small></div>
-              <div class="plan-desc">Duet included. Opus 5.5 only; shared usage limits.</div>
+              <div class="plan-desc">Duet included. Choose a model and effort for your tasks.</div>
             </label>
             <label class="plan-opt">
               <input type="radio" name="plan" value="max">
@@ -256,6 +256,7 @@
         </div>
 
         <div id="panel-team" hidden>
+          <button id="seat-example" type="button" class="chip">Try a 10-person team · 8 Standard + 2 Premium</button>
           <div class="seat-row">
             <div class="seat-info"><b>Standard seats</b><span>$25/seat/mo monthly · $20/seat/mo annual</span></div>
             <div class="stepper">
@@ -299,7 +300,8 @@
         <div class="res-big" id="res-monthly">$20<small> /mo</small></div>
         <div class="res-sub" id="res-sub">Billed monthly. Prices exclude tax.</div>
         <ul class="res-breakdown" id="res-breakdown"></ul>
-        <p class="res-note">Prices from claude.com/pricing, checked Dec 24, 2026. Claude Duet availability also depends on your paid plan's billing country. <a href="countries.html" style="color:#93c5fd;font-weight:700;">Check your country →</a></p>
+        <a hidden class="btn btn-secondary memo-link" id="budget-link" data-dk-event="budget_open" data-source="price_result" href="team-budget.html">Draft a free approval memo →</a>
+        <p class="res-note">Prices from claude.com/pricing, checked Dec 29, 2026. Claude Duet availability also depends on your paid plan's billing country. <a href="countries.html" style="color:#93c5fd;font-weight:700;">Check your country →</a></p>
       </aside>
 
     </div>
@@ -326,7 +328,7 @@
           <tr><td>Max</td><td>$100 / month</td><td>Monthly only</td><td>—</td><td><span class="pill pill-green">Included</span></td><td>Heavy daily use; 5× Pro usage</td></tr>
           <tr><td>Ultra</td><td>$200 / month</td><td>Monthly only</td><td>—</td><td><span class="pill pill-green">Included</span></td><td>Longest tasks; 10× Pro weekly usage</td></tr>
           <tr><td>Team · Standard</td><td>$25 / seat / month</td><td>$20 / seat / month</td><td>$240 / seat</td><td><span class="pill pill-green">Included</span></td><td>Teams of 2–150</td></tr>
-          <tr><td>Team · Premium</td><td>$125 / seat / month</td><td>$100 / seat / month</td><td>$1,200 / seat</td><td><span class="pill pill-green">Included</span></td><td>5× Standard seat usage; Fable in Duet</td></tr>
+          <tr><td>Team · Premium</td><td>$125 / seat / month</td><td>$100 / seat / month</td><td>$1,200 / seat</td><td><span class="pill pill-green">Included</span></td><td>5× Standard usage. Fable in Duet on most Premium seats</td></tr>
           <tr><td>Enterprise</td><td>Custom</td><td>$20 / seat / month + usage at API rates, billed annually; 20-seat minimum</td><td>—</td><td><span class="pill pill-amber">Private beta</span></td><td>Large organizations with admin controls</td></tr>
         </tbody>
       </table>
@@ -343,10 +345,10 @@
         <h2>What each tier changes for Duet</h2>
         <p class="muted">Duet itself is the same app on every eligible plan. The real differences are usage, model choice and admin controls.</p>
         <ul class="check-list">
-          <li><strong>Pro ($20/mo):</strong> Duet runs on Claude Opus 5.5 only; you can't switch models inside Duet. Best starting point.</li>
+          <li><strong>Pro ($20/mo):</strong> Choose a model and effort level in Settings for chats and tasks you start. Scheduled work uses defaults. <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet">Check model availability</a>.</li>
           <li><strong>Max ($100/mo):</strong> 5× Pro usage every 5 hours and weekly, up to half your weekly limit on Fable 5.2, and $100/month in Claude Platform API credits (Duet doesn't use those credits).</li>
           <li><strong>Ultra ($200/mo):</strong> 10× Pro weekly usage, no 5-hour limit for verified accounts, $200/month API credits, plus Fable 5.2.</li>
-          <li><strong>Team Standard ($25/mo):</strong> more usage than Pro, Duet included, central billing and admin; Duet runs on Opus 5.5 only.</li>
+          <li><strong>Team Standard ($25/mo):</strong> more usage than Pro, central billing and admin controls. Model and effort selection depend on organization settings.</li>
           <li><strong>Team Premium ($125/mo):</strong> 5× Standard usage; most premium seats can switch Duet to Fable 5.2.</li>
         </ul>
       </div>
@@ -363,11 +365,11 @@
         </div>
         <div class="card" style="margin-bottom:12px;">
           <h3 style="font-size:1rem;">Bigger jobs cost more</h3>
-          <p class="small mb-0">Building a financial model or slide deck uses more than a quick question. Switching to Fable 5.2 or a higher effort level (Max, Ultra, most Team Premium seats) also drains limits faster.</p>
+          <p class="small mb-0">Building a financial model or slide deck uses more than a quick question. Higher effort uses your limits faster. In Duet, Fable is available on Max, Ultra and most Team Premium seats.</p>
         </div>
         <div class="card">
           <h3 style="font-size:1rem;">When you hit the cap</h3>
-          <p class="small mb-0">The brief and check-ins pause until the limit resets. Routines keep going only if usage credits are turned on. You can turn off the brief, check-ins or all proactive work in Duet settings.</p>
+          <p class="small mb-0">Briefs and check-ins normally pause at the limit. A Team admin can allow credits for these too. Routines need usage credits to continue. You can turn off the brief, check-ins or all proactive work in Duet settings.</p>
         </div>
       </div>
     </div>
@@ -384,7 +386,7 @@
       <p class="muted">A simple rule of thumb — upgrade only when a specific limit is annoying you.</p>
     </div>
     <div class="grid grid-4">
-      <div class="card"><div class="pill pill-green" style="margin-bottom:10px;">Start here</div><h3>Pro · $20/mo</h3><p class="small muted mb-0">One person, inbox + calendar + small work admin. Opus 5.5 only. Pay monthly first; switch to annual once you're sure you'll keep it.</p></div>
+      <div class="card"><div class="pill pill-green" style="margin-bottom:10px;">Start here</div><h3>Pro · $20/mo</h3><p class="small muted mb-0">One person, inbox + calendar + small work admin. Try monthly billing first, then switch to annual once you're sure you'll keep it.</p></div>
       <div class="card"><div class="pill pill-blue" style="margin-bottom:10px;">Heavy user</div><h3>Max · $100/mo</h3><p class="small muted mb-0">You hit Pro's limits regularly, want Fable 5.2 inside Duet and 5× capacity. Includes $100/mo API credits for building on Claude.</p></div>
       <div class="card"><div class="pill pill-blue" style="margin-bottom:10px;">Power user</div><h3>Ultra · $200/mo</h3><p class="small muted mb-0">Long, uninterrupted sessions matter. 10× weekly usage, no 5-hour limit for verified accounts, $200/mo API credits. Monthly billing only.</p></div>
       <div class="card"><div class="pill pill-blue" style="margin-bottom:10px;">2+ people</div><h3>Team · from $20</h3><p class="small muted mb-0">Per seat, per month on annual billing. Mix Standard and Premium seats, central billing, SSO and admin controls. 2-seat minimum.</p></div>
@@ -423,7 +425,7 @@
       </details>
       <details>
         <summary>Where do these prices come from?</summary>
-        <div class="faq-a"><p>All prices were checked on <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a> on December 24, 2026, and cross-checked with Anthropic's <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Get started with Claude Duet</a> help article. Amounts exclude tax and may change.</p></div>
+        <div class="faq-a"><p>All prices were checked on <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a> on December 29, 2026, and cross-checked with Anthropic's <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Get started with Claude Duet</a> help article. Amounts exclude tax and may change.</p></div>
       </details>
     </div>
   </div>
@@ -498,16 +500,16 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 DuetKit. Independent fan-made resource.</span>
-      <span>Last updated December 24, 2026</span>
+      <span>Last updated December 29, 2026</span>
     </div>
     <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a> · <a href="contact.html" style="display:inline;font-size:inherit;">Contact</a> · <a href="developers.html" style="display:inline;font-size:inherit;">Developer API</a> · <a href="llms.txt" style="display:inline;font-size:inherit;">llms.txt</a> · <a href="agent.md" style="display:inline;font-size:inherit;">agent.md</a> · <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener" style="display:inline;font-size:inherit;">GitHub</a>.</p>
   </div>
 </footer>
 
-<script src="assets/main.js?v=8d826a5e"></script>
+<script src="assets/main.js?v=57d4489e"></script>
 <script>
 (function () {
-  var mode = "individual";
+  var mode = location.hash === "#team" ? "team" : "individual";
   var plan = "pro";
   var indBill = "monthly";
   var teamBill = "monthly";
@@ -536,30 +538,53 @@
 
   function setPressed(btn, on) { btn.setAttribute("aria-pressed", on ? "true" : "false"); }
 
-  var calcInit = true, calcTimer = null, calcLast = "";
+  var calcInit = true, calcTimer;
+  var lastCalc = { individual: "pro|monthly", team: "2|0|monthly" };
   function trackCalc() {
-    if (calcInit) return;
-    var sig = mode + "|" + plan + "|" + (mode === "individual" ? indBill : teamBill) + "|" + (mode === "team" ? std + "-" + prem : "");
-    if (sig === calcLast) return;
     clearTimeout(calcTimer);
+    var sig = mode === "team" ? [std,prem,teamBill].join("|") : [plan,indBill].join("|");
+    if (calcInit || lastCalc[mode] === sig) return;
+    var payload = {
+      mode: mode, plan: mode === "team" ? "team" : plan,
+      billing: mode === "team" ? teamBill : indBill,
+      standard_seats: mode === "team" ? std : 0,
+      premium_seats: mode === "team" ? prem : 0
+    };
     calcTimer = setTimeout(function () {
-      calcLast = sig;
-      if (window.DuetKit && window.DuetKit.track) {
-        window.DuetKit.track("pricing_calc", {
-          mode: mode,
-          plan: mode === "individual" ? plan : "team",
-          billing: mode === "individual" ? indBill : teamBill,
-          standard_seats: mode === "team" ? std : 0,
-          premium_seats: mode === "team" ? prem : 0
-        });
-      }
-    }, 800);
+      lastCalc[payload.mode] = sig;
+      window.DuetKit.track("pricing_calc",payload);
+    },800);
   }
 
   function render() {
     var label = $("res-label"), big = $("res-monthly"), sub = $("res-sub"), br = $("res-breakdown");
     var scenario = $("res-scenario"), badge = $("res-duet");
     var html = "";
+    var link = $("budget-link");
+    link.hidden = mode !== "team";
+    if (mode === "team") {
+      std = stdInput.valueAsNumber;
+      prem = premInput.valueAsNumber;
+      var valid = [std,prem].every(function (n) { return Number.isInteger(n) && n >= 0; }) && std + prem >= 2 && std + prem <= 150;
+      hint.setAttribute("role","status");
+      hint.classList.toggle("seat-error", !valid);
+      if (!valid) {
+        clearTimeout(calcTimer);
+        hint.textContent = "Enter whole numbers from 0 to 150. Total seats must be between 2 and 150.";
+        label.textContent = "Check seat count";
+        scenario.textContent = "Team plan";
+        big.textContent = "—";
+        badge.textContent = "Check input";
+        badge.className = "calc-badge no";
+        br.replaceChildren();
+        sub.textContent = hint.textContent;
+        link.hidden = true;
+        setPressed(billTeamM, teamBill === "monthly");
+        setPressed(billTeamA, teamBill === "annual");
+        return;
+      }
+      link.href = "team-budget.html#seats=" + std + "," + prem;
+    }
 
     if (mode === "individual") {
       var p = plans[plan];
@@ -626,6 +651,11 @@
         html += '<li><span>Billed today (12 months)</span><b>' + money(upfront) + '</b></li>' +
                 '<li><span>Annual savings vs monthly seats</span><b>' + money(saving) + '/yr</b></li>';
       }
+      if (teamBill === "monthly") {
+        html += '<li><span>12 monthly payments</span><b>' + money(monthlyFull * 12) + '</b></li>' +
+                '<li><span>On annual billing</span><b>' + money((std*20+prem*100)*12) + '/yr</b></li>';
+      }
+      if (prem > 0) html += '<li><span>Premium uplift vs all Standard</span><b>+' + money(prem * (pPrem - pStd)) + '/mo</b></li>';
       setPressed(billTeamM, teamBill === "monthly");
       setPressed(billTeamA, teamBill === "annual");
       hint.textContent = "Total seats: " + totalSeats + " (2–150 allowed). Both Standard and Premium seats include Claude Duet.";
@@ -657,42 +687,22 @@
   billTeamM.addEventListener("click", function () { teamBill = "monthly"; render(); });
   billTeamA.addEventListener("click", function () { teamBill = "annual"; render(); });
 
-  function clampSeats() {
-    std = Math.max(0, Math.min(150, parseInt(stdInput.value || "0", 10) || 0));
-    prem = Math.max(0, Math.min(150, parseInt(premInput.value || "0", 10) || 0));
-    if (std + prem > 150) {
-      if (document.activeElement === premInput) prem = 150 - std; else std = 150 - prem;
-    }
-    if (std + prem < 2) {
-      if (document.activeElement === premInput && prem > 0) prem = Math.max(0, prem); else std = 2 - prem;
-      if (std + prem < 2) std = 2 - prem;
-    }
-    stdInput.value = std; premInput.value = prem;
-    render();
-  }
-
-  stdInput.addEventListener("change", clampSeats);
-  premInput.addEventListener("change", clampSeats);
-  stdInput.addEventListener("input", function () { std = parseInt(stdInput.value || "0", 10) || 0; });
-  premInput.addEventListener("input", function () { prem = parseInt(premInput.value || "0", 10) || 0; });
-
+  [stdInput,premInput].forEach(function (field) { field.addEventListener("input",render); });
   document.querySelectorAll(".stepper button").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var which = b.getAttribute("data-step");
-      var delta = parseInt(b.getAttribute("data-delta"), 10);
-      if (which === "std") std = Math.max(0, Math.min(150, std + delta));
-      else prem = Math.max(0, Math.min(150, prem + delta));
-      if (std + prem > 150) { if (which === "std") std -= 1; else prem -= 1; }
-      if (std + prem < 2) {
-        if (which === "std") std += 1; else prem += 1;
-        if (std + prem < 2) std += 1;
-      }
-      stdInput.value = std; premInput.value = prem;
+    b.addEventListener("click",function () {
+      var field = b.dataset.step === "std" ? stdInput : premInput;
+      var next = (Number(field.value) || 0) + Number(b.dataset.delta);
+      field.value = Math.max(0,Math.min(150,Math.round(next)));
       render();
     });
   });
-
-  render();
+  $("seat-example").addEventListener("click",function () {
+    stdInput.value = 8;
+    premInput.value = 2;
+    render();
+  });
+  window.addEventListener("hashchange",function () { if (location.hash === "#team") setMode("team"); });
+  setMode(mode);
   calcInit = false;
 })();
 </script>
