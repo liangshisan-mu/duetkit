@@ -90,9 +90,9 @@ Duet runs in a virtual machine with its own browser, so work continues after you
 
 It can read and draft on its own, but is designed to wait for approval before sending messages, paying, signing or deleting. It never trades securities or moves money between accounts.
 
-### The catch: "included" is not "free to use"
+### Which limit is Duet using?
 
-Duet spends the same usage pool as Claude Chat and Claude Code. Background briefs and check-ins count toward your **weekly** limit (not the 5-hour limit). Bigger jobs use more. If you hit the limit, briefs and check-ins normally pause. Team admins may allow credits for them. Routines also require credits to continue.
+If Claude shows a separate dollar balance, [check how much Duet credit can last until reset](https://duetkit.is-an.ai/limits.html#duet-credit). Covered work uses that credit first. Otherwise Duet shares your plan limits with Chat and Code. Briefs and check-ins count toward your [weekly allowance](https://duetkit.is-an.ai/limits.html#weekly-pace) and leave the five-hour meter alone.
 
 Compare access
 

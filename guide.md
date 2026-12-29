@@ -114,7 +114,7 @@ Usage limits
 
 - **When you hit the cap:** briefs and check-ins normally pause until the reset. Team admins can let them use usage credits. Routines need credits to continue past a limit.
 
-- **Before upgrading.** [Check your weekly usage pace](https://duetkit.is-an.ai/limits.html#weekly-pace) against the time left to reset.
+- **Before upgrading.** If you see a [Duet promotional credit](https://duetkit.is-an.ai/limits.html#duet-credit), check its 24-hour limit first. Then [estimate your weekly usage pace](https://duetkit.is-an.ai/limits.html#weekly-pace) from the plan bar.
 
 Know the edges
 

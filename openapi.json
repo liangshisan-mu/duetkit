@@ -106,6 +106,16 @@
                   "currency": "USD",
                   "excludes": "tax",
                   "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
+                  "duet_december_2026_credit": {
+                    "source": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer",
+                    "calculator": "https://duetkit.is-an.ai/limits.html#duet-credit",
+                    "start_date": "2026-12-10",
+                    "scheduled_end_utc": "2027-01-09T07:59:00Z",
+                    "weekly_usd": 500,
+                    "conditional_24h_cap_usd": 75,
+                    "rolls_over": false,
+                    "note": "Eligible accounts only. Check the credit and any 24-hour cap in Settings > Usage. Each period starts on first use after the prior one ends. Separate from paid usage credits and subscription prices. The November offer has different terms."
+                  },
                   "individual": {
                     "free": {
                       "price_monthly": 0,
@@ -234,6 +244,16 @@
                   "currency": "USD",
                   "excludes": "tax",
                   "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
+                  "duet_december_2026_credit": {
+                    "source": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer",
+                    "calculator": "https://duetkit.is-an.ai/limits.html#duet-credit",
+                    "start_date": "2026-12-10",
+                    "scheduled_end_utc": "2027-01-09T07:59:00Z",
+                    "weekly_usd": 500,
+                    "conditional_24h_cap_usd": 75,
+                    "rolls_over": false,
+                    "note": "Eligible accounts only. Check the credit and any 24-hour cap in Settings > Usage. Each period starts on first use after the prior one ends. Separate from paid usage credits and subscription prices. The November offer has different terms."
+                  },
                   "individual": {
                     "free": {
                       "price_monthly": 0,
@@ -531,6 +551,41 @@
           "note": {
             "type": "string",
             "description": "Summary note about Claude Duet's inclusion."
+          },
+          "duet_december_2026_credit": {
+            "type": "object",
+            "description": "Dated promotional terms. Check the ending timestamp and the account's eligibility before using these limits.",
+            "properties": {
+              "source": {
+                "type": "string",
+                "format": "uri"
+              },
+              "calculator": {
+                "type": "string",
+                "format": "uri"
+              },
+              "start_date": {
+                "type": "string",
+                "format": "date"
+              },
+              "scheduled_end_utc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "weekly_usd": {
+                "type": "number"
+              },
+              "conditional_24h_cap_usd": {
+                "type": "number",
+                "description": "Only on accounts showing this restriction."
+              },
+              "rolls_over": {
+                "type": "boolean"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
           },
           "individual": {
             "type": "object",

@@ -107,7 +107,7 @@ The catch
 
 ### One shared pool
 
-Claude Duet uses the same limits as Claude Chat, Claude Code and other Claude features — including the 5-hour session limit and weekly limits.
+Duet shares your plan limits with Chat and Code. A [Duet promotional balance](https://duetkit.is-an.ai/limits.html#duet-credit) can cover eligible tasks first. It doesn’t reduce your subscription bill.
 
 ### Background work = weekly limit
 

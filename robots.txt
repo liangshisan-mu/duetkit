@@ -72,7 +72,7 @@ Allow: /
 
 # LLM / agent resources
 # Regional alternatives: https://duetkit.is-an.ai/alternatives.html
-# Usage calculator and holiday example: https://duetkit.is-an.ai/limits.html
+# Weekly usage and Duet promotional credit calculators: https://duetkit.is-an.ai/limits.html
 # Device guide: https://duetkit.is-an.ai/app.html
 # Team decision tool: https://duetkit.is-an.ai/team-budget.html
 # llms.txt:     https://duetkit.is-an.ai/llms.txt

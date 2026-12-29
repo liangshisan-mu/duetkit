@@ -14,6 +14,7 @@ Use this skill for general questions about Claude Duet: what it is, setup, platf
    - What it is: https://duetkit.is-an.ai/what-is-claude-duet.html
    - Setup: https://duetkit.is-an.ai/guide.html
    - Weekly limits and reset forecast: https://duetkit.is-an.ai/limits.html#weekly-pace
+   - December 2026 Duet credit: https://duetkit.is-an.ai/limits.html#duet-credit. Check the official end date and whether the account shows a 24-hour cap. Never convert the plan percentage into dollars.
    - Holiday allowance end date and eligibility notes: https://duetkit.is-an.ai/limits.html#holiday-2x
    - Mac requirements and supported platforms: https://duetkit.is-an.ai/app.html#mac-check
    - Regional alternatives: https://duetkit.is-an.ai/alternatives.html#regions

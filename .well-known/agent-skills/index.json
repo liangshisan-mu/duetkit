@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Answer questions about what Claude Duet is, how to set it up, its usage limits, safety model, supported platforms and how it compares with OpenAI Dots, Meta Muse and Grok Bot.",
       "url": "/.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md",
-      "digest": "sha256:f4a3c69e6dfcf250173d85688c282dcd8efc5894c4e0384810db1d60e57bd251"
+      "digest": "sha256:6a7d8fe8df0caaefe5ac1062eda4440f6193fb845fbe966436bedb87b397a10f"
     },
     {
       "name": "duetkit-country-availability",

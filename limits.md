@@ -4,7 +4,7 @@
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Usage limits
 
-Claude Duet uses the same allowance as Claude Chat and Claude Code. Morning briefs and check-ins use weekly capacity even while you’re away. They leave your five-hour session meter alone.
+Use the percentage on your weekly bar to check your pace. Seeing a separate dollar balance? [Check the $500 Duet credit and 24-hour cap ↓](https://duetkit.is-an.ai/limits.html#duet-credit)
 
 ## Weekly usage calculator
 
@@ -25,7 +25,7 @@ Worked example
 
 If this bar was at 60% twelve hours ago, it has been rising by one point an hour. At that pace you’d hit the cap in 28 hours, 20 hours early.
 
-These estimates assume steady use. Workload, model and effort level can change your pace. The bar covers the whole account and cannot isolate Duet’s share.
+This assumes steady use. If a Duet credit ran out between readings, take a fresh pair. The bar covers the whole account and cannot isolate Duet’s share.
 
 ## How to read the estimate
 
@@ -44,6 +44,30 @@ Check your account before using the 2× estimate. Eligibility depends on the pla
 When readings or the forecast span the cutoff, the calculator also models the same workload at half the normal meter rate during the offer and the normal rate afterward. For example, if the bar rose one point an hour during the boost and you have 12 points left with 4 boosted hours to go, those 12 points could last 8 hours. The first 4 hours use 4 points. The next 4 use 8.
 
 [Calculate with your own readings ↑](https://duetkit.is-an.ai/limits.html#weekly-pace)
+
+December 2026 offer
+
+## How much of my $500 Duet credit can I still use?
+
+Check [Settings → Usage on the web](https://claude.ai/settings/usage). Enter the dollars **left** on your Duet credit. Some accounts have a $75 limit per 24 hours, even with a larger weekly balance.
+
+Worked example
+
+### $240 left, only $90 usable
+
+Suppose your week ends in 30 hours and the offer lasts that long. You have $15 left for the next 12 hours. Only one more $75 period can start in the remaining 18 hours.
+
+That leaves at least $150 to expire at reset. A late start on the next period could leave more.
+
+Your plan bar is separate. If it reads 83% used, 17 percentage points remain. [Check your weekly pace ↑](https://duetkit.is-an.ai/limits.html#weekly-pace)
+
+### Which balance moves first?
+
+For covered Duet work, the promotion applies before your plan limits. If the credit runs out or a 24-hour cap intervenes, that work draws on the plan. Paid usage credits can then apply if enabled and plan limits are exhausted. The promotion never enables paid usage. The [holiday 2× offer](https://duetkit.is-an.ai/limits.html#holiday-2x) doesn’t double this credit.
+
+Duet’s own coding tasks can qualify. A separate Claude Code session launched by Duet, Cowork, fast mode and some Fable work fall outside this offer. Check the [official December eligibility and exclusions](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer). The [November offer](https://support.claude.com/en/articles/18518702-claude-duet-promotional-credit-november-offer) has its own rules.
+
+Each 24-hour period starts on first use after the last one ends. Unused weekly credit expires at reset. This estimate stops at the earlier of that reset or Jan 8, 2027 at 11:59 pm Pacific ( Jan 9 at 07:59 UTC ). Eligibility and caps can change.
 
 The rules
 
@@ -124,7 +148,10 @@ Do Claude Duet briefs use my 5-hour limit?
 No. Background briefs and check-ins count toward your weekly limit, not the 5-hour limit. Duet still shares the same overall usage pool as Claude Chat and Claude Code.
 
 Does Claude Duet have its own separate quota?
-No. Claude Duet draws from the same usage limits as Claude Chat, Claude Code and other Claude features — including weekly limits and any five-hour session limit on your account.
+Duet shares the regular plan limits with Chat and Code. If Settings shows a Duet promotional credit, covered work draws on that balance first, subject to any 24-hour cap.
+
+I used all $500 of my Duet credit. Why is my weekly bar at 83%?
+The dollar balance and the plan percentage measure different allowances. At 83% used, 17 percentage points remain on that weekly bar. Reaching $500 alone does not start paid usage.
 
 Why did my Claude Duet morning brief stop?
 You may have hit your weekly limit. Briefs and check-ins normally pause until the reset. A Team admin may allow usage credits for them. Routines keep running only if usage credits are on. You can also turn proactive work off or on in Duet settings. [More checks →](https://duetkit.is-an.ai/troubleshoot.html)

@@ -22,6 +22,7 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 | Country directory | https://duetkit.is-an.ai/countries.html | Search + filter across 249 countries and regions |
 | Cost calculator | https://duetkit.is-an.ai/pricing.html | Monthly and annual cost for individual and Team plans |
 | Weekly usage calculator | https://duetkit.is-an.ai/limits.html#weekly-pace | Estimate remaining points per day or hour from one weekly usage bar. Two readings give a steady-pace scenario, without account access. |
+| December 2026 Duet credit | https://duetkit.is-an.ai/limits.html#duet-credit | Check how much of the promotional balance could be usable before reset or the scheduled end. Ask whether a 24-hour limit is displayed. Keep dollar amounts separate from plan percentages. |
 | Agent comparison | https://duetkit.is-an.ai/compare.html | Duet, ChatGPT dots, Meta Muse and Grok Bot plans, a sample brief and source links. Personal Gemini agent and business rollout are covered separately. |
 | Regional alternatives | https://duetkit.is-an.ai/alternatives.html#regions | Check the UK (#uk), EU (#eu), Iceland, Liechtenstein and Norway (#eea-efta), or Switzerland (#switzerland). Meta’s EU and UK announcements cover adults there. Do not infer availability in other EEA countries or Switzerland. |
 
@@ -31,7 +32,8 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 - **Not yet available** for plans billed in the **UK, Switzerland or the EEA** (27 EU countries + Iceland, Liechtenstein, Norway). Anthropic says it is working on these regions; no date announced. A **regional waitlist** is open on the official product page (claude.com/product/claude-duet).
 - **Team plans**: Standard $25/seat/mo ($20 annual), Premium $125/seat/mo ($100 annual); 2–150 seats; Duet has been on by default since Dec 17, 2026 unless an owner opts out (orgs with network egress off or trusted devices on were not auto-enabled), and owners can still turn it off in Organization settings → Products → Claude Duet.
 - **Waitlist lifted** at general launch on **December 10, 2026** — no invite code needed where available.
-- **Usage**: shares the Claude usage pool with Chat and Code; background briefs and check-ins count toward the **weekly** limit, not the 5-hour limit.
+- **Usage**: eligible Duet tasks draw on available promotional credit before the limits shared with Chat and Code. Background briefs and check-ins count toward the weekly limit without consuming the five-hour allowance.
+- **December 2026 offer**: check the dated `duet_december_2026_credit` entry in pricing.json and [Anthropic’s terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer). A $75 cap per 24 hours can apply to the $500 weekly credit. Unused funds expire by weekly reset or Jan 9, 2027 at 07:59 UTC, whichever comes first. Do not deduct promotional credit from a subscription price.
 - **Payments**: Link by Stripe (US, Brazil, Canada, Japan, Mexico, Singapore) and Shop Pay (US) on Pro/Max/Ultra; approval per purchase; one-time card capped at the approved amount; connected inside Claude Duet.
 - **Devices**: iPhone, Android, Mac apps and web at claude.ai/duet; no separate Windows app listed as of Dec 29, 2026.
 
