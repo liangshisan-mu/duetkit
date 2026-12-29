@@ -59,7 +59,7 @@ Briefs and check-ins normally resume after the limit resets. On Team, admins can
 
 ### Routines keep going — only with credits on
 
-Scheduled routines continue through a cap only if usage credits are switched on for your account. Without credits, they pause too.
+Scheduled routines continue through a cap only if usage credits are switched on for your account. Without credits, they pause too. [Compare a Team upgrade with usage credits](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html).
 
 ### Check your usage
 

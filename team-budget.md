@@ -55,19 +55,28 @@ Optional · DuetKit templates
 
 ## Run the first 30 days
 
-The estimate and memo above are free. The editable pilot kit is designed for the person who also has to assign seats, collect results and explain a renewal decision.
+Try the free worksheet for one Premium seat. If you need to review several people, the pilot kit adds a tracker, a completed example, two editable manager memos and a field guide.
 
-Preview the proposed $9 pilot kit
+[Download the free one-page PDF ↓](https://duetkit.is-an.ai/downloads/premium-seat-test.pdf)
+[Compare Premium with usage credits →](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html)
 
-**Example review.** Suppose one person on Premium saves 75 minutes beyond what Standard allowed. At $50 per hour that is $62.50 of additional time value, below the $100 monthly upgrade. Check whether that work has another measurable benefit before keeping the upgrade.
+Preview the 30-day pilot kit · $9 planned price
 
-- An editable approval document for a manager and budget owner.
+### Why one upgrade fell short in the example
 
-- A seat budget, usage log and renewal worksheet with formulas.
+In our fictional ten-person example, the team spent $470 in cash and $75 in setup time. Six batches of work saved 11.8 hours after review, worth $590 at $50 per hour. That left $45 of time value above cost.
 
-- A launch checklist and decision guide for your 30-day review.
+One Premium seat saved only 75 minutes beyond Standard, worth $62.50 against a $100 upgrade. The example shows which seat to revisit and why the team total alone can hide it.
 
-Planned one-time price of $9 USD. The kit is not on sale yet. No signup or payment is required to use the tools on this page.
+- Excel tracker for 180 task batches and up to 150 Premium seat comparisons, with a separate worked example.
+
+- Two editable Word memos for the initial request and the renewal decision.
+
+- Four-page PDF with a launch checklist and step-by-step instructions.
+
+The kit is not on sale yet. Would you consider it at $9 USD, paid once? This optional poll uses site analytics and does not create an order or request your email.
+
+Thank you for the feedback. No order has been placed.
 
 ## How to read these estimates
 

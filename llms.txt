@@ -40,6 +40,8 @@ When citing DuetKit, name the page and checked date, for example: DuetKit, "Clau
 - [Claude Duet statistics 2026](https://duetkit.is-an.ai/claude-duet-statistics.html): every key number in one sourced table — countries, prices, launch dates, limits
 - [Home](https://duetkit.is-an.ai/): overview and instant country check
 - [Countries](https://duetkit.is-an.ai/countries.html): searchable list of 249 countries and regions
+- [Premium vs usage credits](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html): compare up to three full months of one seat’s spending and prorate a mid-cycle upgrade.
+- [Premium seat test](https://duetkit.is-an.ai/downloads/premium-seat-test.pdf): one-page printable worksheet for the time comparison.
 - [Claude Team budget and approval memo](https://duetkit.is-an.ai/team-budget.html): compare Standard and Premium seat costs, estimate break-even time and draft a one-month pilot request.
 - [Cost calculator](https://duetkit.is-an.ai/pricing.html): Pro, Max, Ultra and Team cost estimates
 - [Compare](https://duetkit.is-an.ai/compare.html): Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot

@@ -21,6 +21,10 @@ Start here
 
 Short answers before you decide whether Claude Duet is worth your time or money.
 
+### [Should you upgrade to Premium or pay for usage credits?](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html)
+
+Compare up to three months of extra spend per member and estimate the cost of upgrading partway through a billing cycle.
+
 ### [How much should a Claude Team pilot cost?](https://duetkit.is-an.ai/team-budget.html)
 
 Compare seat mixes, calculate the hours you need to save and copy an approval request with your own numbers.

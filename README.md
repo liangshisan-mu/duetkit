@@ -11,6 +11,8 @@ Free, independent tools and guides for **Claude Duet** — Anthropic's always-on
 - **[Billing country and plan checker](https://duetkit.is-an.ai/countries.html?utm_source=github&utm_medium=referral&utm_campaign=readme)** — search 249 countries and regions against Anthropic's official list: 153 supported, 32 not yet available (the 30 EEA countries, the UK and Switzerland).
 - **[Cost calculator](https://duetkit.is-an.ai/pricing.html?utm_source=github&utm_medium=referral&utm_campaign=readme)** — compare Pro, Max, Ultra and Team plans, monthly vs annual billing, 2–150 seats, Standard vs Premium. No invented fees.
 - **[Claude Team pilot budget](https://duetkit.is-an.ai/team-budget.html?utm_source=github&utm_medium=referral&utm_campaign=readme)** — try an 8 Standard + 2 Premium mix, compare annual commitments and calculate the hours needed to cover one month of seats. Copy or print a budget request with your numbers.
+- **[Premium vs usage credits](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html?utm_source=github&utm_medium=referral&utm_campaign=readme)** — compare the same work across several months, include credits still used on Premium and estimate a prorated upgrade charge.
+- **[Printable seat worksheet](https://duetkit.is-an.ai/downloads/premium-seat-test.pdf)** — check how much more time a Premium seat actually saves over Standard.
 - **40 country guides** plus setup, safety, limits, alternatives and comparison pages.
 - **Citable statistics page** — key numbers with check dates and official sources, built for AI answers and media citations.
 

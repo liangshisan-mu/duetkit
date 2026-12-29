@@ -582,3 +582,20 @@ details .faq-a p:last-child { margin-bottom: 0; }
   body:has(.memo-paper), body:has(.memo-paper) .memo-paper { background: var(--white); color: var(--navy-900); }
   .memo-paper h2, .memo-paper p { color: inherit; }
 }
+
+/* Compare per-seat costs over equal time periods. */
+.credits-panel select, .credits-fields input { width: 100%; min-width: 0; font-size: 1rem; min-height: 46px; }
+.credits-panel select { margin: 6px 0 14px; }
+.credits-fields { display: grid; grid-template-columns: minmax(46px,.54fr) repeat(2,minmax(0,1fr)); gap: 9px 12px; align-items: center; margin: 16px 0; }
+.credits-fields span { font-size: .85rem; font-weight: 700; color: var(--ink-2); }
+.credits-fields input { text-align: right; font-variant-numeric: tabular-nums; }
+.credits-output .res-big { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.credits-output .res-breakdown li { flex-wrap: wrap; }
+.credit-context { margin: 42px 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; gap: 30px; }
+.credit-context h2 { font-size: clamp(1.3rem,2.5vw,1.7rem); }
+.upgrade-estimate { font-size: 1.05rem; font-weight: 720; color: var(--heading); }
+.upgrade-estimate.seat-error { color: var(--red-700); }
+.pilot-kit-actions { display:flex; align-items: center; flex-wrap: wrap; gap: 10px 20px; margin: 16px 0 24px; }
+.pilot-kit-actions a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width:800px) { .credit-context { grid-template-columns: minmax(0,1fr); gap: 10px; margin: 24px 0; } }
+@media (max-width:480px) { .credits-fields { gap: 8px; } .credits-fields input { padding-inline: 6px; } }

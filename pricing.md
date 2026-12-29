@@ -85,7 +85,7 @@ Duet is included on every paid plan except Enterprise, where it is a private bet
 
 | Team · Standard | $25 / seat / month | $20 / seat / month | $240 / seat | Included | Teams of 2–150 | |
 
-| Team · Premium | $125 / seat / month | $100 / seat / month | $1,200 / seat | Included | 5× Standard usage. Fable in Duet on most Premium seats | |
+| Team · Premium | $125 / seat / month | $100 / seat / month | $1,200 / seat | Included | 5× the Standard session allowance. Fable on most Premium seats | |
 
 | Enterprise | Custom | $20 / seat / month + usage at API rates, billed annually; 20-seat minimum | — | Private beta | Large organizations with admin controls | |
 
@@ -105,7 +105,7 @@ Duet itself is the same app on every eligible plan. The real differences are usa
 
 - **Team Standard ($25/mo):** more usage than Pro, central billing and admin controls. Model and effort selection depend on organization settings.
 
-- **Team Premium ($125/mo):** 5× Standard usage; most premium seats can switch Duet to Fable 5.2.
+- **Team Premium ($125/mo):** 5× the Standard session allowance. Most Premium seats can switch Duet to Fable 5.2. [Compare Premium with paying for credits](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html).
 
 The catch
 

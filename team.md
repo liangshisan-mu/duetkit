@@ -105,6 +105,7 @@ There is no separate Claude Duet subscription. On Team plans, Duet is included w
 
 [Calculate Team cost](https://duetkit.is-an.ai/pricing.html#team)
 [Draft a pilot request](https://duetkit.is-an.ai/team-budget.html)
+[Premium or usage credits?](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html)
 [Check supported countries](https://duetkit.is-an.ai/countries.html)
 
 ### What members can do with Duet
