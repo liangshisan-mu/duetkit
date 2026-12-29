@@ -6,7 +6,7 @@
 
 Claude Team cost calculator
 
-Compare two seat mixes. Find the time each person would need to save, then copy a budget request for your manager.
+Compare Claude Team with separate Pro subscriptions. Check the time you need to save and copy a request for your manager.
 
 ## Choose your seats
 
@@ -41,6 +41,30 @@ Each Premium upgrade costs $100 extra per month. At $50 per hour, that seat need
 
 [Read the approval request ↓](https://duetkit.is-an.ai/team-budget.html#memo)
 
+Compare for the same headcount
+
+## Claude Team vs Pro for 10 people
+
+Ten separate Pro subscriptions cost $200 a month. Moving everyone to Team Standard adds $50. Two Premium upgrades add another $200.
+
+| Plan | One month | Annual upfront |
+| --- | --- | --- |
+| Separate Pro accounts | $200 | $2,000 |
+| Team Standard only | $250 | $2,400 |
+| 8 Standard and 2 Premium | $450 | $4,320 |
+| Extra vs Pro | +$250 | +$2,320 |
+
+If everyone already has Pro, the extra $250 needs to save 5 more hours across the team at $50 per hour.
+
+What do two people get for the extra $10 a month?
+Two people pay $40 a month for two Pro subscriptions or $50 for two Standard seats. Prepaying for a year costs $400 or $480 respectively. The difference is $80 when both plans are prepaid.
+
+Team adds centralized billing, member controls and SSO. One Standard seat offers 1.25 times the per-session usage of Pro. Weekly limits still apply. A paid Pro account already includes Duet in eligible countries.
+
+Count one Pro account per person. A Team needs at least two members and the creator needs a business email address. When switching, check whether personal subscriptions stay active. This comparison assumes they end and excludes tax, credits and any overlap.
+
+[US pricing](https://claude.com/pricing) · [Team features and limits](https://support.claude.com/en/articles/9266767-what-is-the-team-plan) · [Team setup and existing subscriptions](https://support.claude.com/en/articles/9267247-get-started-with-the-team-plan)
+
 A draft for your manager
 
 ## One-month pilot request
@@ -50,6 +74,8 @@ Please approve $450 before tax for one month of Claude Team with 8 Standard and 
 At $50 per hour, we would need to save 9 hours across the team to cover the subscription. We will measure time saved on recurring tasks after review and correction.
 
 Before renewal, we will review active seats, compare Premium usage with Standard and remove unnecessary spend.
+
+The link reopens this seat mix with the default hourly estimate. Your own rate stays on this device.
 
 Optional · DuetKit templates
 
@@ -64,6 +90,9 @@ Preview the 30-day pilot kit · $9 planned price
 
 ### Why one upgrade fell short in the example
 
+[Premium seat review in the sample spreadsheet. One upgrade fell short by $37.50 and the other covered its cost by $25.](https://duetkit.is-an.ai/share/seat-review-v1.png)
+From the worked Excel example. Select the image to see the full-size sheet.
+
 In our fictional ten-person example, the team spent $470 in cash and $75 in setup time. Six batches of work saved 11.8 hours after review, worth $590 at $50 per hour. That left $45 of time value above cost.
 
 One Premium seat saved only 75 minutes beyond Standard, worth $62.50 against a $100 upgrade. The example shows which seat to revisit and why the team total alone can hide it.
@@ -75,8 +104,6 @@ One Premium seat saved only 75 minutes beyond Standard, worth $62.50 against a $
 - Four-page PDF with a launch checklist and step-by-step instructions.
 
 The kit is not on sale yet. Would you consider it at $9 USD, paid once? This optional poll uses site analytics and does not create an order or request your email.
-
-Thank you for the feedback. No order has been placed.
 
 ## How to read these estimates
 

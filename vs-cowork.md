@@ -45,65 +45,17 @@ Side by side
 
 Based on Anthropic's official help documentation as of December 29, 2026.
 
-|
-Dimension |
-Claude Duet |
-Claude Cowork |
-|
-
-|
-**Who starts the work** |
-Duet itself: morning brief, checks connected apps every few hours, follows up on quiet threads — or you can message it. |
-You: describe the outcome you want, then review the plan. You can also schedule recurring tasks. |
-|
-
-|
-**What it is best at** |
-Inbox triage, calendar prep, draft replies, checking business apps and flagging what needs a decision. |
-Complex, multi-step deliverables: research reports, spreadsheets with formulas, slide decks, organized files, local folder work. |
-|
-
-|
-**Where it runs** |
-In its own cloud computer. Available on iPhone, Android, Mac and the web at claude.ai/duet. |
-Cowork runs sessions on Anthropic's servers in the cloud. Available in Claude Desktop for macOS, Windows and Linux (beta), plus web, mobile and the Claude in Chrome side panel. |
-|
-
-|
-**Local files on your computer** |
-Cannot see your computer's files except files you attach, drop in or open with the Mac app. The Mac app can read folders and use apps you allow. |
-On desktop, can read from and write to local folders you connect. Local file access and computer use require the Claude Desktop app to be open. |
-|
-
-|
-**Plans and availability** |
-Pro, Max, Ultra and Team in 153 countries. Not on Free. Not yet for plans billed in the UK, Switzerland or the EEA. Enterprise by private beta request. |
-Pro, Max, Ultra, Team and Enterprise. Some Enterprise features require an owner to enable Cowork. No country restriction like Duet's is listed on the Cowork page. |
-|
-
-|
-**Model control** |
-Choose a model and effort level for chats and tasks on Pro, Max and Ultra. Team access depends on organization settings. Scheduled work uses defaults. |
-Uses Claude's agentic architecture; model options depend on the Claude experience and your plan. |
-|
-
-|
-**Approvals** |
-Designed to ask before sending messages, paying, signing or deleting. Routines can run on their own; important actions are still checked. Payments always require approval. |
-Manual, Auto and Skip modes. Manual asks before actions; Auto runs with an automated safety check; Skip runs without pausing. Admins on Team and Enterprise can restrict Auto. |
-|
-
-|
-**Usage limits** |
-Shares your plan's usage limits. Morning briefs and check-ins count toward your weekly limit, not the 5-hour limit. Larger jobs use more. |
-Shares your plan's usage limits. Multi-step tasks that run code, create files or use the browser use more than a quick chat. |
-|
-
-|
-**Extra cost** |
-No separate Duet fee. |
-No separate Cowork fee. |
-|
+| Dimension | Claude Duet | Claude Cowork |
+| --- | --- | --- |
+| **Who starts the work** | Duet itself: morning brief, checks connected apps every few hours, follows up on quiet threads — or you can message it. | You: describe the outcome you want, then review the plan. You can also schedule recurring tasks. |
+| **What it is best at** | Inbox triage, calendar prep, draft replies, checking business apps and flagging what needs a decision. | Complex, multi-step deliverables: research reports, spreadsheets with formulas, slide decks, organized files, local folder work. |
+| **Where it runs** | In its own cloud computer. Available on iPhone, Android, Mac and the web at claude.ai/duet. | Cowork runs sessions on Anthropic's servers in the cloud. Available in Claude Desktop for macOS, Windows and Linux (beta), plus web, mobile and the Claude in Chrome side panel. |
+| **Local files on your computer** | Cannot see your computer's files except files you attach, drop in or open with the Mac app. The Mac app can read folders and use apps you allow. | On desktop, can read from and write to local folders you connect. Local file access and computer use require the Claude Desktop app to be open. |
+| **Plans and availability** | Pro, Max, Ultra and Team in 153 countries. Not on Free. Not yet for plans billed in the UK, Switzerland or the EEA. Enterprise by private beta request. | Pro, Max, Ultra, Team and Enterprise. Some Enterprise features require an owner to enable Cowork. No country restriction like Duet's is listed on the Cowork page. |
+| **Model control** | Choose a model and effort level for chats and tasks on Pro, Max and Ultra. Team access depends on organization settings. Scheduled work uses defaults. | Uses Claude's agentic architecture; model options depend on the Claude experience and your plan. |
+| **Approvals** | Designed to ask before sending messages, paying, signing or deleting. Routines can run on their own; important actions are still checked. Payments always require approval. | Manual, Auto and Skip modes. Manual asks before actions; Auto runs with an automated safety check; Skip runs without pausing. Admins on Team and Enterprise can restrict Auto. |
+| **Usage limits** | Shares your plan's usage limits. Morning briefs and check-ins count toward your weekly limit, not the 5-hour limit. Larger jobs use more. | Shares your plan's usage limits. Multi-step tasks that run code, create files or use the browser use more than a quick chat. |
+| **Extra cost** | No separate Duet fee. | No separate Cowork fee. |
 
 Sources: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) and [Get started with Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork). Features can change; confirm on the official pages.
 

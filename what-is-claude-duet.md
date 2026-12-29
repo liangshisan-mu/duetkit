@@ -57,13 +57,11 @@ Claude family
 
 They share an account and plan, but they are used in different ways.
 
-| Product | Starts with | Best for | Where it runs | |
-
-| **Claude Chat** | Your prompt | Questions, writing and back-and-forth thinking | Web, desktop and mobile | |
-
-| **Claude Cowork** | Your task | Multi-step tasks and work across files you allow | macOS, Windows and Linux desktop app, plus web and mobile | |
-
-| **Claude Duet** | Its own schedule and check-ins | Proactive briefs, inbox and calendar follow-ups, background prep | iPhone, Android, Mac and web at claude.ai/duet | |
+| Product | Starts with | Best for | Where it runs |
+| --- | --- | --- | --- |
+| **Claude Chat** | Your prompt | Questions, writing and back-and-forth thinking | Web, desktop and mobile |
+| **Claude Cowork** | Your task | Multi-step tasks and work across files you allow | macOS, Windows and Linux desktop app, plus web and mobile |
+| **Claude Duet** | Its own schedule and check-ins | Proactive briefs, inbox and calendar follow-ups, background prep | iPhone, Android, Mac and web at claude.ai/duet |
 
 Need the detailed comparison? Read [Claude Duet vs Claude Cowork](https://duetkit.is-an.ai/vs-cowork.html) or the [four-agent comparison](https://duetkit.is-an.ai/compare.html).
 

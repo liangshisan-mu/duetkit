@@ -53,41 +53,13 @@ Who is switched on automatically
 
 ## Default activation has exceptions
 
-|
-Organization situation |
-What happened on Dec 17 |
-What to do |
-|
-
-|
-Eligible Team plan billed in one of the [153 supported countries](https://duetkit.is-an.ai/countries.html) |
-Claude Duet turned on by default unless an owner opted out |
-Owners can still select **Keep disabled** under Products → Claude Duet |
-|
-
-|
-Organization turned off **network egress** |
-Not auto-enabled |
-Review security settings first, then enable manually if appropriate |
-|
-
-|
-Organization turned on **trusted devices** |
-Not auto-enabled |
-Review security settings first, then enable manually if appropriate |
-|
-
-|
-Team plan billed in the UK, Switzerland or the EEA |
-Duet is not available yet |
-Wait for Anthropic's expansion; a VPN does not change billing-country eligibility |
-|
-
-|
-Enterprise plan |
-No automatic rollout |
-Request private beta access through your Anthropic account team or sales |
-|
+| Organization situation | What happened on Dec 17 | What to do |
+| --- | --- | --- |
+| Eligible Team plan billed in one of the [153 supported countries](https://duetkit.is-an.ai/countries.html) | Claude Duet turned on by default unless an owner opted out | Owners can still select **Keep disabled** under Products → Claude Duet |
+| Organization turned off **network egress** | Not auto-enabled | Review security settings first, then enable manually if appropriate |
+| Organization turned on **trusted devices** | Not auto-enabled | Review security settings first, then enable manually if appropriate |
+| Team plan billed in the UK, Switzerland or the EEA | Duet is not available yet | Wait for Anthropic's expansion; a VPN does not change billing-country eligibility |
+| Enterprise plan | No automatic rollout | Request private beta access through your Anthropic account team or sales |
 
 Source: Anthropic Help Center, "Get started with Claude Duet" (checked December 29, 2026). Settings and rollout rules can change — confirm in your own workspace.
 

@@ -73,21 +73,15 @@ Official price list
 
 Duet is included on every paid plan except Enterprise, where it is a private beta on request. Free is not eligible.
 
-| Plan | Monthly | Annual | Upfront for a year | Claude Duet? | Best for | |
-
-| Free | $0 | — | — | Not included | Casual chat only | |
-
-| Pro | $20 / month | $17 / month | $200 | Included | One person, everyday work | |
-
-| Max | $100 / month | Monthly only | — | Included | Heavy daily use; 5× Pro usage | |
-
-| Ultra | $200 / month | Monthly only | — | Included | Longest tasks; 10× Pro weekly usage | |
-
-| Team · Standard | $25 / seat / month | $20 / seat / month | $240 / seat | Included | Teams of 2–150 | |
-
-| Team · Premium | $125 / seat / month | $100 / seat / month | $1,200 / seat | Included | 5× the Standard session allowance. Fable on most Premium seats | |
-
-| Enterprise | Custom | $20 / seat / month + usage at API rates, billed annually; 20-seat minimum | — | Private beta | Large organizations with admin controls | |
+| Plan | Monthly | Annual | Upfront for a year | Claude Duet? | Best for |
+| --- | --- | --- | --- | --- | --- |
+| Free | $0 | — | — | Not included | Casual chat only |
+| Pro | $20 / month | $17 / month | $200 | Included | One person, everyday work |
+| Max | $100 / month | Monthly only | — | Included | Heavy daily use; 5× Pro usage |
+| Ultra | $200 / month | Monthly only | — | Included | Longest tasks; 10× Pro weekly usage |
+| Team · Standard | $25 / seat / month | $20 / seat / month | $240 / seat | Included | Teams of 2–150 |
+| Team · Premium | $125 / seat / month | $100 / seat / month | $1,200 / seat | Included | 5× the Standard session allowance. Fable on most Premium seats |
+| Enterprise | Custom | $20 / seat / month + usage at API rates, billed annually; 20-seat minimum | — | Private beta | Large organizations with admin controls |
 
 Amounts exclude applicable tax. Annual Team totals are calculated as the annual per-seat rate × 12. Prices and plan names can change at Anthropic's discretion — confirm on [claude.com/pricing](https://claude.com/pricing) before buying.
 

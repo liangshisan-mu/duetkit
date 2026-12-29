@@ -35,15 +35,12 @@ Anthropic's rules are short — the trick is knowing which limit each kind of wo
 
 Both limits come from your Claude plan. Only the weekly one is affected by Duet's background work.
 
-| Kind of use | 5-hour limit | Weekly limit | |
-
-| Morning brief | No | **Yes** | |
-
-| Background check-ins | No | **Yes** | |
-
-| Big jobs — financial models, slide decks, higher effort levels | Can count | Uses more of the shared pool | |
-
-| Claude Chat and Claude Code | Yes | Yes | |
+| Kind of use | 5-hour limit | Weekly limit |
+| --- | --- | --- |
+| Morning brief | No | **Yes** |
+| Background check-ins | No | **Yes** |
+| Big jobs — financial models, slide decks, higher effort levels | Can count | Uses more of the shared pool |
+| Claude Chat and Claude Code | Yes | Yes |
 
 Source: Anthropic's “Get started with Claude Duet” help article and DuetKit's [setup guide](https://duetkit.is-an.ai/guide.html#limits) (checked December 29, 2026).
 

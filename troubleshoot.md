@@ -63,41 +63,13 @@ Quick diagnosis
 
 ## Match the symptom to the likely cause
 
-|
-What you see |
-Most likely cause |
-First check |
-|
-
-|
-No mention of Duet anywhere on your account |
-Free plan, or paid plan billed in an unsupported country |
-Plan type + [billing-country list](https://duetkit.is-an.ai/countries.html) |
-|
-
-|
-Colleagues on the same Team plan have Duet; you don't |
-Team admin setting or wrong workspace |
-Ask an owner to check **Products → Claude Duet** |
-|
-
-|
-Duet worked earlier, now briefs or check-ins stopped |
-Weekly usage limit reached |
-Claude usage screen and [limits guide](https://duetkit.is-an.ai/guide.html#limits) |
-|
-
-|
-Web works, Mac app does not |
-Intel Mac or macOS older than 26.5 |
-Use claude.ai/duet on the web |
-|
-
-|
-You are in the UK, EU, Switzerland or EEA |
-Region not supported yet |
-Wait for Anthropic's expansion; VPN is not a fix |
-|
+| What you see | Most likely cause | First check |
+| --- | --- | --- |
+| No mention of Duet anywhere on your account | Free plan, or paid plan billed in an unsupported country | Plan type + [billing-country list](https://duetkit.is-an.ai/countries.html) |
+| Colleagues on the same Team plan have Duet; you don't | Team admin setting or wrong workspace | Ask an owner to check **Products → Claude Duet** |
+| Duet worked earlier, now briefs or check-ins stopped | Weekly usage limit reached | Claude usage screen and [limits guide](https://duetkit.is-an.ai/guide.html#limits) |
+| Web works, Mac app does not | Intel Mac or macOS older than 26.5 | Use claude.ai/duet on the web |
+| You are in the UK, EU, Switzerland or EEA | Region not supported yet | Wait for Anthropic's expansion; VPN is not a fix |
 
 ## What will not fix a missing Claude Duet
 

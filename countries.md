@@ -51,6 +51,8 @@ Anthropic says it is working to bring Duet to these regions, but hasn't given a 
 
 Owners can turn Duet on or off in *Organization settings → Products → Claude Duet*. If no choice was made, it switched on by default on **December 17, 2026**; owners can still disable it. Some organizations with network egress off or trusted devices on were not auto-enabled.
 
+[Compare Team and individual plans →](https://duetkit.is-an.ai/team-budget.html)
+
 ### 4. You're on Enterprise
 
 Claude Duet is a private beta on Enterprise. An organization has to request access through its account team or Anthropic's sales team. Enterprise seat pricing is $20/seat/month plus usage at API rates, billed annually.

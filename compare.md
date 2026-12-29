@@ -115,117 +115,21 @@ Full comparison
 
 Last verified December 29, 2026. Dash (—) means not officially confirmed.
 
-|
-Feature |
-Claude Duet |
-OpenAI Dots |
-Meta Muse |
-Grok Bot |
-|
-
-|
-Maker |
-Anthropic |
-OpenAI |
-Meta |
-xAI |
-|
-
-|
-Launched |
-Oct 21, 2026 (preview); open launch Dec 10, 2026 |
-Sept 29, 2026; UK/EEA/CH Dec 2, 2026 |
-Sept 8, 2026 |
-Aug 11, 2026 (beta) |
-|
-
-|
-Entry price |
-**$20/mo** (Claude Pro; $17/mo annual) |
-**$20/mo** (ChatGPT Plus) |
-**Free**; paid $20 and $100/mo |
-**$30/mo** (X Subscription Premium) |
-|
-
-|
-Included with |
-Claude Pro, Max, Ultra, Team; Enterprise private beta |
-ChatGPT Plus, Pro, Business; Enterprise on by default |
-Meta account (free tier) |
-X Premium, Super, Ultra; some paid Cursor plans |
-|
-
-|
-Free tier |
-No — Free plan not eligible |
-No — paid ChatGPT plans |
-Yes — limited usage |
-No |
-|
-
-|
-Where it works |
-153 countries. **Not** UK, Switzerland, EEA |
-US and global expansion; UK, EEA, Switzerland since Dec 2 |
-US, Canada, Japan, Singapore, Australia, UK |
-Global rollout |
-|
-
-|
-Platforms |
-iOS, Android, Mac app, web (claude.ai/duet) |
-ChatGPT web, desktop, mobile; Slack, Teams |
-iOS, Android, web, WhatsApp; Mac app |
-Mac app, iPhone, Android, desktop |
-|
-
-|
-Cloud computer |
-Yes — dedicated cloud VM |
-Yes — own cloud computer; local laptop access optional (off by default) |
-Yes — Muse Secure VM |
-Yes — persistent cloud computer shared across your Bots |
-|
-
-|
-Can use a browser |
-Yes — watches and can take over when needed (e.g. login, checkout) |
-Yes |
-Yes |
-Yes |
-|
-
-|
-Usage model |
-Shared Claude 5-hour + weekly limits; background briefs count weekly |
-Chat limits; Work and Codex tasks have separate allowances |
-Weekly token allowance; free tier limited |
-Shared weekly usage pool |
-|
-
-|
-Model |
-User-selected model and effort on Pro, Max and Ultra. Team settings may limit choices. |
-GPT-6 Astra (GPT-6.1 Terra added Nov 3) |
-Muse Spark |
-Picked per task; no model picker |
-|
-
-|
-Standout strength |
-Proactive work admin: brief, inbox, calendar, docs and decks |
-Team collaboration in Slack/Teams plus Codex work |
-Free personal assistant for everyday life |
-Several specialist Bots running in parallel |
-|
-
-|
-Main caveat |
-No UK/EEA/CH yet; shares limits with Claude Chat and Code |
-Some features and models vary by plan and region |
-Limited country list; free tier has caps |
-Priciest entry point if you don't already pay for X |
-|
+| Feature | Claude Duet | OpenAI Dots | Meta Muse | Grok Bot |
+| --- | --- | --- | --- | --- |
+| Maker | Anthropic | OpenAI | Meta | xAI |
+| Launched | Oct 21, 2026 (preview); open launch Dec 10, 2026 | Sept 29, 2026; UK/EEA/CH Dec 2, 2026 | Sept 8, 2026 | Aug 11, 2026 (beta) |
+| Entry price | **$20/mo** (Claude Pro; $17/mo annual) | **$20/mo** (ChatGPT Plus) | **Free**; paid $20 and $100/mo | **$30/mo** (X Subscription Premium) |
+| Included with | Claude Pro, Max, Ultra, Team; Enterprise private beta | ChatGPT Plus, Pro, Business; Enterprise on by default | Meta account (free tier) | X Premium, Super, Ultra; some paid Cursor plans |
+| Free tier | No — Free plan not eligible | No — paid ChatGPT plans | Yes — limited usage | No |
+| Where it works | 153 countries. **Not** UK, Switzerland, EEA | US and global expansion; UK, EEA, Switzerland since Dec 2 | US, Canada, Japan, Singapore, Australia, UK | Global rollout |
+| Platforms | iOS, Android, Mac app, web (claude.ai/duet) | ChatGPT web, desktop, mobile; Slack, Teams | iOS, Android, web, WhatsApp; Mac app | Mac app, iPhone, Android, desktop |
+| Cloud computer | Yes — dedicated cloud VM | Yes — own cloud computer; local laptop access optional (off by default) | Yes — Muse Secure VM | Yes — persistent cloud computer shared across your Bots |
+| Can use a browser | Yes — watches and can take over when needed (e.g. login, checkout) | Yes | Yes | Yes |
+| Usage model | Shared Claude 5-hour + weekly limits; background briefs count weekly | Chat limits; Work and Codex tasks have separate allowances | Weekly token allowance; free tier limited | Shared weekly usage pool |
+| Model | User-selected model and effort on Pro, Max and Ultra. Team settings may limit choices. | GPT-6 Astra (GPT-6.1 Terra added Nov 3) | Muse Spark | Picked per task; no model picker |
+| Standout strength | Proactive work admin: brief, inbox, calendar, docs and decks | Team collaboration in Slack/Teams plus Codex work | Free personal assistant for everyday life | Several specialist Bots running in parallel |
+| Main caveat | No UK/EEA/CH yet; shares limits with Claude Chat and Code | Some features and models vary by plan and region | Limited country list; free tier has caps | Priciest entry point if you don't already pay for X |
 
 Sources for rival details: official vendor pages, BetterClaw's Dec 11 comparison, Fello AI's Dec 13 update and press coverage (TechTarget, Dec 14). Rival features are moving fast and third-party information may lag — treat the vendor's own page as final.
 
@@ -239,15 +143,12 @@ Within the Claude family
 
 Anthropic now has three agentic products. They are not interchangeable.
 
-| | Claude Duet | Claude Cowork | Claude Code | |
-
-| **What it is** | Proactive personal work agent in its own app | Task-runner inside the Claude desktop app | Agentic coding tool for developers | |
-
-| **Who starts the work** | Duet does — morning brief, check-ins, alerts | You do — you assign a task | You do — from terminal, IDE or Claude Code web | |
-
-| **Where it runs** | Anthropic's cloud computer and browser, always on | Your desktop; accesses local files you grant | Your machine, a dev container or the cloud | |
-
-| **Best for** | Inbox, calendar, follow-ups, research, drafts | Local file and document work | Writing, reviewing and shipping code | |
+| | Claude Duet | Claude Cowork | Claude Code |
+| --- | --- | --- | --- |
+| **What it is** | Proactive personal work agent in its own app | Task-runner inside the Claude desktop app | Agentic coding tool for developers |
+| **Who starts the work** | Duet does — morning brief, check-ins, alerts | You do — you assign a task | You do — from terminal, IDE or Claude Code web |
+| **Where it runs** | Anthropic's cloud computer and browser, always on | Your desktop; accesses local files you grant | Your machine, a dev container or the cloud |
+| **Best for** | Inbox, calendar, follow-ups, research, drafts | Local file and document work | Writing, reviewing and shipping code |
 
 All three share the same Claude plan usage pool. See [how Duet uses limits](https://duetkit.is-an.ai/guide.html#limits).
 

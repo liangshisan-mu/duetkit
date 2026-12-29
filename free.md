@@ -22,7 +22,9 @@ No Claude Duet. Anthropic includes Duet only with paid Pro, Max, Ultra and Team 
 
 ## On a Team plan already?
 
-Both Standard ($25/seat/month monthly) and Premium ($125/seat/month) seats include Duet. Team needs 2–150 seats; an owner must enable it.
+Team Standard and Premium both include Duet where available and enabled. For two people, Standard costs $50 a month and separate Pro plans cost $40.
+
+[Compare two seats and annual costs →](https://duetkit.is-an.ai/team-budget.html#seats=2,0)
 
 **Prices exclude tax.** Claude Pro annual is charged once as $200 up front; Max ($100/month) and Ultra ($200/month) are monthly only. Claude Duet draws from the same usage pool as Claude Chat and Claude Code — it is not unlimited.
 
@@ -32,53 +34,13 @@ Every paid route
 
 Official list prices, before tax. Effective monthly figures for annual billing are shown exactly in the [cost calculator](https://duetkit.is-an.ai/pricing.html).
 
-|
-Plan |
-Monthly price |
-Annual billing |
-Claude Duet? |
-Best for |
-|
-
-|
-**Claude Free** |
-$0 |
-— |
-No |
-Trying Claude Chat only |
-|
-
-|
-**Claude Pro** |
-$20/month |
-$200/year (about $16.67/month; listed as $17/month) |
-Yes — choose a model and effort in Settings for tasks you start |
-One person; cheapest way to start |
-|
-
-|
-**Claude Max** |
-$100/month |
-Monthly only |
-Yes — 5× Pro usage, Fable in Duet |
-Heavy daily use on one account |
-|
-
-|
-**Claude Ultra** |
-$200/month |
-Monthly only |
-Yes — 10× Pro weekly usage |
-Power users who hit weekly limits |
-|
-
-|
-**Claude Team** |
-Standard $25/seat; Premium $125/seat |
-Standard $20/seat; Premium $100/seat (billed annually) |
-Yes — 2–150 seats; both seat types |
-Two or more people sharing a workspace |
-|
+| Plan | Monthly price | Annual billing | Claude Duet? | Best for |
+| --- | --- | --- | --- | --- |
+| **Claude Free** | $0 | — | No | Trying Claude Chat only |
+| **Claude Pro** | $20/month | $200/year (about $16.67/month; listed as $17/month) | Yes — choose a model and effort in Settings for tasks you start | One person; cheapest way to start |
+| **Claude Max** | $100/month | Monthly only | Yes — 5× Pro usage, Fable in Duet | Heavy daily use on one account |
+| **Claude Ultra** | $200/month | Monthly only | Yes — 10× Pro weekly usage | Power users who hit weekly limits |
+| **Claude Team** | Standard $25/seat; Premium $125/seat | Standard $20/seat; Premium $100/seat (billed annually) | Yes — 2–150 seats; both seat types | Two or more people sharing a workspace |
 
 Source: [claude.com/pricing](https://claude.com/pricing), checked December 29, 2026. Enterprise pricing is custom and Duet is available to Enterprise customers through Anthropic's private beta.
 

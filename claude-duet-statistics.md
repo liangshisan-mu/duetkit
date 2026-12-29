@@ -39,40 +39,22 @@ Full dataset
 
 Each figure states the date it was checked. Prices are in USD and exclude tax.
 
-|
-Data point |
-Value |
-Checked |
-Source |
-|
-
-| Countries where Claude Duet is available | **153** | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) | |
-
-| Markets not yet supported | **32** — 30 EEA countries, UK, Switzerland | Dec 29, 2026 | [DuetKit country list](https://duetkit.is-an.ai/countries.html) | |
-
-| Countries and regions tracked by DuetKit | 249 (153 available · 32 not yet · 64 other) | Dec 29, 2026 | [api/countries.json](https://duetkit.is-an.ai/api/countries.json) | |
-
-| Waitlisted research preview opened | October 21, 2026 | Dec 29, 2026 | [Anthropic announcement](https://claude.com/resources/articles/claude-duet-waitlist-lifted) | |
-
-| Waitlist lifted / general availability | **December 10, 2026** | Dec 29, 2026 | [Anthropic announcement](https://claude.com/resources/articles/claude-duet-waitlist-lifted) | |
-
-| Team plans default activation | December 17, 2026 for most eligible teams. Owners can opt out. | Dec 29, 2026 | [DuetKit Team rollout](https://duetkit.is-an.ai/team.html) | |
-
-| Separate Claude Duet fee | **$0** — included with paid plans | Dec 29, 2026 | [claude.com/pricing](https://claude.com/pricing) | |
-
-| Claude Free plan | Claude Duet not included | Dec 29, 2026 | [DuetKit free-plan guide](https://duetkit.is-an.ai/free.html) | |
-
-| Shared usage pool | Shared with Claude Chat and Claude Code; briefs and check-ins count toward the weekly limit, not the 5-hour limit | Dec 29, 2026 | [DuetKit usage limits](https://duetkit.is-an.ai/limits.html) | |
-
-| Available apps | iPhone, Android, Mac and web (claude.ai/duet); no separate Windows app listed | Dec 29, 2026 | [DuetKit app guide](https://duetkit.is-an.ai/app.html) | |
-
-| Regional waitlist (UK, Switzerland, EEA) | Open on the official Claude Duet product page; no launch date announced | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) | |
-
-| Model and effort selection | Pro, Max and Ultra for user-started chats and tasks. Team depends on organization settings. Scheduled work uses defaults. | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) | |
-
-| Link by Stripe checkout in Claude Duet | US, Brazil, Canada, Japan, Mexico, Singapore; Pro, Max and Ultra; one-time card per approved purchase | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) | |
-
-| Shop Pay checkout in Claude Duet | US only; Pro, Max and Ultra; one-time card per approved purchase | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) | |
+| Data point | Value | Checked | Source |
+| --- | --- | --- | --- |
+| Countries where Claude Duet is available | **153** | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
+| Markets not yet supported | **32** — 30 EEA countries, UK, Switzerland | Dec 29, 2026 | [DuetKit country list](https://duetkit.is-an.ai/countries.html) |
+| Countries and regions tracked by DuetKit | 249 (153 available · 32 not yet · 64 other) | Dec 29, 2026 | [api/countries.json](https://duetkit.is-an.ai/api/countries.json) |
+| Waitlisted research preview opened | October 21, 2026 | Dec 29, 2026 | [Anthropic announcement](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
+| Waitlist lifted / general availability | **December 10, 2026** | Dec 29, 2026 | [Anthropic announcement](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
+| Team plans default activation | December 17, 2026 for most eligible teams. Owners can opt out. | Dec 29, 2026 | [DuetKit Team rollout](https://duetkit.is-an.ai/team.html) |
+| Separate Claude Duet fee | **$0** — included with paid plans | Dec 29, 2026 | [claude.com/pricing](https://claude.com/pricing) |
+| Claude Free plan | Claude Duet not included | Dec 29, 2026 | [DuetKit free-plan guide](https://duetkit.is-an.ai/free.html) |
+| Shared usage pool | Shared with Claude Chat and Claude Code; briefs and check-ins count toward the weekly limit, not the 5-hour limit | Dec 29, 2026 | [DuetKit usage limits](https://duetkit.is-an.ai/limits.html) |
+| Available apps | iPhone, Android, Mac and web (claude.ai/duet); no separate Windows app listed | Dec 29, 2026 | [DuetKit app guide](https://duetkit.is-an.ai/app.html) |
+| Regional waitlist (UK, Switzerland, EEA) | Open on the official Claude Duet product page; no launch date announced | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
+| Model and effort selection | Pro, Max and Ultra for user-started chats and tasks. Team depends on organization settings. Scheduled work uses defaults. | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
+| Link by Stripe checkout in Claude Duet | US, Brazil, Canada, Japan, Mexico, Singapore; Pro, Max and Ultra; one-time card per approved purchase | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
+| Shop Pay checkout in Claude Duet | US only; Pro, Max and Ultra; one-time card per approved purchase | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
 
 Pricing data
 
@@ -80,26 +62,15 @@ Pricing data
 
 No plan charges a separate Duet fee. Prices are USD, excluding tax, as listed on claude.com/pricing on December 29, 2026.
 
-|
-Plan |
-Monthly |
-Annual |
-Includes Duet |
-|
-
-| Free | $0 | — | No | |
-
-| Pro | **$20** | $200 up front (~$17/mo) | Yes | |
-
-| Max | $100 | — | Yes | |
-
-| Ultra | $200 | — | Yes | |
-
-| Team Standard | $25/seat | $20/seat | Yes | |
-
-| Team Premium | $125/seat | $100/seat | Yes | |
-
-| Enterprise | Custom | $20/seat/month plus usage at API rates, billed annually (20-seat minimum, private beta) | Yes | |
+| Plan | Monthly | Annual | Includes Duet |
+| --- | --- | --- | --- |
+| Free | $0 | — | No |
+| Pro | **$20** | $200 up front (~$17/mo) | Yes |
+| Max | $100 | — | Yes |
+| Ultra | $200 | — | Yes |
+| Team Standard | $25/seat | $20/seat | Yes |
+| Team Premium | $125/seat | $100/seat | Yes |
+| Enterprise | Custom | $20/seat/month plus usage at API rates, billed annually (20-seat minimum, private beta) | Yes |
 
 Team plans require 2–150 seats. Monthly prices for Team are per seat. [Calculate your monthly cost →](https://duetkit.is-an.ai/pricing.html) · machine-readable: [api/pricing.json](https://duetkit.is-an.ai/api/pricing.json).
 
@@ -109,20 +80,12 @@ Market comparison
 
 Rival details checked against vendor pages and Fello AI's December 13, 2026 comparison.
 
-|
-Agent |
-Starting price |
-Availability |
-Best for |
-|
-
-| **Claude Duet** | $20/mo via Claude Pro | 153 countries; not UK, EEA or Switzerland | Inbox, calendar and work admin | |
-
-| OpenAI Dots | $20/mo via ChatGPT Plus | Reached UK, EEA and Switzerland on Dec 2, 2026 | Teams and builders already on ChatGPT | |
-
-| Meta Muse | Free tier; paid plans for more usage | US, Canada, Japan, Singapore, Australia, UK | Personal errands, shopping and bookings | |
-
-| Grok Bot | $30/mo via X Premium+ or SuperGrok | Global rollout; weekly usage pool | Users already on X Premium | |
+| Agent | Starting price | Availability | Best for |
+| --- | --- | --- | --- |
+| **Claude Duet** | $20/mo via Claude Pro | 153 countries; not UK, EEA or Switzerland | Inbox, calendar and work admin |
+| OpenAI Dots | $20/mo via ChatGPT Plus | Reached UK, EEA and Switzerland on Dec 2, 2026 | Teams and builders already on ChatGPT |
+| Meta Muse | Free tier; paid plans for more usage | US, Canada, Japan, Singapore, Australia, UK | Personal errands, shopping and bookings |
+| Grok Bot | $30/mo via X Premium+ or SuperGrok | Global rollout; weekly usage pool | Users already on X Premium |
 
 [See the full four-agent comparison →](https://duetkit.is-an.ai/compare.html)
 

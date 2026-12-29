@@ -95,41 +95,13 @@ Buying advice
 
 There is no separate Duet price. The real question is whether Claude Pro is worth it for your workflow.
 
-|
-Your situation |
-Verdict |
-Better move |
-|
-
-|
-You already pay for Claude Pro and your day is spread across inbox, calendar and Slack. |
-**Try it.** It is included and connects to apps you already use. |
-Start with Gmail and Calendar only; turn on more connectors later. [Setup guide →](https://duetkit.is-an.ai/guide.html) |
-|
-
-|
-You are not on Claude yet and only need help with documents or code. |
-**Not first.** You can get more from the same plan with Cowork or Claude Code. |
-Compare [Duet vs Cowork](https://duetkit.is-an.ai/vs-cowork.html); start monthly if you test. |
-|
-
-|
-Your paid plan is billed in the UK, Switzerland or the EEA. |
-**Cannot use it yet.** |
-Do not pay hoping it will work; Anthropic has not announced a date. |
-|
-
-|
-You are on Claude Free. |
-**No access.** A paid plan is required. |
-Pro is the cheapest route at $20/month or about $17/month billed annually ($200 up front). [Free-plan rules →](https://duetkit.is-an.ai/free.html) |
-|
-
-|
-You need it for a short project only. |
-**Bill monthly.** $20 for one month is cheaper than a $200 annual commitment. |
-[Run the cost calculator →](https://duetkit.is-an.ai/pricing.html) |
-|
+| Your situation | Verdict | Better move |
+| --- | --- | --- |
+| You already pay for Claude Pro and your day is spread across inbox, calendar and Slack. | **Try it.** It is included and connects to apps you already use. | Start with Gmail and Calendar only; turn on more connectors later. [Setup guide →](https://duetkit.is-an.ai/guide.html) |
+| You are not on Claude yet and only need help with documents or code. | **Not first.** You can get more from the same plan with Cowork or Claude Code. | Compare [Duet vs Cowork](https://duetkit.is-an.ai/vs-cowork.html); start monthly if you test. |
+| Your paid plan is billed in the UK, Switzerland or the EEA. | **Cannot use it yet.** | Do not pay hoping it will work; Anthropic has not announced a date. |
+| You are on Claude Free. | **No access.** A paid plan is required. | Pro is the cheapest route at $20/month or about $17/month billed annually ($200 up front). [Free-plan rules →](https://duetkit.is-an.ai/free.html) |
+| You need it for a short project only. | **Bill monthly.** $20 for one month is cheaper than a $200 annual commitment. | [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html) |
 
 Review verdict
 

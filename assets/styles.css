@@ -548,6 +548,26 @@ details .faq-a p:last-child { margin-bottom: 0; }
 .pilot-result { position: static; }
 .pilot-result .res-label { margin: 0 0 4px; }
 .pilot-result .res-sub, .pilot-result .res-note { font-size: .91rem; line-height: 1.55; }
+.pro-compare { margin-top: 26px; }
+.pro-compare h2 { font-size: clamp(1.28rem,2.3vw,1.75rem); }
+.pro-compare .table-wrap { margin: 14px 0; box-shadow: none; }
+.pro-compare table { table-layout: fixed; }
+.pro-compare th, .pro-compare td { white-space: normal; vertical-align: middle; text-align: right; overflow-wrap: anywhere; }
+.pro-compare th:first-child { width: 40%; text-align: left; }
+.pro-compare tbody th { background: var(--surface); color: var(--heading); border-top: 1px solid var(--line); font-weight: 600; font-size: inherit; letter-spacing: normal; }
+.pro-compare tbody tr:last-child :is(td,th) { background: var(--sky-50); color: var(--accent-text); font-weight: 700; }
+.pro-compare summary { cursor: pointer; min-height: 44px; padding: 12px 26px 12px 0; color: var(--accent-text); font-weight: 700; }
+.pro-compare details p { max-width: 78ch; }
+#link-scope { margin: 12px 0 0; }
+#manual-link { font-size: 1rem; width: 100%; min-height: 44px; }
+.pilot-sample { margin: 16px 0; }
+.pilot-sample img { display: block; border: 1px solid var(--line); border-radius: 8px; width: 100%; height: auto; }
+.pilot-sample figcaption { margin-top: 6px; }
+@media (max-width: 520px) {
+  .pro-compare th, .pro-compare td { padding: 11px 6px; font-size: .8rem; }
+  .pro-compare tbody th { font-size: .8rem; }
+  .pro-compare th:first-child { width: 35%; }
+}
 .memo-paper { margin: 26px 0; padding: clamp(20px,4vw,50px); }
 .memo-paper p { max-width: 73ch; }
 #copied:empty { display: none; }
@@ -577,7 +597,7 @@ details .faq-a p:last-child { margin-bottom: 0; }
   .res-breakdown li { gap: 8px; flex-wrap: wrap; }
 }
 @media print {
-  body:has(.memo-paper) :is(.announce,.site-header,.site-footer,.budget-head,.pilot-grid,.kit-box,.section.soft,.btn-row,#copied,.skip) { display: none !important; }
+  body:has(.memo-paper) :is(.announce,.site-header,.site-footer,.budget-head,.pilot-grid,.pro-compare,.kit-box,.section.soft,.btn-row,#link-scope,#manual-link,#copied,.skip) { display: none !important; }
   body:has(.memo-paper) .memo-paper { border: none; box-shadow: none; margin: 0; padding: 0; }
   body:has(.memo-paper), body:has(.memo-paper) .memo-paper { background: var(--white); color: var(--navy-900); }
   .memo-paper h2, .memo-paper p { color: inherit; }

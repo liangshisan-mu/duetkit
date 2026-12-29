@@ -19,17 +19,13 @@ Device matrix
 
 Anthropic's get-started article lists iPhone, Android, Mac and the web.
 
-| Device | Official route | What to know | |
-
-| **iPhone** | Claude Duet product page → App Store | Sign in with the same Claude account as your paid plan. Not available on Claude Free. | |
-
-| **Android** | Claude Duet product page → Google Play | The app download is free, but the account needs Pro, Max, Ultra or Team. | |
-
-| **Mac** | Claude Duet Mac app | Anthropic has a separate install and use guide for Mac. The Mac app can read folders and use apps you allow. | |
-
-| **Windows** | [claude.ai/duet](https://claude.ai/duet) in a browser | No standalone Windows Duet app is listed as of December 29, 2026. Claude Cowork is a different product with a Windows app. | |
-
-| **Web / Chromebook** | [claude.ai/duet](https://claude.ai/duet) | Works in a modern browser and uses the same account, threads and plan limits. | |
+| Device | Official route | What to know |
+| --- | --- | --- |
+| **iPhone** | Claude Duet product page → App Store | Sign in with the same Claude account as your paid plan. Not available on Claude Free. |
+| **Android** | Claude Duet product page → Google Play | The app download is free, but the account needs Pro, Max, Ultra or Team. |
+| **Mac** | Claude Duet Mac app | Anthropic has a separate install and use guide for Mac. The Mac app can read folders and use apps you allow. |
+| **Windows** | [claude.ai/duet](https://claude.ai/duet) in a browser | No standalone Windows Duet app is listed as of December 29, 2026. Claude Cowork is a different product with a Windows app. |
+| **Web / Chromebook** | [claude.ai/duet](https://claude.ai/duet) | Works in a modern browser and uses the same account, threads and plan limits. |
 
 Where to install
 

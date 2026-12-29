@@ -29,29 +29,11 @@ What changed
 
 Claude Duet is out of research preview. Here are the three dates that matter.
 
-|
-Date |
-What happened |
-What it meant for access |
-|
-
-|
-**Oct 21, 2026** |
-Claude Duet opened as a research preview |
-Waitlist; initially limited to the US |
-|
-
-|
-**Dec 10, 2026** |
-Claude Duet left research preview in more than 150 countries |
-Waitlist lifted; Pro, Max, Ultra and Team subscribers could sign in directly |
-|
-
-|
-**Dec 17, 2026** |
-Default activation for eligible Team organizations |
-Team admins could enable early or opt out; otherwise Duet switched on by default — with some exemptions. Owners can still turn it off. [Team rollout details →](https://duetkit.is-an.ai/team.html) |
-|
+| Date | What happened | What it meant for access |
+| --- | --- | --- |
+| **Oct 21, 2026** | Claude Duet opened as a research preview | Waitlist; initially limited to the US |
+| **Dec 10, 2026** | Claude Duet left research preview in more than 150 countries | Waitlist lifted; Pro, Max, Ultra and Team subscribers could sign in directly |
+| **Dec 17, 2026** | Default activation for eligible Team organizations | Team admins could enable early or opt out; otherwise Duet switched on by default — with some exemptions. Owners can still turn it off. [Team rollout details →](https://duetkit.is-an.ai/team.html) |
 
 Sources: Anthropic, "Work has a new rhythm with Claude Duet" (December 10, 2026); Anthropic Help Center, "Get started with Claude Duet" (updated December 29, 2026).
 

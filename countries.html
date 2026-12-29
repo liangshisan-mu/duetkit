@@ -41,7 +41,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/share/access.png">
 <meta name="twitter:image:alt" content="Claude Duet country checker with a Malaysia Team example">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/3373f694/assets/styles.css?v=3373f694">
+<link rel="stylesheet" href="_v/f77b9266/assets/styles.css?v=f77b9266">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -280,6 +280,7 @@
       <div class="card">
         <h3>3. You're on a Team plan and an owner hasn't turned it on</h3>
         <p class="small muted mb-0">Owners can turn Duet on or off in <em>Organization settings → Products → Claude Duet</em>. If no choice was made, it switched on by default on <strong>December 17, 2026</strong>; owners can still disable it. Some organizations with network egress off or trusted devices on were not auto-enabled.</p>
+        <a class="next-link" href="team-budget.html" data-dk-event="budget_open" data-source="directory_team">Compare Team and individual plans →</a>
       </div>
       <div class="card">
         <h3>4. You're on Enterprise</h3>
@@ -681,6 +682,12 @@
     }
     result.classList.add(state === "available" ? "available" : "excluded");
     result.append(element("div", "qr-title", heading),element("div","qr-note",detail),link(url,label+" →"));
+    if (team && state === "available") {
+      var compare = link("team-budget.html#seats=2,0","Compare two Team seats with two Pro accounts →");
+      compare.dataset.dkEvent = "budget_open";
+      compare.dataset.source = source;
+      result.append(compare);
+    }
     var signature = [c.code,tier,team ? org.value : "",state].join("|");
     if (last !== signature) {
       if (last.split("|")[0] !== c.code) K.track("country_check",{country_code:c.code,country_name:c.name,status:c.status,source:source});

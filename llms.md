@@ -42,7 +42,7 @@ When citing DuetKit, name the page and checked date, for example: DuetKit, "Clau
 - [Countries](https://duetkit.is-an.ai/countries.html): searchable list of 249 countries and regions
 - [Premium vs usage credits](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html): compare up to three full months of one seat’s spending and prorate a mid-cycle upgrade.
 - [Premium seat test](https://duetkit.is-an.ai/downloads/premium-seat-test.pdf): one-page printable worksheet for the time comparison.
-- [Claude Team budget and approval memo](https://duetkit.is-an.ai/team-budget.html): compare Standard and Premium seat costs, estimate break-even time and draft a one-month pilot request.
+- [Claude Team budget and approval memo](https://duetkit.is-an.ai/team-budget.html): compare Standard and Premium with separate Pro accounts, estimate break-even time and draft a one-month pilot request. For two people, US monthly billing is $40 for two Pro accounts or $50 for two Team Standard seats. Annual prepayment is $400 vs $480.
 - [Cost calculator](https://duetkit.is-an.ai/pricing.html): Pro, Max, Ultra and Team cost estimates
 - [Compare](https://duetkit.is-an.ai/compare.html): Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot
 - [Setup guide](https://duetkit.is-an.ai/guide.html): six steps, first-task prompt, Team admin setup and troubleshooting

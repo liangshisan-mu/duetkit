@@ -46,53 +46,15 @@ Endpoints
 
 Checked December 29, 2026 against Anthropic's Help Center and Claude pricing page.
 
-|
-Method |
-Path |
-Returns |
-|
-
-|
-`GET` |
-`/api/countries.json` |
-249 countries and regions with `code`, `name`, `status` (`available` 153 · `excluded` 32 · `other` 64), `note` and an optional guide `page`. |
-|
-
-|
-`GET` |
-`/api/pricing.json` |
-Claude Free, Pro, Max, Ultra, Team Standard/Premium and Enterprise prices in USD excluding tax, each with `includes_duet`. |
-|
-
-|
-`GET` |
-`/v1/countries.json` |
-Versioned alias of `/api/countries.json` — same payload, stable major-version path. |
-|
-
-|
-`GET` |
-`/v1/pricing.json` |
-Versioned alias of `/api/pricing.json`. |
-|
-
-|
-`GET` |
-`/openapi.json` |
-OpenAPI 3.1 document describing the versioned and unversioned endpoints. |
-|
-
-|
-`GET` |
-`/api.md` |
-Markdown API reference, plus `/api/llms.txt` for section-level discovery. |
-|
-
-|
-`GET` |
-`/.well-known/*` |
-AI Catalog, ARD manifest, RFC 9727 API catalog and Agent Skills index. |
-|
+| Method | Path | Returns |
+| --- | --- | --- |
+| `GET` | `/api/countries.json` | 249 countries and regions with `code`, `name`, `status` (`available` 153 · `excluded` 32 · `other` 64), `note` and an optional guide `page`. |
+| `GET` | `/api/pricing.json` | Claude Free, Pro, Max, Ultra, Team Standard/Premium and Enterprise prices in USD excluding tax, each with `includes_duet`. |
+| `GET` | `/v1/countries.json` | Versioned alias of `/api/countries.json` — same payload, stable major-version path. |
+| `GET` | `/v1/pricing.json` | Versioned alias of `/api/pricing.json`. |
+| `GET` | `/openapi.json` | OpenAPI 3.1 document describing the versioned and unversioned endpoints. |
+| `GET` | `/api.md` | Markdown API reference, plus `/api/llms.txt` for section-level discovery. |
+| `GET` | `/.well-known/*` | AI Catalog, ARD manifest, RFC 9727 API catalog and Agent Skills index. |
 
 ### Country status values
 

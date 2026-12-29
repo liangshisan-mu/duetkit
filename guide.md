@@ -140,19 +140,14 @@ Troubleshooting
 
 ## Claude Duet isn't working? Try this
 
-| Problem | Try this | |
-
-| Duet doesn't appear after signing in | Confirm you're on a paid plan billed in a supported country (not Free). Team members should ask an owner to enable it under Organization settings → Products. Update the app, or open claude.ai/duet on the web. | |
-
-| The morning brief or check-ins stopped | You may have hit your weekly limit. They resume when it resets. Routines keep running only if usage credits are on. You can turn proactive work off or on in Duet settings. | |
-
-| Mac app won't install or sign in | It needs Apple silicon and macOS 26.5+. Use the web on Intel or older Macs. Sign in with Google, email or SSO — if your account uses Sign in with Apple, use the email shown in Claude account settings. | |
-
-| A website isn't in the connector list | Ask Duet to use its cloud browser for that site. You may need to take over to complete login or checkout. | |
-
-| An action is waiting for approval | Open the approval request in Duet. Sending, paying, signing and deleting are designed to pause for your OK. You can add a standing rule for repeat actions. | |
-
-| A task seems ignored | Check the Tasks tab — shared to-dos may need you to mark them complete or give more context. | |
+| Problem | Try this |
+| --- | --- |
+| Duet doesn't appear after signing in | Confirm you're on a paid plan billed in a supported country (not Free). Team members should ask an owner to enable it under Organization settings → Products. Update the app, or open claude.ai/duet on the web. |
+| The morning brief or check-ins stopped | You may have hit your weekly limit. They resume when it resets. Routines keep running only if usage credits are on. You can turn proactive work off or on in Duet settings. |
+| Mac app won't install or sign in | It needs Apple silicon and macOS 26.5+. Use the web on Intel or older Macs. Sign in with Google, email or SSO — if your account uses Sign in with Apple, use the email shown in Claude account settings. |
+| A website isn't in the connector list | Ask Duet to use its cloud browser for that site. You may need to take over to complete login or checkout. |
+| An action is waiting for approval | Open the approval request in Duet. Sending, paying, signing and deleting are designed to pause for your OK. You can add a standing rule for repeat actions. |
+| A task seems ignored | Check the Tasks tab — shared to-dos may need you to mark them complete or give more context. |
 
 Still stuck? Walk through the [seven-point Claude Duet troubleshooting checklist](https://duetkit.is-an.ai/troubleshoot.html).
 

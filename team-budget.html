@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Claude Team Cost Calculator &amp; Pilot Approval Memo</title>
-<meta name="description" content="Compare Standard and Premium seats, monthly and annual costs and break-even hours. Draft a one-month Claude Team budget request with your numbers.">
+<meta name="description" content="Compare Claude Team vs Pro for 2 to 150 people. Check Standard and Premium seat costs, annual prepayment and break-even hours. Copy a free budget memo.">
 <link rel="canonical" href="https://duetkit.is-an.ai/team-budget.html">
 <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
 <link rel="alternate" type="text/markdown" href="https://duetkit.is-an.ai/team-budget.md">
@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="DuetKit">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Claude Team Cost Calculator &amp; Pilot Approval Memo">
-<meta property="og:description" content="Compare Standard and Premium seats, monthly and annual costs and break-even hours. Draft a one-month Claude Team budget request with your numbers.">
+<meta property="og:description" content="Compare Claude Team vs Pro for 2 to 150 people. Check Standard and Premium seat costs, annual prepayment and break-even hours. Copy a free budget memo.">
 <meta property="og:url" content="https://duetkit.is-an.ai/team-budget.html">
 <meta property="og:image" content="https://duetkit.is-an.ai/share/team-budget.png">
 <meta property="og:image:width" content="1200">
@@ -37,11 +37,11 @@
 <meta property="og:image:alt" content="Monthly cost example with eight Standard and two Premium seats">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Claude Team Cost Calculator &amp; Pilot Approval Memo">
-<meta name="twitter:description" content="Compare Standard and Premium seats, monthly and annual costs and break-even hours. Draft a one-month Claude Team budget request with your numbers.">
+<meta name="twitter:description" content="Compare Claude Team vs Pro for 2 to 150 people. Check Standard and Premium seat costs, annual prepayment and break-even hours. Copy a free budget memo.">
 <meta name="twitter:image" content="https://duetkit.is-an.ai/share/team-budget.png">
 <meta name="twitter:image:alt" content="Monthly cost example with eight Standard and two Premium seats">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/3373f694/assets/styles.css?v=3373f694">
+<link rel="stylesheet" href="_v/f77b9266/assets/styles.css?v=f77b9266">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CVE8RLJ3WK"></script>
 <script>
@@ -83,7 +83,7 @@
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "Claude Team Cost Calculator & Pilot Approval Memo",
-  "description": "Compare Standard and Premium seats, monthly and annual costs and break-even hours. Draft a one-month Claude Team budget request with your numbers.",
+  "description": "Compare Claude Team vs Pro for 2 to 150 people. Check Standard and Premium seat costs, annual prepayment and break-even hours. Copy a free budget memo.",
   "url": "https://duetkit.is-an.ai/team-budget.html",
   "operatingSystem": "Any",
   "applicationCategory": "BusinessApplication",
@@ -106,7 +106,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "What would a one-month pilot cost?",
-  "description": "Compare Standard and Premium seats, monthly and annual costs and break-even hours. Draft a one-month Claude Team budget request with your numbers.",
+  "description": "Compare Claude Team vs Pro for 2 to 150 people. Check Standard and Premium seat costs, annual prepayment and break-even hours. Copy a free budget memo.",
   "inLanguage": "en",
   "dateModified": "2026-12-29",
   "author": {
@@ -209,7 +209,7 @@
     <div class="breadcrumb"><a href="./">Home</a> / <a href="guides.html">Guides</a> / Team budget</div>
     <div class="eyebrow">Claude Team cost calculator</div>
     <h1>What would a one-month pilot cost?</h1>
-    <p class="lead">Compare two seat mixes. Find the time each person would need to save, then copy a budget request for your manager.</p>
+    <p class="lead">Compare Claude Team with separate Pro subscriptions. Check the time you need to save and copy a request for your manager.</p>
   </div>
 </section>
 <section class="section tight pilot-section">
@@ -223,6 +223,7 @@
           <label>Premium<input type="number" id="premium" min="0" max="150" step="1" value="2" inputmode="numeric"><span>$125 a month</span></label>
         </div>
         <div class="chips" aria-label="Example seat mixes">
+          <button type="button" class="chip" data-mix="2,0">2 Standard</button>
           <button type="button" class="chip" data-mix="5,0">5 Standard</button>
           <button type="button" class="chip" data-mix="8,2">8 + 2 Premium</button>
           <button type="button" class="chip" data-mix="27,3">27 + 3 Premium</button>
@@ -249,6 +250,30 @@
       </div>
     </div>
     <noscript><p>The figures shown are an example for eight Standard and two Premium seats. Turn on JavaScript to change the estimate.</p></noscript>
+    <section id="pro-compare" aria-labelledby="pro-title" class="card pro-compare">
+      <div class="eyebrow">Compare for the same headcount</div>
+      <h2 id="pro-title">Claude Team vs Pro for 10 people</h2>
+      <p id="pro-explain">Ten separate Pro subscriptions cost $200 a month. Moving everyone to Team Standard adds $50. Two Premium upgrades add another $200.</p>
+      <div class="table-wrap">
+        <table aria-labelledby="pro-title">
+          <thead><tr><th scope="col">Plan</th><th scope="col">One month</th><th scope="col">Annual upfront</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Separate Pro accounts</th><td id="pro-month">$200</td><td id="pro-year">$2,000</td></tr>
+            <tr><th scope="row">Team Standard only</th><td id="std-month">$250</td><td id="std-year">$2,400</td></tr>
+            <tr id="mix-row"><th scope="row" id="mix-label">8 Standard and 2 Premium</th><td id="mix-month">$450</td><td id="mix-year">$4,320</td></tr>
+            <tr><th scope="row">Extra vs Pro</th><td id="gap-month">+$250</td><td id="gap-year">+$2,320</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="pro-time" class="small">If everyone already has Pro, the extra $250 needs to save 5 more hours across the team at $50 per hour.</p>
+      <details id="pro-details">
+        <summary>What do two people get for the extra $10 a month?</summary>
+        <p>Two people pay $40 a month for two Pro subscriptions or $50 for two Standard seats. Prepaying for a year costs $400 or $480 respectively. The difference is $80 when both plans are prepaid.</p>
+        <p>Team adds centralized billing, member controls and SSO. One Standard seat offers 1.25 times the per-session usage of Pro. Weekly limits still apply. A paid Pro account already includes Duet in eligible countries.</p>
+        <p>Count one Pro account per person. A Team needs at least two members and the creator needs a business email address. When switching, check whether personal subscriptions stay active. This comparison assumes they end and excludes tax, credits and any overlap.</p>
+        <p><a href="https://claude.com/pricing">US pricing</a> · <a href="https://support.claude.com/en/articles/9266767-what-is-the-team-plan">Team features and limits</a> · <a href="https://support.claude.com/en/articles/9267247-get-started-with-the-team-plan">Team setup and existing subscriptions</a></p>
+      </details>
+    </section>
     <article id="memo" class="card memo-paper">
       <div class="eyebrow">A draft for your manager</div>
       <h2>One-month pilot request</h2>
@@ -260,7 +285,10 @@
       <div class="btn-row">
         <button class="btn btn-primary" id="copy" type="button">Copy request</button>
         <button class="btn btn-secondary" id="print" type="button">Print or save PDF</button>
+        <button class="btn btn-secondary" id="copy-mix" type="button" aria-describedby="link-scope">Copy seat mix link</button>
       </div>
+      <p class="small muted" id="link-scope">The link reopens this seat mix with the default hourly estimate. Your own rate stays on this device.</p>
+      <input type="text" id="manual-link" aria-label="Seat mix link for manual copying" readonly hidden>
       <p class="small muted" id="copied" role="status"></p>
     </article>
     <aside id="pilot-kit" class="kit-box">
@@ -275,6 +303,10 @@
         <summary>Preview the 30-day pilot kit · $9 planned price</summary>
         <div class="kit-preview-body">
           <h3>Why one upgrade fell short in the example</h3>
+          <figure class="pilot-sample">
+            <a href="share/seat-review-v1.png" target="_blank" rel="noopener" aria-label="Open the worked example at full size in a new tab"><img width="1047" height="324" loading="lazy" decoding="async" src="share/seat-review-v1.png" alt="Premium seat review in the sample spreadsheet. One upgrade fell short by $37.50 and the other covered its cost by $25."></a>
+            <figcaption class="tiny muted">From the worked Excel example. Select the image to see the full-size sheet.</figcaption>
+          </figure>
           <p>In our fictional ten-person example, the team spent $470 in cash and $75 in setup time. Six batches of work saved 11.8 hours after review, worth $590 at $50 per hour. That left $45 of time value above cost.</p>
           <p>One Premium seat saved only 75 minutes beyond Standard, worth $62.50 against a $100 upgrade. The example shows which seat to revisit and why the team total alone can hide it.</p>
           <ul>
@@ -380,6 +412,8 @@
   const fromPrice = /^#seats=(\d{1,3}),(\d{1,3})$/.exec(location.hash);
   function setMix(s,p) { el("standard").value=s; el("premium").value=p; }
   if (fromPrice) setMix(+fromPrice[1],+fromPrice[2]);
+  const shared = new URLSearchParams(location.search).get("utm_source")==="seat_link";
+  const source = shared ? "seat_link" : fromPrice ? "prefilled" : "budget";
   let timer, last;
   function update(initial) {
     clearTimeout(timer);
@@ -391,15 +425,29 @@
     el("input-error").textContent = error;
     el("input-error").hidden = !error;
     el("copied").textContent = "";
-    el("summary").hidden = el("memo").hidden = !!error;
+    el("manual-link").hidden = true;
+    el("manual-link").value = "";
+    el("summary").hidden = el("memo").hidden = el("pro-compare").hidden = !!error;
     if (error) return;
     const month = s*25 + p*125, yearly = (s*20+p*100)*12, extra = p*100;
     const mix = [s ? s+" Standard" : "", p ? p+" Premium" : ""].filter(Boolean).join(" and ");
     const time = hours(month / rate);
+    const proMonthly = 20*n, proAnnual = 200*n;
+    const abovePro = month - proMonthly;
+    const proMinutes = Math.ceil(abovePro*60/rate-1e-8);
+    const proTime = proMinutes < 60 ? proMinutes + (proMinutes === 1 ? " minute" : " minutes") : hours(abovePro/rate);
+    el("mix-row").hidden = !p;
     const minute = Math.ceil(month*60/(rate*n)-1e-8);
     const values = {
       "seat-total":seats(n)+" · one month", cost:usd(month), base:usd(n*25), increment:usd(extra),
       "monthly-year":usd(month*12), annual:usd(yearly), difference:usd(month*12-yearly),
+      "pro-title":"Claude Team vs Pro for "+n+" people",
+      "pro-explain":n+" individual Pro subscriptions cost "+usd(proMonthly)+" a month. Team Standard adds "+usd(n*5)+" for the group."+(p?" Upgrading "+seats(p)+" to Premium adds another "+usd(extra)+".":""),
+      "pro-month":usd(proMonthly), "pro-year":usd(proAnnual),
+      "std-month":usd(n*25), "std-year":usd(n*240),
+      "mix-label":mix,"mix-month":usd(month),"mix-year":usd(yearly),
+      "gap-month":"+"+usd(abovePro),"gap-year":"+"+usd(yearly-proAnnual),
+      "pro-time":"If Team replaces everyone’s Pro subscription, the extra "+usd(abovePro)+" a month needs to save "+proTime+" beyond Pro across the group at "+usd(rate)+" per hour.",
       threshold:"At "+usd(rate)+"/hour, break-even takes "+time+" across the team, about "+minute+(minute===1?" minute":" minutes")+" per person this month.",
       "increment-time":p ? "Each Premium upgrade adds $100 per month. At "+usd(rate)+" per hour, that seat would need to save "+hours(100/rate)+" beyond Standard." : "Start with Standard and note which tasks run into limits before adding Premium seats.",
       request:"Please approve "+usd(month)+" before tax for a one-month Claude Team pilot with "+mix+" seats. We will check billing eligibility and workspace permissions before starting.",
@@ -411,7 +459,7 @@
     if (initial) last = sig;
     if (sig !== last) timer = setTimeout(()=>{
       last = sig;
-      K.track("budget_calc",{source:fromPrice?"calculator":"budget",standard_seats:s,premium_seats:p});
+      K.track("budget_calc",{source:source,standard_seats:s,premium_seats:p});
     },800);
   }
   ["standard","premium","hourly"].forEach(id=>el(id).addEventListener("input",()=>update(false)));
@@ -430,6 +478,27 @@
     }
   });
   el("print").addEventListener("click",()=>{K.track("budget_memo",{method:"print_dialog"}); window.print();});
+  el("copy-mix").addEventListener("click",async()=>{
+    if (el("memo").hidden) return;
+    const link = new URL("team-budget.html",location.href);
+    link.search = "utm_source=seat_link&utm_medium=referral&utm_campaign=team_budget";
+    link.hash = "seats="+el("standard").valueAsNumber+","+el("premium").valueAsNumber;
+    const manual = el("manual-link");
+    try {
+      await navigator.clipboard.writeText(link.href);
+      el("copied").textContent = "Copied a link to the seat mix. It opens with the default hourly estimate.";
+      K.track("budget_link",{source:source});
+    } catch {
+      manual.hidden = false;
+      manual.value = link.href;
+      manual.focus();
+      manual.select();
+      el("copied").textContent = "Link selected. Use the Copy command on your device.";
+    }
+  });
+  el("pro-details").addEventListener("toggle",event=>{
+    if (event.target.open) K.track("pro_compare",{source:source});
+  });
   const interest = el("kit-interest");
   if (interest) interest.addEventListener("click",function(){
     K.track("kit_interest",{source:"team_budget",price_usd:9});

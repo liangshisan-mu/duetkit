@@ -37,7 +37,7 @@ Canonical list with page links: https://duetkit.is-an.ai/llms.txt
 
 - **Model choice**: Pro, Max and Ultra users can choose a model and effort level for their chats and tasks. On Team this depends on organization settings. The available models vary by plan. Briefs and scheduled work keep the defaults.
 - **Premium vs credits**: https://duetkit.is-an.ai/claude-team-premium-vs-credits.html compares Standard plus actual usage credits with Premium plus any residual credits. Use the same periods. Usage caps are not a spending history. The public worksheet is at https://duetkit.is-an.ai/downloads/premium-seat-test.pdf.
-- **Team budget**: https://duetkit.is-an.ai/team-budget.html generates a free, editable pilot request in the browser. Compare the cost of a mixed team with all Standard seats.
+- **Team budget**: https://duetkit.is-an.ai/team-budget.html generates a free, editable pilot request in the browser. Compare the cost of a mixed team with all Standard seats and with separate Pro subscriptions. For two people, use https://duetkit.is-an.ai/team-budget.html#seats=2,0. Sharing the mix excludes the custom hourly estimate.
 
 ## How to cite
 

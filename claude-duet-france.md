@@ -62,19 +62,14 @@ Cost check
 
 These are reference prices for Claude subscriptions. No listed tier currently opens Duet for this billing country.
 
-| Plan | Monthly billing | Annual billing | Includes Claude Duet? | |
-
-| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | No — regional restriction | |
-
-| **Claude Max** | $100 / month | — | No — regional restriction | |
-
-| **Claude Ultra** | $200 / month | — | No — regional restriction | |
-
-| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | No — regional restriction | |
-
-| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | No — regional restriction | |
-
-| **Claude Free** | $0 | — | **No** | |
+| Plan | Monthly billing | Annual billing | Includes Claude Duet? |
+| --- | --- | --- | --- |
+| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | No — regional restriction |
+| **Claude Max** | $100 / month | — | No — regional restriction |
+| **Claude Ultra** | $200 / month | — | No — regional restriction |
+| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | No — regional restriction |
+| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | No — regional restriction |
+| **Claude Free** | $0 | — | **No** |
 
 Prices in US dollars before applicable taxes. Confirm your final amount on [claude.com/pricing](https://claude.com/pricing).
 

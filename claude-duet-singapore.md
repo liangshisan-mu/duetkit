@@ -64,19 +64,14 @@ Cost check
 
 Duet has no separate subscription fee. On Team an owner must enable it.
 
-| Plan | Monthly billing | Annual billing | Includes Claude Duet? | |
-
-| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | Yes | |
-
-| **Claude Max** | $100 / month | — | Yes | |
-
-| **Claude Ultra** | $200 / month | — | Yes | |
-
-| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | Yes (2–150 seats) | |
-
-| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | Yes (2–150 seats) | |
-
-| **Claude Free** | $0 | — | **No** | |
+| Plan | Monthly billing | Annual billing | Includes Claude Duet? |
+| --- | --- | --- | --- |
+| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | Yes |
+| **Claude Max** | $100 / month | — | Yes |
+| **Claude Ultra** | $200 / month | — | Yes |
+| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | Yes (2–150 seats) |
+| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | Yes (2–150 seats) |
+| **Claude Free** | $0 | — | **No** |
 
 Prices in US dollars before applicable taxes. Confirm your final amount on [claude.com/pricing](https://claude.com/pricing).
 

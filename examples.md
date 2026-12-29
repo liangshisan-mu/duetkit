@@ -93,15 +93,12 @@ Guardrails
 
 ## What to check before letting a workflow run
 
-| Boundary | What Anthropic says | What you should do | |
-
-| Outbound messages | Duet is designed to ask before sending messages. | Keep “draft only” in early prompts; review recipients and tone. | |
-
-| Money and signatures | Asks before paying, signing or deleting; never trades securities or moves money between accounts. | Do not connect payment or banking apps for experiments. | |
-
-| Connected apps | Uses connectors already connected in Claude; you can disconnect apps in Claude settings. | Start with one mailbox or calendar; remove apps you do not use. | |
-
-| Team plans | Owners enable Duet; some network or trusted-device settings block default activation. | Read the [Team rollout checklist](https://duetkit.is-an.ai/team.html) before enabling for a whole workspace. | |
+| Boundary | What Anthropic says | What you should do |
+| --- | --- | --- |
+| Outbound messages | Duet is designed to ask before sending messages. | Keep “draft only” in early prompts; review recipients and tone. |
+| Money and signatures | Asks before paying, signing or deleting; never trades securities or moves money between accounts. | Do not connect payment or banking apps for experiments. |
+| Connected apps | Uses connectors already connected in Claude; you can disconnect apps in Claude settings. | Start with one mailbox or calendar; remove apps you do not use. |
+| Team plans | Owners enable Duet; some network or trusted-device settings block default activation. | Read the [Team rollout checklist](https://duetkit.is-an.ai/team.html) before enabling for a whole workspace. |
 
 Read the full [safety and permissions guide](https://duetkit.is-an.ai/safety.html) or [troubleshooting checklist](https://duetkit.is-an.ai/troubleshoot.html) if Duet is not appearing.
 

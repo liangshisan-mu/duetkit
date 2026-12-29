@@ -19,39 +19,12 @@ The four always-on agents
 
 All four can use a cloud computer and ask before consequential actions. Price and country lists differ a lot.
 
-| Agent | Price | Where it works | Best fit | |
-
-|
-**Claude Duet**
-Anthropic |
-$20/mo — included with Claude Pro, Max, Ultra and Team |
-153 countries. Not the UK, Switzerland or the EEA |
-Inbox, calendar and work admin inside the Claude ecosystem |
-|
-
-|
-**OpenAI Dots**
-ChatGPT |
-$20/mo — included with ChatGPT Plus, Pro and Business |
-UK, EEA and Switzerland since Dec 2, 2026 |
-Teams and builders already on ChatGPT |
-|
-
-|
-**Meta Muse**
-Meta |
-Free start; paid plans for more usage |
-US, Canada, Japan, Singapore, Australia, UK |
-Personal errands, shopping and bookings |
-|
-
-|
-**Grok Bot**
-X / xAI |
-X Premium+ or SuperGrok |
-Global rollout |
-People who already live in X Premium |
-|
+| Agent | Price | Where it works | Best fit |
+| --- | --- | --- | --- |
+| **Claude Duet** Anthropic | $20/mo — included with Claude Pro, Max, Ultra and Team | 153 countries. Not the UK, Switzerland or the EEA | Inbox, calendar and work admin inside the Claude ecosystem |
+| **OpenAI Dots** ChatGPT | $20/mo — included with ChatGPT Plus, Pro and Business | UK, EEA and Switzerland since Dec 2, 2026 | Teams and builders already on ChatGPT |
+| **Meta Muse** Meta | Free start; paid plans for more usage | US, Canada, Japan, Singapore, Australia, UK | Personal errands, shopping and bookings |
+| **Grok Bot** X / xAI | X Premium+ or SuperGrok | Global rollout | People who already live in X Premium |
 
 Prices exclude tax. Rival details checked against vendor pages and Fello AI's December 13 comparison — see the [full comparison and sources](https://duetkit.is-an.ai/compare.html).
 

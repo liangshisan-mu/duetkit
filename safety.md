@@ -41,15 +41,12 @@ Access map
 
 The more apps you connect, the more context it has — and the more you have to review.
 
-| Surface | What Duet can do | How to limit it | |
-
-| **Connected apps** | Uses connectors already connected in Claude, such as Gmail, Google Calendar, Google Drive and Slack, to prepare briefs, drafts and docs. | Start with one mailbox or calendar. Disconnect any app you no longer want from Claude settings. | |
-
-| **Cloud computer** | Runs in a virtual machine with its own browser; work can continue after you close your laptop. Can produce docs, decks, dashboards and prototypes. | Do not paste passwords or secrets into tasks. Ask it to avoid forms, purchases or account changes unless you are watching. | |
-
-| **Mac app** | Anthropic says the Mac app can read folders and use apps you allow. | Grant access only to the folders you need; skip the app and use the web version if you do not want local access. | |
-
-| **Team workspace** | Owners enable or opt out under Organization settings → Products → Claude Duet. Some network or trusted-device settings need an owner check. | Read the [Team rollout checklist](https://duetkit.is-an.ai/team.html) before enabling for everyone. | |
+| Surface | What Duet can do | How to limit it |
+| --- | --- | --- |
+| **Connected apps** | Uses connectors already connected in Claude, such as Gmail, Google Calendar, Google Drive and Slack, to prepare briefs, drafts and docs. | Start with one mailbox or calendar. Disconnect any app you no longer want from Claude settings. |
+| **Cloud computer** | Runs in a virtual machine with its own browser; work can continue after you close your laptop. Can produce docs, decks, dashboards and prototypes. | Do not paste passwords or secrets into tasks. Ask it to avoid forms, purchases or account changes unless you are watching. |
+| **Mac app** | Anthropic says the Mac app can read folders and use apps you allow. | Grant access only to the folders you need; skip the app and use the web version if you do not want local access. |
+| **Team workspace** | Owners enable or opt out under Organization settings → Products → Claude Duet. Some network or trusted-device settings need an owner check. | Read the [Team rollout checklist](https://duetkit.is-an.ai/team.html) before enabling for everyone. |
 
 Payments
 
