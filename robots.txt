@@ -83,6 +83,4 @@ Allow: /
 # statistics:   https://duetkit.is-an.ai/claude-duet-statistics.html
 # Every content page also has a Markdown twin (append .md to the page URL).
 
-Agentmap: https://duetkit.is-an.ai/.well-known/ai-catalog.json
-
 Sitemap: https://duetkit.is-an.ai/sitemap.xml
