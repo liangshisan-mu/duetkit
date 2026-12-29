@@ -38,9 +38,9 @@ Need Claude support? Contact Anthropic through its [Claude Duet help article](ht
 
 ## For data and API users
 
-If you use the [DuetKit JSON API](https://duetkit.is-an.ai/developers.html) or the [OpenAPI contract](https://duetkit.is-an.ai/openapi.json), bug reports about field names, status values or missing country pages are just as welcome in the issue tracker. The source data lives in `countries.js` and the pricing constants in `scripts/gen-api.mjs`.
+If you use the [DuetKit JSON API](https://duetkit.is-an.ai/developers.html) or the [OpenAPI contract](https://duetkit.is-an.ai/openapi.json), bug reports about field names, status values or missing country pages are just as welcome in the issue tracker. Please include the affected row or field from the [country data](https://duetkit.is-an.ai/api/countries.json) or [pricing data](https://duetkit.is-an.ai/api/pricing.json) so the issue can be reproduced.
 
-The site is open source at [github.com/liangshisan-mu/duetkit](https://github.com/liangshisan-mu/duetkit). Pull requests with factual corrections are welcome; changes must cite an Anthropic official source.
+The published site files are on GitHub at [github.com/liangshisan-mu/duetkit](https://github.com/liangshisan-mu/duetkit). For factual corrections, please include the official Anthropic source.
 
 ## Privacy
 

@@ -1,4 +1,4 @@
-/* DuetKit shared helpers: theme toggle, analytics events, navigation, country data. */
+/* DuetKit */
 (function () {
   "use strict";
 
@@ -101,7 +101,33 @@
     var OFFICIAL_COUNTRIES = "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet";
     var OFFICIAL_PRICING = "https://claude.com/pricing";
     var SITE = "https://duetkit.is-an.ai";
-    var NO_DATA = "Country data is not loaded on this page. Fetch " + SITE + "/api/countries.json or open " + SITE + "/countries.html.";
+    // Share one lazy GET. Keep searches local.
+    var loading;
+    function withCountryIndex(lookup) {
+      return function (args) {
+        if (api.matchCountries) return lookup(args);
+        if (!loading) {
+          loading = fetch("api/countries.json", {credentials: "omit"})
+            .then(function (response) {
+              if (!response.ok) throw new Error("Country data error");
+              return response.json();
+            })
+            .then(function (data) {
+              if (!data || !data.checked || !Array.isArray(data.countries) ||
+                  !data.countries.length || !data.countries.every(function (c) {
+                    return c && /^[A-Z]{2}$/.test(c.code) && typeof c.name === "string" &&
+                      ["available", "excluded", "other"].includes(c.status);
+                  })) throw new Error("Country data error");
+              setCountryIndex(data.countries, data.checked);
+            })
+            .catch(function () {
+              loading = null;
+              throw new Error("Retry or open " + SITE + "/countries.html.");
+            });
+        }
+        return loading.then(function () { return lookup(args); });
+      };
+    }
 
     var jobs = [
       {
@@ -116,15 +142,12 @@
           required: ["country"]
         },
         annotations: ANN,
-        execute: function (args) {
+        execute: withCountryIndex(function (args) {
           var q = String((args && args.country) || "").trim();
           if (!q) throw new Error("Provide a country name or ISO code.");
-          if (typeof api.matchCountries !== "function") {
-            throw new Error(NO_DATA);
-          }
           var list = api.matchCountries(q);
           if (!list.length) {
-            return { found: false, query: q, note: "Try a full country name or ISO code.", checked: CHECKED, source: SITE + "/countries.html" };
+            return { found: false, query: q, note: "Try a full country name or ISO code.", checked: api.countryChecked || CHECKED, source: SITE + "/countries.html" };
           }
           var c = api.resolveCountry(q);
           if (!c) return { found: false, choices: list.map(function (x) { return x.name; }), note: "Choose an exact country or code." };
@@ -136,11 +159,11 @@
             available: c.status === "available",
             label: api.statusLabel(c.status),
             note: c.note,
-            checked: CHECKED,
+            checked: api.countryChecked || CHECKED,
             source: SITE + "/countries.html",
             official_source: OFFICIAL_COUNTRIES
           };
-        }
+        })
       },
       {
         name: "search_duet_countries",
@@ -149,19 +172,16 @@
           type: "object",
           additionalProperties: false,
           properties: {
-            query: { type: "string", description: "Country name, alias or ISO code fragment. Leave empty to list by status." },
-            status: { type: "string", enum: ["all", "available", "excluded", "other"], description: "Status filter: available, excluded (UK, Switzerland, EEA), other, or all.", default: "all" },
-            limit: { type: "integer", minimum: 1, maximum: 50, description: "Maximum matches to return (1-50).", default: 10 }
+            query: { type: "string", description: "Country, alias or ISO code fragment." },
+            status: { type: "string", enum: ["all", "available", "excluded", "other"], description: "Excluded means UK, Switzerland or EEA.", default: "all" },
+            limit: { type: "integer", minimum: 1, maximum: 50, description: "Result limit.", default: 10 }
           }
         },
         annotations: ANN,
-        execute: function (args) {
+        execute: withCountryIndex(function (args) {
           var q = String((args && args.query) || "").trim();
           var status = (args && args.status) || "all";
           var limit = Math.max(1, Math.min(50, parseInt(args && args.limit, 10) || 10));
-          if (typeof api.matchCountries !== "function") {
-            throw new Error(NO_DATA);
-          }
           var list = q ? api.matchCountries(q) : api.countries.slice();
           if (status !== "all") list = list.filter(function (c) { return c.status === status; });
           return {
@@ -169,21 +189,21 @@
             status_filter: status,
             total_matches: list.length,
             matches: list.slice(0, limit).map(function (c) { return { code: c.code, name: c.name, status: c.status }; }),
-            checked: CHECKED,
+            checked: api.countryChecked || CHECKED,
             source: SITE + "/api/countries.json"
           };
-        }
+        })
       },
       {
         name: "estimate_claude_duet_cost",
-        description: "Calculate Claude seat costs in USD before tax. Compare monthly billing and annual prepayment.",
+        description: "Compare monthly and annual Claude prices in USD before tax.",
         inputSchema: {
           type: "object",
           additionalProperties: false,
           properties: {
-            plan: { type: "string", enum: ["free", "pro", "max", "ultra", "team-standard", "team-premium"], description: "Claude plan. free has no Claude Duet; team tiers are priced per seat." },
-            billing: { type: "string", enum: ["monthly", "annual"], description: "Billing cadence. Annual is offered for Pro, Team Standard and Team Premium only.", default: "monthly" },
-            seats: { type: "integer", minimum: 2, maximum: 150, description: "Seats for team plans (2-150). Ignored for individual plans.", default: 2 }
+            plan: { type: "string", enum: ["free", "pro", "max", "ultra", "team-standard", "team-premium"], description: "Claude plan or Team seat type." },
+            billing: { type: "string", enum: ["monthly", "annual"], description: "Annual for Pro or Team only.", default: "monthly" },
+            seats: { type: "integer", minimum: 2, maximum: 150, description: "Team seats only.", default: 2 }
           },
           required: ["plan"]
         },
@@ -194,7 +214,7 @@
           var seats = args && args.seats != null ? Number(args.seats) : 2;
           var out = { plan: plan, billing: billing, includes_duet: true, currency: "USD", excludes: "tax", checked: CHECKED, source: SITE + "/pricing.html", official_source: OFFICIAL_PRICING };
           if (plan === "free") {
-            return Object.assign(out, { billing: "monthly", monthly_usd: 0, annual_upfront_usd: 0, yearly_total_usd: 0, includes_duet: false, note: "Claude Free does not include Claude Duet. The cheapest plan with Duet is Claude Pro at $20/month." });
+            return Object.assign(out, { billing: "monthly", monthly_usd: 0, annual_upfront_usd: 0, yearly_total_usd: 0, includes_duet: false, note: "Free excludes Duet. Pro starts at $20/month." });
           }
           if (plan === "pro") {
             if (billing === "annual") return Object.assign(out, { monthly_usd: 20, monthly_equivalent_usd: 16.67, annual_upfront_usd: 200, yearly_total_usd: 200, annual_savings_usd: 40, note: "Annual prepayment." });
@@ -219,15 +239,15 @@
               annual_upfront_usd: billing === "annual" ? monthly * 12 : 0,
               yearly_total_usd: monthly * 12,
               annual_savings_usd: billing === "annual" ? (monthlyRate - annualRate) * seats * 12 : 0,
-              note: billing === "annual" ? "Annual billing is paid up front for 12 months." : "Billed monthly; switch to annual billing to save per seat."
+              note: billing === "annual" ? "Annual billing is paid up front for 12 months." : "Monthly billing."
             });
           }
-          throw new Error("Unknown plan. Use free, pro, max, ultra, team-standard or team-premium.");
+          throw new Error("Unknown plan.");
         }
       },
       {
         name: "get_claude_duet_quick_facts",
-        description: "Get checked facts and official sources for Claude Duet.",
+        description: "Claude Duet facts and official sources.",
         inputSchema: {
           type: "object",
           additionalProperties: false,
@@ -258,109 +278,114 @@
       try { mc.waitForToolsUntil(Promise.allSettled(pending)); } catch (e) { /* optional API */ }
     }
   }
-  registerWebMcpTools();
 
-  if (!window.DUET_COUNTRIES) return;
-  var raw = window.DUET_COUNTRIES;
-  var supported = new Set(raw.supported);
-  var excluded = new Set(raw.excluded);
-  var eea = new Set(raw.eea);
+  function pageCountries(raw) {
+    var supported = new Set(raw.supported);
+    var excluded = new Set(raw.excluded);
+    var eea = new Set(raw.eea);
 
-  var nameOverrides = {
-    US: "United States", GB: "United Kingdom", KR: "South Korea", KP: "North Korea",
-    RU: "Russia", VN: "Vietnam", TR: "Türkiye (Turkey)", CI: "Côte d'Ivoire", CZ: "Czechia",
-    CD: "DR Congo", CG: "Republic of the Congo", PS: "Palestine", TW: "Taiwan",
-    VA: "Vatican City", AE: "United Arab Emirates", BO: "Bolivia", BN: "Brunei", LA: "Laos",
-    MD: "Moldova", TZ: "Tanzania", VE: "Venezuela", IR: "Iran", SY: "Syria",
-    HK: "Hong Kong", MO: "Macao", PR: "Puerto Rico"
-  };
-  var displayNames = null;
-  try {
-    displayNames = new Intl.DisplayNames(["en"], { type: "region" });
-  } catch (e) { /* older browser */ }
+    var nameOverrides = {
+      US: "United States", GB: "United Kingdom", KR: "South Korea", KP: "North Korea",
+      RU: "Russia", VN: "Vietnam", TR: "Türkiye (Turkey)", CI: "Côte d'Ivoire", CZ: "Czechia",
+      CD: "DR Congo", CG: "Republic of the Congo", PS: "Palestine", TW: "Taiwan",
+      VA: "Vatican City", AE: "United Arab Emirates", BO: "Bolivia", BN: "Brunei", LA: "Laos",
+      MD: "Moldova", TZ: "Tanzania", VE: "Venezuela", IR: "Iran", SY: "Syria",
+      HK: "Hong Kong", MO: "Macao", PR: "Puerto Rico"
+    };
+    var displayNames = null;
+    try {
+      displayNames = new Intl.DisplayNames(["en"], { type: "region" });
+    } catch (e) { /* older browser */ }
 
-  function niceName(c) {
-    if (nameOverrides[c.code]) return nameOverrides[c.code];
-    if (displayNames) {
-      try { var n = displayNames.of(c.code); if (n && n !== c.code) return n; } catch (e) {}
+    function niceName(c) {
+      if (nameOverrides[c.code]) return nameOverrides[c.code];
+      if (displayNames) {
+        try { var n = displayNames.of(c.code); if (n && n !== c.code) return n; } catch (e) {}
+      }
+      return c.name;
     }
-    return c.name;
-  }
 
-  var countries = raw.all.map(function (c) {
-    var status = supported.has(c.code) ? "available" : (excluded.has(c.code) ? "excluded" : "other");
-    var note = "";
-    if (status === "available") note = "Included with Pro, Max, Ultra & Team";
-    if (status === "excluded") note = eea.has(c.code) ? "EEA — Anthropic is working on this region" : "Anthropic is working on this region";
-    if (status === "other") note = "Not on the official 153-country list";
-    if (c.code === "UA" && status === "available") note = "Available except Crimea, Donetsk, Kherson, Luhansk & Zaporizhzhia";
-    return { code: c.code, name: niceName(c), status: status, note: note };
-  }).sort(function (a, b) { return a.name.localeCompare(b.name, "en"); });
-
-  var aliases = {
-    "uk": "GB", "u k": "GB", "britain": "GB", "great britain": "GB", "england": "GB", "scotland": "GB", "wales": "GB",
-    "usa": "US", "us": "US", "u s": "US", "america": "US", "united states of america": "US",
-    "uae": "AE", "u a e": "AE", "holland": "NL", "the netherlands": "NL",
-    "republic of korea": "KR", "czech republic": "CZ",
-    "ivory coast": "CI", "cote d ivoire": "CI", "vatican": "VA", "holy see": "VA",
-    "russia": "RU", "turkey": "TR", "turkiye": "TR", "viet nam": "VN",
-    "cabo verde": "CV", "congo brazzaville": "CG", "congo kinshasa": "CD",
-    "congo democratic republic of drc": "CD", "democratic republic of the congo": "CD",
-    "saint kitts and nevis": "KN", "saint lucia": "LC", "saint vincent and the grenadines": "VC",
-    "drc": "CD", "palestinian territories": "PS", "hong kong": "HK", "macau": "MO"
-  };
-
-  function normalize(s) {
-    return (s || "").toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
-  }
-
-  function matchCountries(query) {
-    var q = normalize(query);
-    if (!q) return [];
-    var aliasCode = aliases[q];
-    var out = [];
-    countries.forEach(function (c) {
-      var n = normalize(c.name);
-      var code = c.code.toLowerCase();
-      var score = -1;
-      if (aliasCode && c.code === aliasCode) score = 100;
-      else if (code === q) score = 95;
-      else if (n === q) score = 90;
-      else if (n.indexOf(q) === 0) score = 80;
-      else if (n.indexOf(q) > -1) score = 60;
-      else if (code.indexOf(q) === 0) score = 40;
-      if (score >= 0) out.push({ c: c, score: score });
+    return raw.all.map(function (c) {
+      var status = supported.has(c.code) ? "available" : (excluded.has(c.code) ? "excluded" : "other");
+      var note = "";
+      if (status === "available") note = "Included with Pro, Max, Ultra & Team";
+      if (status === "excluded") note = eea.has(c.code) ? "EEA — Anthropic is working on this region" : "Anthropic is working on this region";
+      if (status === "other") note = "Not on the official 153-country list";
+      if (c.code === "UA" && status === "available") note = "Available except Crimea, Donetsk, Kherson, Luhansk & Zaporizhzhia";
+      return { code: c.code, name: niceName(c), status: status, note: note };
     });
-    out.sort(function (a, b) { return b.score - a.score || a.c.name.localeCompare(b.c.name, "en"); });
-    return out.map(function (x) { return x.c; });
   }
 
-  function byCode(code) {
-    return countries.find(function (c) { return c.code === code; });
-  }
+  function setCountryIndex(countries, checked) {
+    countries.sort(function (a, b) { return a.name.localeCompare(b.name, "en"); });
+    var aliases = {
+      "uk": "GB", "u k": "GB", "britain": "GB", "great britain": "GB", "england": "GB", "scotland": "GB", "wales": "GB",
+      "usa": "US", "us": "US", "u s": "US", "america": "US", "united states of america": "US",
+      "uae": "AE", "u a e": "AE", "holland": "NL", "the netherlands": "NL",
+      "republic of korea": "KR", "czech republic": "CZ",
+      "ivory coast": "CI", "cote d ivoire": "CI", "vatican": "VA", "holy see": "VA",
+      "russia": "RU", "turkey": "TR", "turkiye": "TR", "viet nam": "VN",
+      "cabo verde": "CV", "congo brazzaville": "CG", "congo kinshasa": "CD",
+      "congo democratic republic of drc": "CD", "democratic republic of the congo": "CD",
+      "saint kitts and nevis": "KN", "saint lucia": "LC", "saint vincent and the grenadines": "VC",
+      "drc": "CD", "palestinian territories": "PS", "hong kong": "HK", "macau": "MO"
+    };
 
-  function statusLabel(s) {
-    if (s === "available") return "Available";
-    if (s === "excluded") return "Not yet";
-    return "Not listed";
-  }
-
-  Object.assign(api, {
-    countries: countries,
-    supportedCount: supported.size,
-    excludedCount: excluded.size,
-    matchCountries: matchCountries,
-    resolveCountry: function (query) {
-      var q = normalize(query);
-      if (!q) return;
-      return byCode(aliases[q] || q.toUpperCase()) || countries.find(function (c) { return normalize(c.name) === q; });
-    },
-    byCode: byCode,
-    normalize: normalize,
-    statusLabel: statusLabel,
-    usd: function (n) {
-      return "$" + Number(n).toLocaleString("en-US", { maximumFractionDigits: 2, minimumFractionDigits: n % 1 === 0 ? 0 : 2 });
+    function normalize(s) {
+      return (s || "").toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
     }
-  });
-  window.DuetKit = api;
+
+    function matchCountries(query) {
+      var q = normalize(query);
+      if (!q) return [];
+      var aliasCode = aliases[q];
+      var out = [];
+      countries.forEach(function (c) {
+        var n = normalize(c.name);
+        var code = c.code.toLowerCase();
+        var score = -1;
+        if (aliasCode && c.code === aliasCode) score = 100;
+        else if (code === q) score = 95;
+        else if (n === q) score = 90;
+        else if (n.indexOf(q) === 0) score = 80;
+        else if (n.indexOf(q) > -1) score = 60;
+        else if (code.indexOf(q) === 0) score = 40;
+        if (score >= 0) out.push({ c: c, score: score });
+      });
+      out.sort(function (a, b) { return b.score - a.score || a.c.name.localeCompare(b.c.name, "en"); });
+      return out.map(function (x) { return x.c; });
+    }
+
+    function byCode(code) {
+      return countries.find(function (c) { return c.code === code; });
+    }
+
+    function statusLabel(s) {
+      if (s === "available") return "Available";
+      if (s === "excluded") return "Not yet";
+      return "Not listed";
+    }
+
+    Object.assign(api, {
+      countries: countries,
+      countryChecked: checked,
+      supportedCount: countries.filter(function (c) { return c.status === "available"; }).length,
+      excludedCount: countries.filter(function (c) { return c.status === "excluded"; }).length,
+      matchCountries: matchCountries,
+      resolveCountry: function (query) {
+        var q = normalize(query);
+        if (!q) return;
+        return byCode(aliases[q] || q.toUpperCase()) || countries.find(function (c) { return normalize(c.name) === q; });
+      },
+      byCode: byCode,
+      normalize: normalize,
+      statusLabel: statusLabel,
+      usd: function (n) {
+        return "$" + Number(n).toLocaleString("en-US", { maximumFractionDigits: 2, minimumFractionDigits: n % 1 === 0 ? 0 : 2 });
+      }
+    });
+  }
+
+  if (window.DUET_COUNTRIES) setCountryIndex(pageCountries(window.DUET_COUNTRIES));
+  registerWebMcpTools();
 })();

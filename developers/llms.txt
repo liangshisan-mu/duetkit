@@ -3,6 +3,7 @@
 > Developer section index. Last updated December 29, 2026.
 
 - [Developer guide](https://duetkit.is-an.ai/developers.html): quickstart, endpoints, WebMCP tools
+- [Agent Skills](https://duetkit.is-an.ai/developers.html#skills): preview the country, pricing and setup skills
 - [API reference (Markdown)](https://duetkit.is-an.ai/api.md)
 - [OpenAPI contract](https://duetkit.is-an.ai/openapi.json)
 - [Full site llms.txt](https://duetkit.is-an.ai/llms.txt)

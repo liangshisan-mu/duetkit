@@ -1,4 +1,4 @@
-# DuetKit API for developers and AI agents
+# Claude Duet API and Agent Skills
 
 > Source: https://duetkit.is-an.ai/developers.html · Unofficial Claude Duet reference · Last updated December 29, 2026
 
@@ -6,23 +6,71 @@
 
 Developer & AI agent docs
 
-Two free, read-only JSON endpoints for Claude Duet country availability and plan pricing — no API key, no sign-up, no rate-limit gate. Built so a script or an AI agent can answer "does Duet work here, and what does it cost?" in one request.
+Check a billing country or estimate your team’s subscription cost. Use the two public JSON files or read the instructions for your agent. No account or API key required.
+
+[Preview 3 skills](https://duetkit.is-an.ai/developers.html#skills)
+[Read the JSON examples](https://duetkit.is-an.ai/developers.html#quickstart)
+
+Agent Skills
+
+## Choose a skill for your agent
+
+Each file lists the sources to check and how to use them. Read the instructions before adding a skill to your agent.
+
+### Billing country
+
+“Our Team plan is billed in Malaysia. What should I ask the owner to check?”
+
+[Read country skill](https://duetkit.is-an.ai/.well-known/agent-skills/duetkit-country-availability/SKILL.md)
+
+### Team budget
+
+“We need eight Standard seats and two Premium seats. How much would we pay up front?”
+
+[Read pricing skill](https://duetkit.is-an.ai/.well-known/agent-skills/duetkit-pricing-calculator/SKILL.md)
+
+### Setup and limits
+
+“Do background check-ins use my weekly allowance? How can I tell if it will last until reset?”
+
+[Read guide skill](https://duetkit.is-an.ai/.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md)
+
+### List the skills in a terminal
+
+With Node.js and npm, the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) can preview all three names and descriptions. The `--list` flag skips installation of the skills. npm may ask to download the CLI.
+
+```
+npx skills add https://duetkit.is-an.ai --list
+```
+
+### Check the budget example
+
+At US list prices, the monthly bill is **$450** before tax. Paying annually costs **$4,320 up front**, saving $1,080 over twelve monthly bills if the seat mix stays the same.
+
+The annual rate is $20 per Standard seat and $100 per Premium seat per month. Multiply the monthly equivalent of $360 by 12.
+
+[Check the 10-seat estimate](https://duetkit.is-an.ai/team-budget.html#seats=8,2)
 
 ## Quickstart
 
-Everything is a plain `GET` returning `application/json`. The base URL is `https://duetkit.is-an.ai`.
+Make one `GET` request per file. Each returns `application/json`.
 
 ```
-curl -s https://duetkit.is-an.ai/api/countries.json curl -s https://duetkit.is-an.ai/api/pricing.json
+curl -s https://duetkit.is-an.ai/api/countries.json
+curl -s https://duetkit.is-an.ai/api/pricing.json
 ```
 
 Look up one country in Node.js 18+ or a browser:
 
 ```
-const data = await (await fetch( "https://duetkit.is-an.ai/api/countries.json" )).json(); const uk = data.countries.find(c => c.code === "GB"); console.log(uk.status, uk.note);
+const data = await (await fetch(
+"https://duetkit.is-an.ai/api/countries.json"
+)).json();
+const uk = data.countries.find(c => c.code === "GB");
+console.log(uk.status, uk.note);
 ```
 
-**Versioning.** Pin the major version in the path: `/v1/countries.json` and `/v1/pricing.json` serve the same immutable JSON as the unversioned `/api/*` aliases. A breaking change would ship under `/v2/`; the `checked` field inside each payload carries the data date.
+**Versioning.** Pin the major version in the path: `/v1/countries.json` and `/v1/pricing.json` follow the same schema as their `/api/` aliases. Values can change within a version. Read `checked` to see when the data was verified.
 
 ### Authentication
 
@@ -49,7 +97,7 @@ Checked December 29, 2026 against Anthropic's Help Center and Claude pricing pag
 | Method | Path | Returns |
 | --- | --- | --- |
 | `GET` | `/api/countries.json` | 249 countries and regions with `code`, `name`, `status` (`available` 153 · `excluded` 32 · `other` 64), `note` and an optional guide `page`. |
-| `GET` | `/api/pricing.json` | Claude Free, Pro, Max, Ultra, Team Standard/Premium and Enterprise prices in USD excluding tax, each with `includes_duet`. |
+| `GET` | `/api/pricing.json` | Individual and Team seat prices in USD before tax. These plans have an `includes_duet` flag. Enterprise has a separate pricing note and requires a private beta check. |
 | `GET` | `/v1/countries.json` | Versioned alias of `/api/countries.json` — same payload, stable major-version path. |
 | `GET` | `/v1/pricing.json` | Versioned alias of `/api/pricing.json`. |
 | `GET` | `/openapi.json` | OpenAPI 3.1 document describing the versioned and unversioned endpoints. |
@@ -64,17 +112,17 @@ Checked December 29, 2026 against Anthropic's Help Center and Claude pricing pag
 
 - `other` — not on Anthropic's official 153-country list (64 countries and regions).
 
-Eligibility follows the billing country of the paid Claude plan. DuetKit does not advise on circumventing regional availability.
+Use the country on the paid plan’s invoice. A supported billing country alone cannot confirm that the organization has enabled Duet. [Check the Malaysia Team example](https://duetkit.is-an.ai/countries.html#country=MY&plan=team).
 
 ### Pricing fields
 
-- `individual` — `price_monthly`, `annual_upfront`, `annual_effective_monthly`, `includes_duet`.
+- `individual` — look up `price_monthly` and `includes_duet` per plan. Pro also has `annual_upfront` and `annual_effective_monthly`.
 
 - `team.seats` — minimum 2, maximum 150 seats.
 
-- `team.standard` — $25/seat/month monthly, $20 annual.
+- `team.standard` — $25 per seat per month, or $20 per month billed annually.
 
-- `team.premium` — $125/seat/month monthly, $100 annual.
+- `team.premium` — $125 per seat per month, or $100 per month billed annually.
 
 - `enterprise` — custom pricing, billed annually, private beta.
 
@@ -84,7 +132,7 @@ Browser agents
 
 ## WebMCP tools registered in the page
 
-When a browser supports WebMCP, the shared `main.js` script exposes four read-only tools through `document.modelContext.registerTool`.
+A browser with WebMCP can call these four read-only tools. The two country tools filter the full list locally. If the page has no list yet, the first query fetches the public JSON file without sending your search text.
 
 ### check_duet_country_availability
 
@@ -108,7 +156,7 @@ Every indexable page has a Markdown version: replace `.html` with `.md` (for exa
 
 ## Source code and corrections
 
-The site is open on GitHub: [github.com/liangshisan-mu/duetkit](https://github.com/liangshisan-mu/duetkit). It includes `AGENTS.md` with build rules for coding agents, plus the generator scripts that produce the JSON endpoints and the AgentReady files.
+The site is open on GitHub: [github.com/liangshisan-mu/duetkit](https://github.com/liangshisan-mu/duetkit). The public repository contains the published HTML, browser scripts, JSON files and Markdown skills. The build scripts run in a separate workspace.
 
 DuetKit is independent and not affiliated with Anthropic. If an official page disagrees with this API, the official page is correct.
 

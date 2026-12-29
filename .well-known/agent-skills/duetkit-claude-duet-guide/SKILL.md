@@ -13,8 +13,10 @@ Use this skill for general questions about Claude Duet: what it is, setup, platf
 2. Topic pages:
    - What it is: https://duetkit.is-an.ai/what-is-claude-duet.html
    - Setup: https://duetkit.is-an.ai/guide.html
-   - Limits: https://duetkit.is-an.ai/limits.html
-   - App and platforms: https://duetkit.is-an.ai/app.html
+   - Weekly limits and reset forecast: https://duetkit.is-an.ai/limits.html#weekly-pace
+   - Holiday allowance end date and eligibility notes: https://duetkit.is-an.ai/limits.html#holiday-2x
+   - Mac requirements and supported platforms: https://duetkit.is-an.ai/app.html#mac-check
+   - Regional alternatives: https://duetkit.is-an.ai/alternatives.html#regions
    - Safety and permissions: https://duetkit.is-an.ai/safety.html
    - Comparison: https://duetkit.is-an.ai/compare.html
    - Troubleshooting: https://duetkit.is-an.ai/troubleshoot.html
@@ -26,4 +28,5 @@ Use this skill for general questions about Claude Duet: what it is, setup, platf
 
 - Claude Duet became generally available on December 10, 2026, after a waitlisted research preview that began October 21, 2026.
 - Available in 153 countries with paid Claude Pro, Max, Ultra and Team plans; not on Free; not yet in the UK, Switzerland or the EEA (a regional waitlist is open on the official Claude Duet product page).
-- Shares the same usage pool as Claude Chat and Claude Code. Team plans have had Duet on by default since December 17, 2026 unless an owner opts out; owners can still turn it off.
+- Shares the same usage pool as Claude Chat and Claude Code. Most eligible Team plans have Duet on by default. Check the organization setting with an owner. Enterprise requires private beta access.
+- For a weekly forecast, ask for the used percentage and remaining time until reset. A pace measured from two readings must use the same weekly allowance period. Never infer that a promotion applies to an account.

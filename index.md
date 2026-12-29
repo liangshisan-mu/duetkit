@@ -194,7 +194,7 @@ Free, read-only and no API key. Built so scripts and AI agents can answer Claude
 
 ### [Developer & AI agent docs](https://duetkit.is-an.ai/developers.html)
 
-Endpoints, quickstart examples, WebMCP browser tools and every discovery file in one place.
+[Preview three Agent Skills](https://duetkit.is-an.ai/developers.html#skills) for country checks, team budgets and setup, or use the JSON files directly.
 
 - [OpenAPI 3.1 contract](https://duetkit.is-an.ai/openapi.json) for the country and pricing endpoints
 
@@ -210,4 +210,4 @@ Endpoints, quickstart examples, WebMCP browser tools and every discovery file in
 
 - [AI Catalog manifest](https://duetkit.is-an.ai/.well-known/ai-catalog.json) and [Agent Skills index](https://duetkit.is-an.ai/.well-known/agent-skills/index.json)
 
-- Every page has a Markdown twin: add `.md` to the URL
+- For a Markdown copy, replace `.html` with `.md`

@@ -78,9 +78,10 @@ When the browser supports WebMCP, `assets/main.js` registers four read-only tool
 - https://duetkit.is-an.ai/api.md — Markdown API reference
 - https://duetkit.is-an.ai/.well-known/ai-catalog.json — AI Catalog manifest listing every machine-readable resource (ARD twin: /.well-known/ard.json)
 - https://duetkit.is-an.ai/.well-known/api-catalog — RFC 9727 API catalog
+- https://duetkit.is-an.ai/developers.html#skills — skill previews with a ten-seat example. CLI list only: `npx skills add https://duetkit.is-an.ai --list`
 - https://duetkit.is-an.ai/.well-known/agent-skills/index.json — Agent Skills Discovery index (v0.2.0)
 - https://duetkit.is-an.ai/llms.txt — concise site summary for LLMs (Markdown twin: /llms.md)
-- https://duetkit.is-an.ai/AGENTS.md — build/operating rules for coding agents working on the open-source repo (https://github.com/liangshisan-mu/duetkit)
+- https://duetkit.is-an.ai/AGENTS.md — build/operating rules for coding agents working on the public repo (https://github.com/liangshisan-mu/duetkit)
 - https://duetkit.is-an.ai/sitemap.xml — all indexable URLs
 - https://duetkit.is-an.ai/robots.txt — crawl rules (all crawlers welcome)
 - Markdown twins: every indexable page has a `.md` version and advertises it with `<link rel="alternate" type="text/markdown">` (for example `/index.md`, `/pricing.md`, `/countries.md`)

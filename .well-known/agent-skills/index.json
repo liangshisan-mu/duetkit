@@ -6,21 +6,21 @@
       "type": "skill-md",
       "description": "Answer questions about what Claude Duet is, how to set it up, its usage limits, safety model, supported platforms and how it compares with OpenAI Dots, Meta Muse and Grok Bot.",
       "url": "/.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md",
-      "digest": "sha256:3f1b266c70f6c3102382166415d5bfc457c50633401848e1ad7616abc41821e0"
+      "digest": "sha256:f4a3c69e6dfcf250173d85688c282dcd8efc5894c4e0384810db1d60e57bd251"
     },
     {
       "name": "duetkit-country-availability",
       "type": "skill-md",
       "description": "Check whether Claude Duet is available in a specific country or region using DuetKit's 249-country dataset (153 available, 32 not yet available, 64 not listed; checked December 29, 2026).",
       "url": "/.well-known/agent-skills/duetkit-country-availability/SKILL.md",
-      "digest": "sha256:f46662f9dcbb8b724af9f5fa06b65fb3c857347cdba34f9d0d3830e0c72bcd0a"
+      "digest": "sha256:89b2c25856810ab896b330e806d6a82e545de1b88a184813e0c1186f52ee53fb"
     },
     {
       "name": "duetkit-pricing-calculator",
       "type": "skill-md",
       "description": "Calculate or look up Claude plan prices (Pro, Max, Ultra, Team Standard/Premium, Enterprise) and check whether Claude Duet is included. USD, excluding tax, checked December 29, 2026.",
       "url": "/.well-known/agent-skills/duetkit-pricing-calculator/SKILL.md",
-      "digest": "sha256:68ffc9daca59c23d9f7da22cdbc462bc99b7bf3e3793aa4df56824c2da84e240"
+      "digest": "sha256:875907e944e83eaa97f35512cf60e765be66c5d06798787befa3d413b6232326"
     }
   ]
 }

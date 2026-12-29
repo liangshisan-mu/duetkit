@@ -3,24 +3,26 @@ name: duetkit-pricing-calculator
 description: Calculate or look up Claude plan prices (Pro, Max, Ultra, Team Standard/Premium, Enterprise) and check whether Claude Duet is included. USD, excluding tax, checked December 29, 2026.
 ---
 
-# Claude Duet cost and plan pricing
+# Estimate a Claude subscription or Team budget
 
-Use this skill when someone asks how much Claude Duet costs, which Claude plan includes it, or wants a monthly/annual or Team-seat estimate.
+Use this for subscription comparisons or an estimate of what a team would pay monthly and up front.
 
-## Steps
+## Inputs and sources
 
-1. Fetch `https://duetkit.is-an.ai/api/pricing.json` (free, GET, no API key).
-2. Read `individual` and `team`:
-   - Free: $0/month, Claude Duet NOT included.
-   - Pro: $20/month, or $200 up front annually (about $17/month listed, $16.67/month exact). Duet included.
-   - Max: $100/month. Duet included.
-   - Ultra: $200/month. Duet included.
-   - Team Standard: $25/seat/month monthly or $20/seat/month annually. 2–150 seats. Duet included.
-   - Team Premium: $125/seat/month monthly or $100/seat/month annually. Duet included.
-   - Enterprise: custom, annual billing, private beta.
-3. For Team estimates multiply seats by the per-seat price; annual total is the annual per-seat rate × seats × 12.
-4. Claude Duet has no separate fee. Prices are USD and exclude tax. Quote the `checked` date (2026-12-29). Point people to `https://duetkit.is-an.ai/pricing.html` for the interactive calculator.
+- Read [the current pricing file](https://duetkit.is-an.ai/api/pricing.json) once. Use its `checked` date, currency and exclusions. It is a public GET with no query parameters. Do the calculation locally. Do not send the team’s details or ask for credentials.
+- Ask for the plan and number of each seat type if they are missing. For Team, both counts must be whole and nonnegative, and their sum must be within `team.seats.min` and `team.seats.max`. Do not silently raise the seat count or assume every seat is Premium.
+- Use [Anthropic pricing](https://claude.com/pricing) if the file cannot be read or conflicts with a newer official price. State that the example uses US list prices before tax. Currency and taxes can vary by region.
 
-## Official source
+## Calculation
 
-https://claude.com/pricing
+1. For an individual, look up the plan in `individual`. Only quote an annual prepayment if `annual_available` is true. Use `annual_upfront`, never a rounded monthly equivalent times twelve.
+2. For Team, sum each count times its `monthly_per_seat` for the monthly bill. Sum each count times its `annual_per_seat` for the monthly equivalent under annual billing. Multiply that equivalent by twelve for cash due up front. Compare it with twelve monthly bills at the same seat mix.
+3. Label subscription estimates separately from taxes, credits, additional usage and mid-cycle adjustments. Enterprise has its own `note` and no universal Duet eligibility flag. Check private beta access with the account team.
+4. If the question is about using Duet, confirm the [billing country and plan conditions](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet). Free excludes Duet. Team also requires an enabled organization. Duet has no separate subscription fee on eligible plans.
+5. Return the assumptions, monthly bill, cash due for annual billing, yearly difference, data date and official source. If a manager needs a shareable approval request, the [budget tool](https://duetkit.is-an.ai/team-budget.html) can generate one without an account.
+
+## Worked example
+
+At US list prices checked on December 29, 2026, eight Standard and two Premium seats cost $450 per month, or $4,320 paid annually up front. Twelve monthly bills would total $5,400. The difference is $1,080 at an unchanged seat mix. [Reproduce the example](https://duetkit.is-an.ai/team-budget.html#seats=8,2). Recalculate from the latest file before reusing these figures.
+
+DuetKit is independent of Anthropic.

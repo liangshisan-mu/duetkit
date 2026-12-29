@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>DuetKit API &amp; Developer Docs — Claude Duet Data</title>
-<meta name="description" content="Free read-only JSON API for Claude Duet country availability and pricing, plus OpenAPI, llms.txt, Agent Skills and WebMCP tools for AI agents.">
+<title>Claude Duet API and Agent Skills for Teams | DuetKit</title>
+<meta name="description" content="Check Claude Duet billing countries and team costs with free JSON data. Preview three Agent Skills, review a 10-seat example or use the OpenAPI spec.">
 <link rel="canonical" href="https://duetkit.is-an.ai/developers.html">
 <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
 <link rel="alternate" type="text/markdown" href="https://duetkit.is-an.ai/developers.md">
@@ -28,28 +28,28 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DuetKit">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="DuetKit API &amp; Developer Docs — Claude Duet Data">
-<meta property="og:description" content="Free read-only JSON API for Claude Duet country availability and pricing, plus OpenAPI, llms.txt, Agent Skills and WebMCP tools for AI agents.">
+<meta property="og:title" content="Claude Duet API and Agent Skills for Teams | DuetKit">
+<meta property="og:description" content="Check Claude Duet billing countries and team costs with free JSON data. Preview three Agent Skills, review a 10-seat example or use the OpenAPI spec.">
 <meta property="og:url" content="https://duetkit.is-an.ai/developers.html">
 <meta property="og:image" content="https://duetkit.is-an.ai/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DuetKit API &amp; Developer Docs — Claude Duet Data">
-<meta name="twitter:description" content="Free read-only JSON API for Claude Duet country availability and pricing, plus OpenAPI, llms.txt, Agent Skills and WebMCP tools for AI agents.">
+<meta name="twitter:title" content="Claude Duet API and Agent Skills for Teams | DuetKit">
+<meta name="twitter:description" content="Check Claude Duet billing countries and team costs with free JSON data. Preview three Agent Skills, review a 10-seat example or use the OpenAPI spec.">
 <meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
 <meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/d0db9996/assets/styles.css?v=d0db9996">
+<link rel="stylesheet" href="_v/c1e889a6/assets/styles.css?v=c1e889a6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "DuetKit API and developer docs",
-  "name": "DuetKit API & Developer Docs",
+  "headline": "Claude Duet API and Agent Skills for Teams | DuetKit",
+  "name": "DuetKit API and Agent Skills",
   "url": "https://duetkit.is-an.ai/developers.html",
-  "description": "Public, read-only JSON API for Claude Duet country availability and pricing, plus OpenAPI, llms.txt, Agent Skills and WebMCP tools.",
+  "description": "Check Claude Duet billing countries and team costs with free JSON data. Preview three Agent Skills, review a 10-seat example or use the OpenAPI spec.",
   "inLanguage": "en",
   "dateModified": "2026-12-29",
   "author": {"@type": "Organization", "name": "DuetKit", "url": "https://duetkit.is-an.ai/"},
@@ -128,23 +128,73 @@
   </div>
 </header>
 
-<main id="main">
+<main id="main" class="api-docs">
 
 <section class="page-head">
   <div class="container">
     <div class="breadcrumb"><a href="./">Home</a> / Developers</div>
     <div class="eyebrow">Developer &amp; AI agent docs</div>
-    <h1>DuetKit API for developers and AI agents</h1>
-    <p class="lead">Two free, read-only JSON endpoints for Claude Duet country availability and plan pricing — no API key, no sign-up, no rate-limit gate. Built so a script or an AI agent can answer "does Duet work here, and what does it cost?" in one request.</p>
+    <h1>Claude Duet API and Agent Skills</h1>
+    <p class="lead">Check a billing country or estimate your team’s subscription cost. Use the two public JSON files or read the instructions for your agent. No account or API key required.</p>
+    <div class="btn-row mt-3">
+      <a class="btn btn-primary" href="#skills">Preview 3 skills</a>
+      <a class="btn btn-secondary" href="#quickstart">Read the JSON examples</a>
+    </div>
   </div>
 </section>
 
-<section class="section tight" style="padding-top:30px;">
+<section class="section tight" id="skills" aria-labelledby="skill-heading">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Agent Skills</div>
+        <h2 id="skill-heading">Choose a skill for your agent</h2>
+      </div>
+      <p class="muted">Each file lists the sources to check and how to use them. Read the instructions before adding a skill to your agent.</p>
+    </div>
+    <div class="grid grid-3 skill-cards">
+      <div class="card">
+        <h3>Billing country</h3>
+        <p>“Our Team plan is billed in Malaysia. What should I ask the owner to check?”</p>
+        <a class="btn btn-secondary" href=".well-known/agent-skills/duetkit-country-availability/SKILL.md" data-dk-event="skill_preview" data-source="country">Read country skill</a>
+      </div>
+      <div class="card">
+        <h3>Team budget</h3>
+        <p>“We need eight Standard seats and two Premium seats. How much would we pay up front?”</p>
+        <a class="btn btn-secondary" href=".well-known/agent-skills/duetkit-pricing-calculator/SKILL.md" data-dk-event="skill_preview" data-source="pricing">Read pricing skill</a>
+      </div>
+      <div class="card">
+        <h3>Setup and limits</h3>
+        <p>“Do background check-ins use my weekly allowance? How can I tell if it will last until reset?”</p>
+        <a class="btn btn-secondary" href=".well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md" data-dk-event="skill_preview" data-source="guide">Read guide skill</a>
+      </div>
+    </div>
+    <div class="skill-demo callout mt-3">
+      <div>
+        <h3>List the skills in a terminal</h3>
+        <p>With Node.js and npm, the <a href="https://github.com/vercel-labs/skills/blob/main/docs/commands.md" rel="noopener">Skills CLI</a> can preview all three names and descriptions. The <code>--list</code> flag skips installation of the skills. npm may ask to download the CLI.</p>
+        <pre class="prompt-box"><code id="skill-command">npx skills add https://duetkit.is-an.ai --list</code></pre>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="skill-copy" hidden>Copy preview command</button>
+          <span class="small" id="skill-note" role="status"></span>
+        </div>
+      </div>
+      <div>
+        <h3>Check the budget example</h3>
+        <p>At US list prices, the monthly bill is <strong>$450</strong> before tax. Paying annually costs <strong>$4,320 up front</strong>, saving $1,080 over twelve monthly bills if the seat mix stays the same.</p>
+        <p class="small muted">The annual rate is $20 per Standard seat and $100 per Premium seat per month. Multiply the monthly equivalent of $360 by 12.</p>
+        <a class="btn btn-secondary" href="team-budget.html#seats=8,2" data-dk-event="budget_open" data-source="skill_example">Check the 10-seat estimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" id="quickstart">
   <div class="container">
     <div class="two-col">
       <div>
         <h2>Quickstart</h2>
-        <p>Everything is a plain <code>GET</code> returning <code>application/json</code>. The base URL is <code>https://duetkit.is-an.ai</code>.</p>
+        <p>Make one <code>GET</code> request per file. Each returns <code>application/json</code>.</p>
         <pre class="prompt-box"><code>curl -s https://duetkit.is-an.ai/api/countries.json
 curl -s https://duetkit.is-an.ai/api/pricing.json</code></pre>
         <p>Look up one country in Node.js 18+ or a browser:</p>
@@ -153,7 +203,7 @@ curl -s https://duetkit.is-an.ai/api/pricing.json</code></pre>
 )).json();
 const uk = data.countries.find(c =&gt; c.code === "GB");
 console.log(uk.status, uk.note);</code></pre>
-        <p><strong>Versioning.</strong> Pin the major version in the path: <code>/v1/countries.json</code> and <code>/v1/pricing.json</code> serve the same immutable JSON as the unversioned <code>/api/*</code> aliases. A breaking change would ship under <code>/v2/</code>; the <code>checked</code> field inside each payload carries the data date.</p>
+        <p><strong>Versioning.</strong> Pin the major version in the path: <code>/v1/countries.json</code> and <code>/v1/pricing.json</code> follow the same schema as their <code>/api/</code> aliases. Values can change within a version. Read <code>checked</code> to see when the data was verified.</p>
       </div>
       <div class="card soft">
         <h3>Authentication</h3>
@@ -198,7 +248,7 @@ console.log(uk.status, uk.note);</code></pre>
           <tr>
             <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>GET</code></td>
             <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>/api/pricing.json</code></td>
-            <td style="padding:8px 10px;border-bottom:1px solid var(--line);">Claude Free, Pro, Max, Ultra, Team Standard/Premium and Enterprise prices in USD excluding tax, each with <code>includes_duet</code>.</td>
+            <td style="padding:8px 10px;border-bottom:1px solid var(--line);">Individual and Team seat prices in USD before tax. These plans have an <code>includes_duet</code> flag. Enterprise has a separate pricing note and requires a private beta check.</td>
           </tr>
           <tr>
             <td style="padding:8px 10px;border-bottom:1px solid var(--line);"><code>GET</code></td>
@@ -241,15 +291,15 @@ console.log(uk.status, uk.note);</code></pre>
           <li><code>excluded</code> — not yet available: the UK, Switzerland and the 30 EEA countries (32 total). No date announced.</li>
           <li><code>other</code> — not on Anthropic's official 153-country list (64 countries and regions).</li>
         </ul>
-        <p class="small muted" style="margin-top:12px;">Eligibility follows the billing country of the paid Claude plan. DuetKit does not advise on circumventing regional availability.</p>
+        <p class="small muted" style="margin-top:12px;">Use the country on the paid plan’s invoice. A supported billing country alone cannot confirm that the organization has enabled Duet. <a href="countries.html#country=MY&amp;plan=team">Check the Malaysia Team example</a>.</p>
       </div>
       <div class="card">
         <h3>Pricing fields</h3>
         <ul style="margin:0;padding-left:20px;display:grid;gap:8px;">
-          <li><code>individual</code> — <code>price_monthly</code>, <code>annual_upfront</code>, <code>annual_effective_monthly</code>, <code>includes_duet</code>.</li>
+          <li><code>individual</code> — look up <code>price_monthly</code> and <code>includes_duet</code> per plan. Pro also has <code>annual_upfront</code> and <code>annual_effective_monthly</code>.</li>
           <li><code>team.seats</code> — minimum 2, maximum 150 seats.</li>
-          <li><code>team.standard</code> — $25/seat/month monthly, $20 annual.</li>
-          <li><code>team.premium</code> — $125/seat/month monthly, $100 annual.</li>
+          <li><code>team.standard</code> — $25 per seat per month, or $20 per month billed annually.</li>
+          <li><code>team.premium</code> — $125 per seat per month, or $100 per month billed annually.</li>
           <li><code>enterprise</code> — custom pricing, billed annually, private beta.</li>
         </ul>
         <p class="small muted" style="margin-top:12px;">Claude Duet has no separate fee and is not included on the Free plan. Need an interactive estimate? Use the <a href="pricing.html">cost calculator</a>.</p>
@@ -265,7 +315,7 @@ console.log(uk.status, uk.note);</code></pre>
         <div class="eyebrow">Browser agents</div>
         <h2>WebMCP tools registered in the page</h2>
       </div>
-      <p class="muted">When a browser supports WebMCP, the shared <code>main.js</code> script exposes four read-only tools through <code>document.modelContext.registerTool</code>.</p>
+      <p class="muted">A browser with WebMCP can call these four read-only tools. The two country tools filter the full list locally. If the page has no list yet, the first query fetches the public JSON file without sending your search text.</p>
     </div>
     <div class="grid grid-2">
       <div class="card">
@@ -293,7 +343,7 @@ console.log(uk.status, uk.note);</code></pre>
     <div class="two-col">
       <div>
         <h2>Source code and corrections</h2>
-        <p>The site is open on GitHub: <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener">github.com/liangshisan-mu/duetkit</a>. It includes <code>AGENTS.md</code> with build rules for coding agents, plus the generator scripts that produce the JSON endpoints and the AgentReady files.</p>
+        <p>The site is open on GitHub: <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener">github.com/liangshisan-mu/duetkit</a>. The public repository contains the published HTML, browser scripts, JSON files and Markdown skills. The build scripts run in a separate workspace.</p>
         <p class="small muted">DuetKit is independent and not affiliated with Anthropic. If an official page disagrees with this API, the official page is correct.</p>
       </div>
       <div>
@@ -355,6 +405,28 @@ console.log(uk.status, uk.note);</code></pre>
   </div>
 </footer>
 
-<script src="_v/3558ba80/assets/main.js?v=3558ba80"></script>
+<script src="_v/ccc28686/assets/main.js?v=ccc28686"></script>
+<script>
+(function () {
+  var button = document.getElementById("skill-copy");
+  var cmd = document.getElementById("skill-command");
+  var note = document.getElementById("skill-note");
+  button.hidden = false;
+  button.addEventListener("click", async function () {
+    try {
+      await navigator.clipboard.writeText(cmd.textContent);
+      note.textContent = "Preview command copied.";
+      window.DuetKit.track("skill_list_copy", {source:"developers"});
+    } catch (_) {
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      var range = document.createRange();
+      range.selectNodeContents(cmd);
+      selection.addRange(range);
+      note.textContent = "Copy the selected command manually.";
+    }
+  });
+})();
+</script>
 </body>
 </html>

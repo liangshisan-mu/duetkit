@@ -8,14 +8,14 @@
 
 ## Authentication
 
-None. No API key, token, OAuth flow or account is required. Every endpoint is a public `GET` that returns JSON.
+None. Both data files are public JSON resources that can be read with a single `GET` per file.
 
 ## Endpoints
 
 | Method | Path | Description |
 |---|---|---|
 | GET | `/api/countries.json` | Availability of Claude Duet for 249 countries and regions: 249 total, 153 available, 32 not yet available, 64 not listed. |
-| GET | `/api/pricing.json` | Claude plan prices in USD excluding tax (Free, Pro, Max, Ultra, Team Standard, Team Premium, Enterprise) and whether each includes Claude Duet. |
+| GET | `/api/pricing.json` | Claude plan prices in USD excluding tax (Free, Pro, Max, Ultra, Team Standard, Team Premium, Enterprise) with Duet eligibility flags for individual and Team plans. Enterprise has a separate note. |
 | GET | `/openapi.json` | OpenAPI 3.1 contract describing both endpoints and their schemas. |
 | GET | `/api.md` | This Markdown reference. |
 | GET | `/.well-known/ai-catalog.json` | AI Catalog / ARD manifest listing every machine-readable resource. |
@@ -60,6 +60,8 @@ The host is a static object store. Only the documented paths return data; unknow
 
 ## For AI agents
 
+- Preview the three Agent Skills: https://duetkit.is-an.ai/developers.html#skills
+- List them without installing any skills: `npx skills add https://duetkit.is-an.ai --list`
 - Agent quick reference: https://duetkit.is-an.ai/agent.md
 - Page index: https://duetkit.is-an.ai/llms.txt
 - Developer guide: https://duetkit.is-an.ai/developers.html
