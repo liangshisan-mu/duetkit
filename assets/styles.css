@@ -643,3 +643,33 @@ details .faq-a p:last-child { margin-bottom: 0; }
   .country-lookup .dir-toolbar { padding-top: 8px; }
   .country-lookup .dir-tabs { display: grid; grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Weekly pace and device guidance */
+.pace-head { padding: 28px 0; }
+#weekly-pace, #mac-check { scroll-margin-top: 82px; }
+#weekly-pace { padding-top: 26px; }
+.pace-fields { display: flex; gap: 12px; margin: 14px 0 4px; }
+.pace-fields label { min-width: 0; flex: 1; font-size: .86rem; }
+.pace-fields input { display: block; min-height: 46px; margin-top: 5px; width: 100%; font-size: 16px; }
+.pace-fields input::placeholder { color: var(--muted); opacity: 1; }
+.pace-fields input[aria-invalid="true"] { border-color: var(--red-700); }
+#week-compare summary { color: var(--accent-text); cursor: pointer; min-height: 44px; font-size: .92rem; padding: 10px 0; font-weight: 700; }
+#pace-form .btn-row { margin: 12px 0; gap: 8px; }
+#pace-form .btn { min-height: 44px; }
+#pace-form .select-country { padding: 0 4px; }
+.pace-reading { padding: clamp(22px,3vw,34px); }
+.pace-reading progress { display: block; height: 16px; width: 100%; accent-color: var(--accent-text); margin: 15px 0; }
+.pace-reading > .tiny { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 13px; }
+.pace-method { margin-top: 26px; max-width: 80ch; font-size: .96rem; color: var(--ink-2); }
+.pace-method h2 { font-size: 1.28rem; }
+@media (max-width: 540px) {
+  .pace-head { padding: 18px 0; }
+  .pace-head h1 { font-size: 1.9rem; margin-bottom: 9px; }
+  .pace-head .lead { font-size: 1rem; }
+  #weekly-pace { padding-top: 16px; }
+  #pace-form { padding: 16px; }
+  .pace-fields { gap: 7px; }
+  .pace-fields label { font-size: .8rem; }
+  .pace-fields input { padding: 9px 7px; }
+  #pace-form .btn { padding-inline: 11px; }
+}

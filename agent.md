@@ -21,6 +21,7 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 | Instant country check | https://duetkit.is-an.ai/ | Status for one country as you type: Available / Not yet / Not listed |
 | Country directory | https://duetkit.is-an.ai/countries.html | Search + filter across 249 countries and regions |
 | Cost calculator | https://duetkit.is-an.ai/pricing.html | Monthly and annual cost for individual and Team plans |
+| Weekly usage calculator | https://duetkit.is-an.ai/limits.html#weekly-pace | Estimate remaining points per day or hour from one weekly usage bar. Two readings give a steady-pace scenario, without account access. |
 | Agent comparison | https://duetkit.is-an.ai/compare.html | Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot vs Gemini Agent |
 
 ## Key facts (as of December 29, 2026)
@@ -38,6 +39,9 @@ Canonical list with page links: https://duetkit.is-an.ai/llms.txt
 - **Model choice**: Pro, Max and Ultra users can choose a model and effort level for their chats and tasks. On Team this depends on organization settings. The available models vary by plan. Briefs and scheduled work keep the defaults.
 - **Premium vs credits**: https://duetkit.is-an.ai/claude-team-premium-vs-credits.html compares Standard plus actual usage credits with Premium plus any residual credits. Use the same periods. Usage caps are not a spending history. The public worksheet is at https://duetkit.is-an.ai/downloads/premium-seat-test.pdf.
 - **Team budget**: https://duetkit.is-an.ai/team-budget.html generates a free, editable pilot request in the browser. Compare the cost of a mixed team with all Standard seats and with separate Pro subscriptions. For two people, use https://duetkit.is-an.ai/team-budget.html#seats=2,0. Sharing the mix excludes the custom hourly estimate.
+
+- Verified Ultra accounts have a weekly limit with no five-hour session cap. https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan
+- The Mac app requires Apple silicon with macOS 26.5 or later. Other Macs can use the web app. https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac
 
 ## How to cite
 

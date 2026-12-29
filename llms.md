@@ -28,6 +28,8 @@ DuetKit summaries checked against Anthropic's official pages on December 29, 202
 - Q: What is Claude Duet? A: Anthropic's always-on work agent that sends scheduled briefs, checks connected apps, works in its own cloud computer and asks before consequential actions. Source: https://duetkit.is-an.ai/what-is-claude-duet.html
 - Q: Does Claude Duet work in the UK, Switzerland or the EEA? A: Not yet, as of December 29, 2026; eligibility follows the billing country of the paid plan. A regional waitlist is open on the official Claude Duet product page (claude.com/product/claude-duet). Source: https://duetkit.is-an.ai/countries.html
 - Q: Can Claude Duet buy things for me? A: Only with your approval per purchase. Link by Stripe works in the US, Brazil, Canada, Japan, Mexico and Singapore; Shop Pay works in the US; both are Pro, Max and Ultra features, and each approved purchase uses a one-time card capped at the approved amount. Source: https://duetkit.is-an.ai/safety.html
+- Q: Can I install Claude Duet on an Intel Mac? A: Use the web app. The Mac app needs Apple silicon and macOS 26.5 or newer. Source: https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac
+- Q: Can I have a Claude weekly limit without a five-hour session cap? A: Yes, verified Ultra accounts have weekly limits without a session cap. Source: https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan
 - Q: Which apps does Claude Duet have? A: Anthropic lists iPhone, Android, Mac and web (claude.ai/duet); no separate Windows app is listed as of December 29, 2026. Source: https://duetkit.is-an.ai/app.html
 - Q: How does Claude Duet usage count against limits? A: It shares the usage pool with Claude Chat and Claude Code; background briefs and check-ins count toward the weekly limit, not the 5-hour limit. Source: https://duetkit.is-an.ai/limits.html
 
@@ -57,7 +59,7 @@ When citing DuetKit, name the page and checked date, for example: DuetKit, "Clau
 - [Claude Duet review](https://duetkit.is-an.ai/review.html): documentation-based review, limits, and who should pay for Pro
 - [Is Claude Duet free?](https://duetkit.is-an.ai/free.html): Free-plan rules and the cheapest legitimate route
 - [Troubleshooting](https://duetkit.is-an.ai/troubleshoot.html): seven checks when Claude Duet is not showing up
-- [Usage limits](https://duetkit.is-an.ai/limits.html): shared quota, weekly vs 5-hour limits, and what pauses at the cap
+- [Usage limits](https://duetkit.is-an.ai/limits.html): weekly allowance calculator, two-reading pace estimate, five-hour session rules and what pauses at the cap
 - [Claude Duet alternatives](https://duetkit.is-an.ai/alternatives.html): OpenAI Dots, Meta Muse, Grok Bot and Claude Cowork for users in the UK, EEA or Switzerland
 - [Team plan rollout](https://duetkit.is-an.ai/team.html): Team admins: Duet is on by default since Dec 17, 2026 — how to turn it off or on
 - [Waitlist lifted](https://duetkit.is-an.ai/waitlist.html): global waitlist lifted Dec 10, 2026 — how to get access now, plus the regional waitlist for the UK, EEA and Switzerland
@@ -82,6 +84,9 @@ Not yet available (UK, Switzerland, EEA): the United Kingdom (https://duetkit.is
 
 ## Official sources
 
+- https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac
+- https://support.claude.com/en/articles/9797557-usage-limit-best-practices
+- https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan
 - https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
 - https://claude.com/pricing
 - https://claude.com/resources/articles/claude-duet-waitlist-lifted

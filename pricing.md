@@ -111,7 +111,7 @@ Claude Duet uses the same limits as Claude Chat, Claude Code and other Claude fe
 
 ### Background work = weekly limit
 
-The morning brief and check-ins count toward your **weekly** limit, not your 5-hour limit. Because Duet keeps working while you're away, you may reach the weekly cap sooner than with chat alone.
+The morning brief and check-ins count toward your **weekly** limit, not your 5-hour limit. Because Duet keeps working while you're away, you may reach the weekly cap sooner than with chat alone. [Will your weekly allowance last?](https://duetkit.is-an.ai/limits.html#weekly-pace)
 
 ### Bigger jobs cost more
 

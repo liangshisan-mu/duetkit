@@ -43,7 +43,7 @@ Official iPhone, Android, Mac and web routes, and what to use on Windows where t
 
 ### [Claude Duet app](https://duetkit.is-an.ai/app.html)
 
-Supported devices, install steps, app versus web app, and why Claude Duet can be missing after login.
+Check your Mac chip and macOS version, fix sign-in issues or open the web app on Windows.
 
 ### [Waitlist lifted](https://duetkit.is-an.ai/waitlist.html)
 
@@ -55,7 +55,7 @@ Why Claude Free does not include Duet, and the cheapest legitimate plan if you w
 
 ### [Claude Duet usage limits](https://duetkit.is-an.ai/limits.html)
 
-How Duet shares your Claude quota, why briefs count toward the weekly limit, and what pauses at the cap.
+Measure how fast the weekly bar is moving, estimate when you might hit the cap and see which work will pause.
 
 ### [Claude Duet alternatives](https://duetkit.is-an.ai/alternatives.html)
 

@@ -13,7 +13,7 @@ Checked against Anthropic's help center, December 29, 2026
 
 **Start from Anthropic's own product page.** The official entry point is [claude.com/product/claude-duet](https://claude.com/product/claude-duet). It links to the iPhone, Android and Mac apps. On any computer, including Windows, you can open the web app directly at [claude.ai/duet](https://claude.ai/duet).
 
-App download is free for iPhone, Android and Mac. On Windows and Chromebook, or any computer, open [claude.ai/duet](https://claude.ai/duet) in a browser. For the device-by-device comparison, see [which devices have a Claude Duet app →](https://duetkit.is-an.ai/app.html). Platform list checked against [Anthropic's Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet); confirm on the official page before installing.
+The iPhone, Android and Mac downloads are free. On a Mac, [check the chip and macOS version](https://duetkit.is-an.ai/app.html#mac-check) before installing. On Windows and Chromebook, or any computer, open [claude.ai/duet](https://claude.ai/duet) in a browser. For the device-by-device comparison, see [which devices have a Claude Duet app →](https://duetkit.is-an.ai/app.html). Platform list checked against [Anthropic's Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet); confirm on the official page before installing.
 
 Download → first task
 

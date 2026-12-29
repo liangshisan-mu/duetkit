@@ -1,17 +1,35 @@
-# Claude Duet app: where it is available on every device
+# Which Claude Duet app works on your device?
 
 > Source: https://duetkit.is-an.ai/app.html · Unofficial Claude Duet reference · Last updated December 29, 2026
 
 [Home](https://duetkit.is-an.ai/) / Claude Duet app
 
-Claude Duet apps
+Use the web app on Windows, Linux or an Intel Mac. For the Mac app you need Apple silicon and macOS 26.5 or later. The mobile apps are available through Anthropic’s download page.
 
-Claude Duet has official apps for iPhone, Android and Mac, plus a web app at claude.ai/duet. As of December 29, 2026, there is no separate Windows Duet app — Windows users open the web app.
+[Open Duet on the web ↗](https://claude.ai/duet)
+[Get the official apps ↗](https://claude.com/product/claude-duet)
 
-Official routes only
-Checked against Anthropic's help center, December 29, 2026
+Device requirements checked December 29, 2026
 
-**The short version:** iPhone, Android and Mac get apps. Windows and Chromebook users open [claude.ai/duet](https://claude.ai/duet) in a modern browser. All routes use the same Claude account and the same paid plan.
+## Can I install Claude Duet on this Mac?
+
+### Check the chip and macOS version
+
+Open the Apple menu and choose **About This Mac**. Look for the [chip or processor](https://support.apple.com/en-us/116943) and the macOS version.
+
+- **Apple silicon with macOS 26.5 or newer.** Use the Mac app or open Duet in your browser.
+
+- **Intel processor or an older macOS version.** Use the web app. The Mac installer requires both a supported chip and operating system.
+
+[Anthropic’s Mac installation guide](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac)
+
+### The installer works but sign-in fails
+
+If you created your account with Apple, use the email listed in your Claude account settings. Sign in with Apple is unavailable in the Duet Mac app.
+
+If your organization requires a particular browser for single sign-on, try Duet on the web in that browser. A Team owner must also enable Duet.
+
+[Check your plan and billing country](https://duetkit.is-an.ai/countries.html)
 
 Device matrix
 
@@ -23,7 +41,7 @@ Anthropic's get-started article lists iPhone, Android, Mac and the web.
 | --- | --- | --- |
 | **iPhone** | Claude Duet product page → App Store | Sign in with the same Claude account as your paid plan. Not available on Claude Free. |
 | **Android** | Claude Duet product page → Google Play | The app download is free, but the account needs Pro, Max, Ultra or Team. |
-| **Mac** | Claude Duet Mac app | Anthropic has a separate install and use guide for Mac. The Mac app can read folders and use apps you allow. |
+| **Mac** | Claude Duet Mac app | Requires Apple silicon and macOS 26.5 or later. [Check your Mac](https://duetkit.is-an.ai/app.html#mac-check). |
 | **Windows** | [claude.ai/duet](https://claude.ai/duet) in a browser | No standalone Windows Duet app is listed as of December 29, 2026. Claude Cowork is a different product with a Windows app. |
 | **Web / Chromebook** | [claude.ai/duet](https://claude.ai/duet) | Works in a modern browser and uses the same account, threads and plan limits. |
 
@@ -49,11 +67,11 @@ Both use the same Claude account, plan and usage pool.
 
 ### Use the app when…
 
-You want quick access from your phone, or you are on a Mac and want Duet to work with folders and apps you allow. The Mac app can read folders and use permitted apps; the phone apps are best for briefs, replies and approvals.
+You want quick access from your phone, or you are on a Mac and want Duet to work with folders and apps you allow. The Mac app can work with folders and apps you approve. On a phone you can check briefs, send replies and review approvals.
 
 ### Use the web app when…
 
-You are on Windows, Linux or a Chromebook, or you simply do not want to install anything. Open **claude.ai/duet** in a modern browser. The web app is also the official fallback if an app is unavailable in your region's store.
+You are on Windows, Linux or a Chromebook, or you simply do not want to install anything. Open **claude.ai/duet** in a modern browser. The billing country and plan requirements still apply on the web.
 
 Cost
 

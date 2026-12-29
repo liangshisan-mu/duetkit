@@ -1,17 +1,35 @@
-# Claude Duet usage limits: how your quota is actually spent
+# Will your Claude weekly limit last?
 
 > Source: https://duetkit.is-an.ai/limits.html · Unofficial Claude Duet reference · Last updated December 29, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Usage limits
 
-Usage limits
+Claude Duet uses the same allowance as Claude Chat and Claude Code. Morning briefs and check-ins use weekly capacity even while you’re away. They leave your five-hour session meter alone.
 
-Claude Duet has no separate meter. It draws from the same usage pool as Claude Chat and Claude Code — and proactive work counts toward your weekly limit, not the 5-hour one. Here is how the rules work in practice.
+## Weekly usage calculator
 
-Plain-English guide
-Checked against Anthropic's help center, December 29, 2026
+Open [Claude Settings → Usage](https://claude.ai/settings/usage). Use one **weekly** bar and the time until its reset. Enter days, hours or both.
 
-**In one sentence:** there is no “Duet quota” — Duet spends the same limits as the rest of your Claude plan, its background briefs and check-ins count against your **weekly** limit (not the 5-hour limit), and briefs and check-ins normally pause at the cap unless a Team admin allows usage credits for them.
+Compare with an earlier reading
+Use the same weekly bar, with no reset or plan change between readings. Leave this closed for a simple budget.
+
+The numbers stay in this tab. DuetKit cannot read your Claude account.
+
+Worked example
+
+## 72% used with two days left
+
+**28 percentage points remain.** That gives you 14 points per day until reset.
+
+If this bar was at 60% twelve hours ago, it has been rising by one point an hour. At that pace you’d hit the cap in 28 hours, 20 hours early.
+
+These estimates assume steady use. Workload, model and effort level can change your pace. The bar covers the whole account and cannot isolate Duet’s share.
+
+## How to read the estimate
+
+Subtract the percentage already used from 100. Divide the remaining points by the time left. With two readings, the change in points divided by hours elapsed gives a recent hourly rate. Divide the remaining points by that rate to estimate time to the cap.
+
+Use the all-models weekly bar for overall usage. If your plan shows a separate Fable bar, check it on its own. A verified Ultra account can have a weekly cap without a five-hour session bar. [Read the usage dashboard guide](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) · [Check the Ultra rules](https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan)
 
 The rules
 
@@ -19,15 +37,15 @@ The rules
 
 Anthropic's rules are short — the trick is knowing which limit each kind of work lands on.
 
-- **One shared pool.** Duet draws from the same limits as Claude Chat, Claude Code and other Claude features — including the 5-hour limit and weekly limits.
+- **One shared pool.** Duet draws from the same limits as Claude Chat, Claude Code and other Claude features — including weekly limits and any five-hour session limit on your account.
 
-- **Proactive work counts weekly, not 5-hourly.** The morning brief and background check-ins count against your weekly limit.
+- **Background usage.** Morning briefs and check-ins reduce your weekly allowance even if you never open the app.
 
 - **Big tasks cost more.** Financial models, slide decks, Fable 5.2 and higher effort levels use more quota than a simple brief or check-in.
 
 - **When you hit the cap:** briefs and check-ins normally pause until the reset. Team admins can let them use usage credits. Routines need credits to continue past a limit.
 
-- **The research preview gift is gone.** Anthropic's bonus limit reset for the research preview expired on December 15, 2026.
+- **One meter at a time.** A weekly reset and a session reset can fall at different times. Use the reset shown next to the bar that reached its limit.
 
 5-hour vs weekly
 
@@ -40,15 +58,15 @@ Both limits come from your Claude plan. Only the weekly one is affected by Duet'
 | Morning brief | No | **Yes** |
 | Background check-ins | No | **Yes** |
 | Big jobs — financial models, slide decks, higher effort levels | Can count | Uses more of the shared pool |
-| Claude Chat and Claude Code | Yes | Yes |
+| Claude Chat and Claude Code | Where a session limit applies | Yes |
 
-Source: Anthropic's “Get started with Claude Duet” help article and DuetKit's [setup guide](https://duetkit.is-an.ai/guide.html#limits) (checked December 29, 2026).
+Source: [Anthropic’s Duet usage rules](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) and DuetKit's [setup guide](https://duetkit.is-an.ai/guide.html#limits) (checked December 29, 2026).
 
 At the cap
 
 ## What happens when Claude Duet hits your limit
 
-The behaviour is deliberately quiet rather than error-heavy.
+Check the meter first, then review which jobs can draw on paid credits.
 
 ### Briefs and check-ins pause
 
@@ -92,7 +110,7 @@ Do Claude Duet briefs use my 5-hour limit?
 No. Background briefs and check-ins count toward your weekly limit, not the 5-hour limit. Duet still shares the same overall usage pool as Claude Chat and Claude Code.
 
 Does Claude Duet have its own separate quota?
-No. Claude Duet draws from the same usage limits as Claude Chat, Claude Code and other Claude features — including the 5-hour limit and weekly limits.
+No. Claude Duet draws from the same usage limits as Claude Chat, Claude Code and other Claude features — including weekly limits and any five-hour session limit on your account.
 
 Why did my Claude Duet morning brief stop?
 You may have hit your weekly limit. Briefs and check-ins normally pause until the reset. A Team admin may allow usage credits for them. Routines keep running only if usage credits are on. You can also turn proactive work off or on in Duet settings. [More checks →](https://duetkit.is-an.ai/troubleshoot.html)

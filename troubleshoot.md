@@ -41,11 +41,11 @@ Ask your workspace owner to check the Products setting. Owners can also decide w
 
 ### Have you hit your shared Claude usage limits?
 
-Claude Duet shares the same usage pool as Claude Chat and Claude Code, including the five-hour session limit and weekly limit. Background work such as the morning brief and check-ins counts toward the **weekly** limit.
+Claude Duet shares the same usage pool as Claude Chat and Claude Code, including weekly limits and any five-hour session limit. Background work such as the morning brief and check-ins counts toward the **weekly** limit.
 
 At the limit, briefs and check-ins normally pause until the reset. Check Settings → Usage. On Team, ask whether an admin has allowed usage credits for background work.
 
-[Read the usage rules](https://duetkit.is-an.ai/guide.html#limits)
+[Check my weekly pace](https://duetkit.is-an.ai/limits.html#weekly-pace)
 
 ### On a Mac? Check the app requirements.
 

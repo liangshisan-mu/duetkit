@@ -106,7 +106,7 @@ Usage limits
 
 ## How Claude Duet uses your quota
 
-- **One shared pool.** Duet draws from the same limits as Claude Chat, Claude Code and other Claude features — including the 5-hour limit and weekly limits.
+- **One shared pool.** Duet draws from the same limits as Claude Chat, Claude Code and other Claude features — including weekly limits and any five-hour limit that applies to your account.
 
 - **Proactive work counts weekly, not 5-hourly.** The morning brief and check-ins count against your weekly limit.
 
@@ -114,7 +114,7 @@ Usage limits
 
 - **When you hit the cap:** briefs and check-ins normally pause until the reset. Team admins can let them use usage credits. Routines need credits to continue past a limit.
 
-- **Research preview gift:** Anthropic's bonus limit resets for the preview expired on December 15, 2026.
+- **Before upgrading.** [Check your weekly usage pace](https://duetkit.is-an.ai/limits.html#weekly-pace) against the time left to reset.
 
 Know the edges
 
