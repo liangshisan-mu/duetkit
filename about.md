@@ -46,11 +46,11 @@ Transparency
 
 ## Sources behind every page
 
-Country eligibility and subscription prices were checked on December 29, 2026. Rival details rely on third-party reporting and may lag vendor changes.
+Country eligibility and subscription prices were checked on December 29, 2026. For each alternative, we link to the provider’s own plan rules and regional announcements.
 
 ### Official Claude sources
 
-- [Get started with Claude Duet — Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (updated Dec 29, 2026): 153-country list, platforms, Team setup, usage limits, safety rules.
+- [Get started with Claude Duet — Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (checked Dec 29, 2026) covers the 153-country list, platforms, Team setup, usage limits and safety.
 
 - [Claude pricing](https://claude.com/pricing): all plan prices, annual billing, credits, shared usage.
 

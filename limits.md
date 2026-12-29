@@ -15,6 +15,8 @@ Use the same weekly bar, with no reset or plan change between readings. Leave th
 
 The numbers stay in this tab. DuetKit cannot read your Claude account.
 
+[95% used with the holiday 2× boost? ↓](https://duetkit.is-an.ai/limits.html#holiday-2x)
+
 Worked example
 
 ## 72% used with two days left
@@ -30,6 +32,18 @@ These estimates assume steady use. Workload, model and effort level can change y
 Subtract the percentage already used from 100. Divide the remaining points by the time left. With two readings, the change in points divided by hours elapsed gives a recent hourly rate. Divide the remaining points by that rate to estimate time to the cap.
 
 Use the all-models weekly bar for overall usage. If your plan shows a separate Fable bar, check it on its own. A verified Ultra account can have a weekly cap without a five-hour session bar. [Read the usage dashboard guide](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) · [Check the Ultra rules](https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan)
+
+## 95% used during Claude’s holiday 2× offer?
+
+**That leaves 5 percentage points.** With exactly three days until reset, that’s about 1.67 points a day. The boost slows how quickly eligible activity fills the bar. It doesn’t erase earlier use or raise the displayed ceiling above 100%.
+
+Anthropic’s published window runs from Dec 21, 2026 at 11 am Pacific to Jan 3, 2027 at 4 pm Pacific. That cutoff is **Jan 4, 2027 at 00:00 UTC**. The separate one-time reset expired at 11:59 pm Pacific on Dec 24, 2026.
+
+Check your account before using the 2× estimate. Eligibility depends on the plan and the creation date of the account or organization. The promotion covers eligible plan limits. API use and paid credits stay outside the offer. [See Anthropic’s eligibility rules and exclusions](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion).
+
+When readings or the forecast span the cutoff, the calculator also models the same workload at half the normal meter rate during the offer and the normal rate afterward. For example, if the bar rose one point an hour during the boost and you have 12 points left with 4 boosted hours to go, those 12 points could last 8 hours. The first 4 hours use 4 points. The next 4 use 8.
+
+[Calculate with your own readings ↑](https://duetkit.is-an.ai/limits.html#weekly-pace)
 
 The rules
 
@@ -114,6 +128,9 @@ No. Claude Duet draws from the same usage limits as Claude Chat, Claude Code and
 
 Why did my Claude Duet morning brief stop?
 You may have hit your weekly limit. Briefs and check-ins normally pause until the reset. A Team admin may allow usage credits for them. Routines keep running only if usage credits are on. You can also turn proactive work off or on in Duet settings. [More checks →](https://duetkit.is-an.ai/troubleshoot.html)
+
+Does Claude’s holiday 2× offer reset a 95% weekly meter?
+No. With 95% used, 5 percentage points remain. During the published 2026 holiday offer, qualifying activity uses half the usual allowance. The one-time reset had its own Dec 24 deadline. Check the reset time beside your weekly bar.
 
 Did the research preview bonus limit expire?
 Yes. Anthropic's bonus limit reset for the research preview expired on December 15, 2026.

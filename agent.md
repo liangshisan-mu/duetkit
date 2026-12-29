@@ -41,6 +41,7 @@ Canonical list with page links: https://duetkit.is-an.ai/llms.txt
 - **Premium vs credits**: https://duetkit.is-an.ai/claude-team-premium-vs-credits.html compares Standard plus actual usage credits with Premium plus any residual credits. Use the same periods. Usage caps are not a spending history. The public worksheet is at https://duetkit.is-an.ai/downloads/premium-seat-test.pdf.
 - **Team budget**: https://duetkit.is-an.ai/team-budget.html generates a free, editable pilot request in the browser. Compare the cost of a mixed team with all Standard seats and with separate Pro subscriptions. For two people, use https://duetkit.is-an.ai/team-budget.html#seats=2,0. Sharing the mix excludes the custom hourly estimate.
 
+- The holiday scenario in https://duetkit.is-an.ai/limits.html#holiday-2x models only intervals crossing the announced Jan 3, 2027 at 4 pm PT cutoff. It assumes the same workload and an eligible plan throughout. It does not determine qualification or change the underlying meter. See https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion.
 - Verified Ultra accounts have a weekly limit with no five-hour session cap. https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan
 - The Mac app requires Apple silicon with macOS 26.5 or later. Other Macs can use the web app. https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac
 
