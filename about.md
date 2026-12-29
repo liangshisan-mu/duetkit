@@ -58,21 +58,21 @@ Country eligibility and subscription prices were checked on December 29, 2026. R
 
 - [Claude Duet product page](https://claude.com/product/claude-duet): features and positioning.
 
-### Third-party reporting & launches
+### Other providers’ documentation
 
-- [Fello AI — Claude Duet: Countries, Price, Mac App and How to Get It](https://felloai.com/pt/claude-duet/) (updated Dec 13, 2026).
+- OpenAI · [dots eligibility and usage](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)
 
-- [BetterClaw — Grok Bot vs Dots vs Muse: Price, Access and Which to Pick](https://www.betterclaw.io/blog/openai-dots-vs-meta-muse-vs-grok-bot) (updated Dec 11, 2026).
+- Meta · [Muse in the EU](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) and [the UK](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/)
 
-- [iThinkDifferent — Claude Duet Adds CarPlay Support and a Mac App](https://www.ithinkdiff.com/claude-duet-carplay-mac-app/) (Dec 13, 2026).
+- Grok · [Grok Bot plan eligibility](https://docs.grok.com/x-subscription/grok-bot)
 
-- TechTarget — Gemini Agent coverage (Dec 14, 2026). Google's Dec 9 announcement was used for the Gemini Agent callout; pricing was not verified.
+- Google · [personal Gemini agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) and [business rollout](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)
 
 ### Known limits of this site
 
 - We are not Anthropic. If the official help center disagrees with a page here, the official page is correct.
 
-- Rival comparisons use third-party reports where official pages were hard to verify; a detail such as Muse's country list or Dots' allowances may change without notice.
+- Our comparisons link to each provider’s documentation. A regional launch may be gradual, and your workspace administrator can restrict individual features.
 
 - The cost calculator covers consumer and Team plans only. Enterprise uses custom contracts and private beta access.
 

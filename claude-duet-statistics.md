@@ -78,16 +78,16 @@ Market comparison
 
 ## Claude Duet vs other always-on agents
 
-Rival details checked against vendor pages and Fello AI's December 13, 2026 comparison.
+Use the provider links below to check account eligibility. Prices shown are monthly US list prices before tax.
 
 | Agent | Starting price | Availability | Best for |
 | --- | --- | --- | --- |
 | **Claude Duet** | $20/mo via Claude Pro | 153 countries; not UK, EEA or Switzerland | Inbox, calendar and work admin |
-| OpenAI Dots | $20/mo via ChatGPT Plus | Reached UK, EEA and Switzerland on Dec 2, 2026 | Teams and builders already on ChatGPT |
-| Meta Muse | Free tier; paid plans for more usage | US, Canada, Japan, Singapore, Australia, UK | Personal errands, shopping and bookings |
-| Grok Bot | $30/mo via X Premium+ or SuperGrok | Global rollout; weekly usage pool | Users already on X Premium |
+| [OpenAI dots](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) | $20/mo via ChatGPT Plus | Eligible adults in the UK, EEA and Switzerland | Teams and builders already on ChatGPT |
+| [Meta Muse](https://duetkit.is-an.ai/alternatives.html#eu) | Free usage with optional paid plans | Includes adults in the UK and EU | Personal errands, shopping and bookings |
+| [Grok Bot](https://docs.grok.com/x-subscription/grok-bot) | $30/mo via The X Subscription Premium | Premium, Super and Ultra include it. Plus does not. | Teams splitting work across multiple bots |
 
-[See the full four-agent comparison →](https://duetkit.is-an.ai/compare.html)
+[Compare all four agents and see official sources →](https://duetkit.is-an.ai/compare.html)
 
 For writers and AI answers
 
@@ -132,7 +132,7 @@ As of December 29, 2026, plans billed in the United Kingdom, Switzerland and the
 
 ## Sources and method
 
-Every figure on this page comes from Anthropic's public documentation or from DuetKit's own tracking data. We do not estimate or extrapolate. If Anthropic changes a price, country list or date, update the checked date as well.
+Claude figures use Anthropic’s published documentation. The comparison uses each provider’s [plan and regional announcements](https://duetkit.is-an.ai/compare.html#sources). Availability can depend on the individual account.
 
 - [Anthropic Help Center — Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 

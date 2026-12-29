@@ -71,6 +71,7 @@ User-agent: YouBot
 Allow: /
 
 # LLM / agent resources
+# Regional alternatives: https://duetkit.is-an.ai/alternatives.html
 # Usage calculator: https://duetkit.is-an.ai/limits.html
 # Device guide: https://duetkit.is-an.ai/app.html
 # Team decision tool: https://duetkit.is-an.ai/team-budget.html

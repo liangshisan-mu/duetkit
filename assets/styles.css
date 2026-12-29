@@ -482,7 +482,8 @@ details .faq-a p:last-child { margin-bottom: 0; }
   .country-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 800px) {
-  .nav-links { display: none; }
+  .nav > nav, .nav-links { display: none; }
+  .nav-actions .nav-toggle, .nav-actions .theme-toggle { width: 44px; height: 44px; }
   .nav-toggle { display: inline-flex; }
   .grid-3 { grid-template-columns: 1fr; }
   .grid-2, .two-col { grid-template-columns: 1fr; }
@@ -673,3 +674,21 @@ details .faq-a p:last-child { margin-bottom: 0; }
   .pace-fields input { padding: 9px 7px; }
   #pace-form .btn { padding-inline: 11px; }
 }
+
+/* Leave both header controls visible on narrow phones. */
+@media (max-width: 370px) {
+  .site-header .nav { gap: 6px; }
+  .site-header .brand { gap: 6px; font-size: 1rem; }
+  .site-header .brand-mark { width: 30px; height: 30px; }
+  .site-header .brand small { padding-inline: 5px; margin-left: 0; }
+}
+
+/* Regional alternatives and first-party comparison table */
+.region-links .chip { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; color: var(--accent-text); }
+.region-choice { display: flex; flex-direction: column; }
+.region-choice .btn-row { margin-top: auto; }
+.region-choice:target { border-color: var(--accent-text); box-shadow: 0 0 0 3px var(--focus-ring-soft); background: var(--accent-soft); }
+#comparison .compare-table { min-width: 850px; table-layout: fixed; }
+#comparison .compare-table th[scope="row"] { white-space: normal; vertical-align: top; background: var(--surface-2); color: var(--heading); border-top: 1px solid var(--line); }
+#comparison + .section .callout { margin-bottom: 26px; }
+.sample-brief { margin: 14px 0 24px; padding: 16px 20px; border-left: 3px solid var(--accent-text); background: var(--accent-soft); color: var(--ink); }

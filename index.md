@@ -70,7 +70,7 @@ Every tool is free, works without an account, and runs locally in your browser. 
 
 [Country availability checker Search 249 countries and regions. See who's in, who's waiting, and why your billing country matters more than your location. Check your country](https://duetkit.is-an.ai/countries.html)
 [Claude Duet cost calculator Compare Pro, Max, Ultra and Team — monthly vs annual, 2 to 150 seats, Standard vs Premium. No invented fees or hidden fine print. Open the calculator](https://duetkit.is-an.ai/pricing.html)
-[Duet vs Dots, Muse & Grok Bot Four always-on agents launched within weeks of each other. Compare price, regions, platforms and where each one actually fits. See the comparison](https://duetkit.is-an.ai/compare.html)
+[Duet vs Dots, Muse & Grok Bot Compare subscription requirements and try the same fictional morning brief in two assistants. See the comparison](https://duetkit.is-an.ai/compare.html)
 
 30-second primer
 
@@ -94,11 +94,11 @@ It can read and draft on its own, but is designed to wait for approval before se
 
 Duet spends the same usage pool as Claude Chat and Claude Code. Background briefs and check-ins count toward your **weekly** limit (not the 5-hour limit). Bigger jobs use more. If you hit the limit, briefs and check-ins normally pause. Team admins may allow credits for them. Routines also require credits to continue.
 
-New agent landscape · Dec 2026
+Compare access
 
-## Four always-on agents. One is not always the right fit.
+## Which agent does your plan include?
 
-All four can use a cloud computer and ask before consequential actions. Pricing and country lists differ a lot.
+Your billing country matters for Duet. Other providers have their own regional and account rules.
 
 Claude ecosystem
 
@@ -114,49 +114,49 @@ Included with Claude Pro, Max, Ultra and Team.
 
 - Best for inbox, calendar and work admin
 
-ChatGPT ecosystem
+ChatGPT
 
-### OpenAI Dots
+### OpenAI dots
 
 $20/mo
 
-Included with ChatGPT Plus (also Pro and Business).
+US monthly price for Plus.
 
-- Reached UK, EEA and Switzerland on Dec 2
+- Eligible adults on Plus or Pro
 
-- Slack, Teams, Codex and specialist dots
+- Includes the UK, EEA and Switzerland
 
-- Best for teams and builders already on ChatGPT
+- Team access depends on workspace settings
 
-Meta ecosystem
+Meta
 
 ### Meta Muse
 
-Free start
+Free to start
 
-Free for most use; paid plans for more usage.
+Optional plans increase usage.
 
-- Live in US, Canada, Japan, Singapore, Australia, UK
+- Available to adults in the UK and EU
 
-- Personal errands, shopping and bookings
+- Web, iOS and Android
 
-- Best for everyday life tasks
+- Useful for planning errands and bookings
 
-X / xAI ecosystem
+The X Subscription
 
 ### Grok Bot
 
-X Premium+
+Premium
 
-Or SuperGrok.
+Also included on Super and Ultra.
 
-- Global rollout
+- Plus excludes Grok Bot
 
-- Uses a weekly usage pool
+- Uses the shared weekly allowance
 
-- Best if you already live in X Premium
+- Check older subscriptions separately
 
-Rival details checked against vendor pages and Fello AI's Dec 13 comparison; see the [full comparison and sources](https://duetkit.is-an.ai/compare.html). Prices exclude tax.
+US list prices exclude tax. [Compare plans and official sources](https://duetkit.is-an.ai/compare.html) or [see options for your region](https://duetkit.is-an.ai/alternatives.html#regions).
 
 Quick answers
 

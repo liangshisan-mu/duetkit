@@ -52,7 +52,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/share/access.png">
 <meta name="twitter:image:alt" content="DuetKit billing country and plan check with a Malaysia Team example">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/4c675e04/assets/styles.css?v=4c675e04">
+<link rel="stylesheet" href="_v/d0db9996/assets/styles.css?v=d0db9996">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -271,7 +271,7 @@
       <a class="card" href="compare.html">
         <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 4v16M16 4v16M4 8h4M16 8h4M4 16h4M16 16h4"/></svg></div>
         <h3>Duet vs Dots, Muse &amp; Grok Bot</h3>
-        <p class="small muted">Four always-on agents launched within weeks of each other. Compare price, regions, platforms and where each one actually fits.</p>
+        <p class="small muted">Compare subscription requirements and try the same fictional morning brief in two assistants.</p>
         <span class="card-link">See the comparison</span>
       </a>
     </div>
@@ -312,10 +312,10 @@
   <div class="container">
     <div class="section-head">
       <div>
-        <div class="eyebrow">New agent landscape · Dec 2026</div>
-        <h2>Four always-on agents. One is not always the right fit.</h2>
+        <div class="eyebrow">Compare access</div>
+        <h2>Which agent does your plan include?</h2>
       </div>
-      <p class="muted">All four can use a cloud computer and ask before consequential actions. Pricing and country lists differ a lot.</p>
+      <p class="muted">Your billing country matters for Duet. Other providers have their own regional and account rules.</p>
     </div>
     <div class="vs-grid">
       <div class="vs-card featured">
@@ -330,40 +330,40 @@
         </ul>
       </div>
       <div class="vs-card">
-        <div class="vs-tag">ChatGPT ecosystem</div>
-        <h3>OpenAI Dots</h3>
+        <div class="vs-tag">ChatGPT</div>
+        <h3>OpenAI dots</h3>
         <div class="vs-price">$20/mo</div>
-        <p>Included with ChatGPT Plus (also Pro and Business).</p>
+        <p>US monthly price for Plus.</p>
         <ul>
-          <li>Reached UK, EEA and Switzerland on Dec 2</li>
-          <li>Slack, Teams, Codex and specialist dots</li>
-          <li>Best for teams and builders already on ChatGPT</li>
+          <li>Eligible adults on Plus or Pro</li>
+          <li>Includes the UK, EEA and Switzerland</li>
+          <li>Team access depends on workspace settings</li>
         </ul>
       </div>
       <div class="vs-card">
-        <div class="vs-tag">Meta ecosystem</div>
+        <div class="vs-tag">Meta</div>
         <h3>Meta Muse</h3>
-        <div class="vs-price">Free start</div>
-        <p>Free for most use; paid plans for more usage.</p>
+        <div class="vs-price">Free to start</div>
+        <p>Optional plans increase usage.</p>
         <ul>
-          <li>Live in US, Canada, Japan, Singapore, Australia, UK</li>
-          <li>Personal errands, shopping and bookings</li>
-          <li>Best for everyday life tasks</li>
+          <li>Available to adults in the UK and EU</li>
+          <li>Web, iOS and Android</li>
+          <li>Useful for planning errands and bookings</li>
         </ul>
       </div>
       <div class="vs-card">
-        <div class="vs-tag">X / xAI ecosystem</div>
+        <div class="vs-tag">The X Subscription</div>
         <h3>Grok Bot</h3>
-        <div class="vs-price">X Premium+</div>
-        <p>Or SuperGrok.</p>
+        <div class="vs-price">Premium</div>
+        <p>Also included on Super and Ultra.</p>
         <ul>
-          <li>Global rollout</li>
-          <li>Uses a weekly usage pool</li>
-          <li>Best if you already live in X Premium</li>
+          <li>Plus excludes Grok Bot</li>
+          <li>Uses the shared weekly allowance</li>
+          <li>Check older subscriptions separately</li>
         </ul>
       </div>
     </div>
-    <p class="small muted mt-2">Rival details checked against vendor pages and Fello AI's Dec 13 comparison; see the <a href="compare.html">full comparison and sources</a>. Prices exclude tax.</p>
+    <p class="small muted mt-2">US list prices exclude tax. <a href="compare.html">Compare plans and official sources</a> or <a href="alternatives.html#regions" data-dk-event="alternatives_open" data-source="home_comparison">see options for your region</a>.</p>
   </div>
 </section>
 
@@ -672,6 +672,14 @@
     }
     result.classList.add(state === "available" ? "available" : "excluded");
     result.append(element("div", "qr-title", heading),element("div","qr-note",detail),link(url,label+" →"));
+    if (state === "excluded") {
+      var region = c.code === "GB" ? "uk" : c.code === "CH" ? "switzerland" :
+        ["IS","LI","NO"].includes(c.code) ? "eea-efta" : window.DUET_COUNTRIES.eea.includes(c.code) ? "eu" : "regions";
+      var optionsLink = link("alternatives.html#" + region, "Compare alternatives in " + c.name + " →");
+      optionsLink.dataset.dkEvent = "alternatives_open";
+      optionsLink.dataset.source = source;
+      result.append(optionsLink);
+    }
     if (team && state === "available") {
       var compare = link("team-budget.html#seats=2,0","Compare two Team seats with two Pro accounts →");
       compare.dataset.dkEvent = "budget_open";

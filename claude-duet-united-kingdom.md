@@ -54,9 +54,9 @@ Three practical options while Anthropic works on the region.
 
 Anthropic now offers a waitlist for the UK, Switzerland and the EEA on the official Claude Duet product page. Join it to hear when the region opens, and watch the help article for country-list changes. [Join the waitlist →](https://claude.com/product/claude-duet) [Help article →](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 
-### Try an agent that works here now
+### Which other agents are available?
 
-OpenAI Dots reached the UK with ChatGPT Plus on December 2, 2026, Meta Muse is live in the UK, and Grok Bot has a global rollout. [Claude Duet alternatives →](https://duetkit.is-an.ai/alternatives.html)
+Adults in the United Kingdom with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta also offers Muse with free usage for adults in the United Kingdom. Check each app before buying a second plan. [Check regional options and sources →](https://duetkit.is-an.ai/alternatives.html#uk)
 
 ### Skip the waiting game
 
@@ -95,7 +95,7 @@ Does a VPN make Claude Duet available in the United Kingdom?
 No. Eligibility follows the country your paid Claude plan is billed in, so a VPN or a different app store does not change it. DuetKit does not provide advice on circumventing regional availability.
 
 What can I use in the United Kingdom instead of Claude Duet?
-OpenAI Dots reached the UK with ChatGPT Plus on December 2, 2026, Meta Muse is live in the UK, and Grok Bot has a global rollout with X Premium+ or SuperGrok. Our comparison explains how each one differs from Claude Duet.
+Adults in the United Kingdom with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta also offers Muse with free usage for adults in the United Kingdom. Check each app before buying a second plan.
 
 More: [cost calculator](https://duetkit.is-an.ai/pricing.html) · [is Claude Duet free?](https://duetkit.is-an.ai/free.html) · [troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) · [usage limits](https://duetkit.is-an.ai/limits.html) · [alternatives](https://duetkit.is-an.ai/alternatives.html)
 

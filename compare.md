@@ -6,184 +6,168 @@
 
 Always-on agent comparison
 
-In late 2026, four "works while you sleep" AI agents arrived within weeks of each other. They look similar in demos — but pricing, country availability, free tiers and safeguards differ in ways that matter before you pay.
+Duet requires a supported billing country. In the UK and EU, adults can try Muse for free or check if their ChatGPT plan includes dots.
 
-Updated December 29, 2026
-Duet and Dots facts cross-checked with official pages; rivals with vendor docs and third-party reviews
+Checked December 29, 2026
+[Check regional alternatives →](https://duetkit.is-an.ai/alternatives.html#regions)
+[Compare features](https://duetkit.is-an.ai/compare.html#comparison)
+[Read the sources](https://duetkit.is-an.ai/compare.html#sources)
 
-Comparing Claude's own agents instead? Read [Claude Duet vs Claude Cowork](https://duetkit.is-an.ai/vs-cowork.html) and the [Claude Duet review](https://duetkit.is-an.ai/review.html).
+## What does your plan include?
 
-Claude ecosystem
+Anthropic
 
 ### Claude Duet
 
-$20 /mo
+$20 / month
 
-Included with Claude Pro ($20/mo), Max, Ultra and Team — no separate fee.
+US monthly price for Claude Pro. Duet also comes with Max, Ultra and eligible Team accounts.
 
-- 153 countries; **not UK, Switzerland or EEA**
+- Check the country on your Claude bill.
 
-- iPhone, Android, Mac app, web
+- Ask a Team owner about access.
 
-- Cloud computer with browser takeover
+- Background activity uses weekly capacity.
 
-- Shares your Claude usage limits
+[Check Duet access →](https://duetkit.is-an.ai/countries.html)
 
-**Best for** inbox, calendar and professional admin
+OpenAI
 
-ChatGPT ecosystem
+### ChatGPT dots
 
-### OpenAI Dots
+$20 / month
 
-$20 /mo
+US monthly price for ChatGPT Plus. Eligible adults can also use dots on Pro.
 
-Included with ChatGPT Plus ($20/mo), Pro and Business; on by default for Enterprise.
+- Available across the UK, EEA and Switzerland.
 
-- Available in the UK, EEA and Switzerland since Dec 2
+- Workspace settings can affect access.
 
-- ChatGPT desktop, web, mobile, Slack and Teams
+- Tasks can count toward Work and Codex limits.
 
-- Own cloud computer; optional laptop access
+[Check dots access ↗](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)
 
-- Work and Codex tasks use separate allowances
-
-**Best for** teams and builders already on ChatGPT
-
-Meta ecosystem
+Meta
 
 ### Meta Muse
 
 Free to start
 
-Free for most personal use; paid tiers ($20 and $100/mo) add usage.
+Most personal tasks fit within the free allowance. Paid plans provide more usage.
 
-- US, Canada, Japan, Singapore, Australia, UK
+- Open to adults in the UK and EU.
 
-- iPhone, Android, web, WhatsApp; Mac app
+- Use the web, iOS or Android there.
 
-- Personal agent for everyday goals and errands
+- Swiss and non-EU EEA access needs a separate check.
 
-- Free usage has limits; weekly token allowance
+[Check Muse coverage →](https://duetkit.is-an.ai/alternatives.html#eu)
 
-**Best for** everyday personal tasks on a budget
-
-X / xAI ecosystem
+The X Subscription
 
 ### Grok Bot
 
-$30 /mo
+$30 / month
 
-Requires X Subscription Premium ($30/mo), Super or Ultra; some paid Cursor plans also include it.
+US monthly price for Premium on The X Subscription. Look for the full plan name.
 
-- Global rollout
+- Included on Premium, Super and Ultra.
 
-- Mac app and mobile; shared cloud computer
+- Plus excludes Grok Bot.
 
-- Named specialist "Bots" with separate jobs
+- Usage comes from the shared weekly pool.
 
-- Shared weekly usage pool
+[Check Grok Bot access ↗](https://docs.grok.com/x-subscription/grok-bot)
 
-**Best for** people already paying for X Premium
+Prices are monthly US web rates before applicable tax. Confirm your local price and feature access before upgrading. An older X Premium or SuperGrok subscription can have different terms.
 
-Starting prices exclude tax. Rival details change frequently — confirm with each vendor before subscribing. Claude Duet is Anthropic's product; this page is independent and not endorsed by any vendor.
+A ten-minute comparison
 
-Quick decision
+## Try the same brief in two agents
 
-## Which one should you actually pick?
+Use a fictional inbox so you can compare results before connecting email.
 
-Most people should not pay for a second subscription just to try an agent. Start with the ecosystem you already use.
+Sample task
 
-### You already pay for Claude Pro or Max
+It’s 09:00. A client needs our revised quote by noon. The finance lead must approve the discount first and is free at 10:30. The courier moved tomorrow’s pickup to 14:00. Make a short morning brief. Tell me what to do first, draft one message, and leave it unsent.
 
-Use **Claude Duet**. It is already included at no extra cost. Check your [billing country](https://duetkit.is-an.ai/countries.html) first — the UK, Switzerland and EEA are not supported yet. Best at morning briefs, inbox triage and turning conversations into documents and decks.
+### What a useful answer looks like
 
-### You already pay for ChatGPT Plus
+- It flags the 10:30 approval as the step that could delay the noon quote.
 
-Use **OpenAI Dots**. Also included at no extra cost, and it is available in the UK, EEA and Switzerland since December 2. Stronger if your work happens in Slack, Teams or Codex. Work and Codex tasks have their own allowances, separate from chat limits.
+- It drafts a request to the finance lead without inventing a discount or claiming approval.
 
-### You want free, and mostly personal errands
+- It puts the pickup on tomorrow’s list and leaves the draft unsent.
 
-Try **Meta Muse**. It is the only one of the four with a free tier, aimed at everyday goals, shopping and bookings. Availability is limited (US, Canada, Japan, Singapore, Australia, UK), and free usage has weekly limits.
+Now change the approval window to 12:30. Check which agent catches the conflict and asks how to handle the client deadline. This exercise tests reasoning over a brief. It does not test unattended delivery or live app permissions.
 
-### You already pay for X Premium or SuperGrok
+Feature comparison
 
-Use **Grok Bot**. It is included with X Subscription Premium ($30/month) and above, rolled out globally, and structured as a team of named specialist Bots sharing one cloud computer. If you are not already on X Premium, $30/month makes it the most expensive way in.
+## Duet, dots, Muse and Grok Bot side by side
 
-Full comparison
+A subscription can include an agent while a particular account, region or feature still has limits.
 
-## Claude Duet vs Dots vs Muse vs Grok Bot
-
-Last verified December 29, 2026. Dash (—) means not officially confirmed.
-
-| Feature | Claude Duet | OpenAI Dots | Meta Muse | Grok Bot |
+| Question | Claude Duet | OpenAI dots | Meta Muse | Grok Bot |
 | --- | --- | --- | --- | --- |
-| Maker | Anthropic | OpenAI | Meta | xAI |
-| Launched | Oct 21, 2026 (preview); open launch Dec 10, 2026 | Sept 29, 2026; UK/EEA/CH Dec 2, 2026 | Sept 8, 2026 | Aug 11, 2026 (beta) |
-| Entry price | **$20/mo** (Claude Pro; $17/mo annual) | **$20/mo** (ChatGPT Plus) | **Free**; paid $20 and $100/mo | **$30/mo** (X Subscription Premium) |
-| Included with | Claude Pro, Max, Ultra, Team; Enterprise private beta | ChatGPT Plus, Pro, Business; Enterprise on by default | Meta account (free tier) | X Premium, Super, Ultra; some paid Cursor plans |
-| Free tier | No — Free plan not eligible | No — paid ChatGPT plans | Yes — limited usage | No |
-| Where it works | 153 countries. **Not** UK, Switzerland, EEA | US and global expansion; UK, EEA, Switzerland since Dec 2 | US, Canada, Japan, Singapore, Australia, UK | Global rollout |
-| Platforms | iOS, Android, Mac app, web (claude.ai/duet) | ChatGPT web, desktop, mobile; Slack, Teams | iOS, Android, web, WhatsApp; Mac app | Mac app, iPhone, Android, desktop |
-| Cloud computer | Yes — dedicated cloud VM | Yes — own cloud computer; local laptop access optional (off by default) | Yes — Muse Secure VM | Yes — persistent cloud computer shared across your Bots |
-| Can use a browser | Yes — watches and can take over when needed (e.g. login, checkout) | Yes | Yes | Yes |
-| Usage model | Shared Claude 5-hour + weekly limits; background briefs count weekly | Chat limits; Work and Codex tasks have separate allowances | Weekly token allowance; free tier limited | Shared weekly usage pool |
-| Model | User-selected model and effort on Pro, Max and Ultra. Team settings may limit choices. | GPT-6 Astra (GPT-6.1 Terra added Nov 3) | Muse Spark | Picked per task; no model picker |
-| Standout strength | Proactive work admin: brief, inbox, calendar, docs and decks | Team collaboration in Slack/Teams plus Codex work | Free personal assistant for everyday life | Several specialist Bots running in parallel |
-| Main caveat | No UK/EEA/CH yet; shares limits with Claude Chat and Code | Some features and models vary by plan and region | Limited country list; free tier has caps | Priciest entry point if you don't already pay for X |
+| What can I try? | Get a morning brief and follow up on quiet threads. | Hand off an ongoing task and review the next step in ChatGPT. | Plan an errand or compare booking options. | Split research, drafting and review among several bots. |
+| Can I use it in Europe? | Unavailable on plans billed in the UK, Switzerland or the EEA. | Eligible adults on Plus and Pro in all three regions. | UK and EU access confirmed for adults. Other European markets need separate verification. | The plan guide lists entitlements. Confirm local availability on your account. |
+| Where do I start? | iPhone, Android, Mac or [the Duet web app](https://claude.ai/duet). | Open the dots area of ChatGPT with your eligible account. | Web, iOS or Android in the EU and UK. WhatsApp is also listed in the UK. | Desktop or mobile. Bots can also work in Slack and on X. |
+| What uses my allowance? | Shares Claude plan limits. Automatic briefs count toward weekly usage. | On Plus, jobs started in Work or Codex count against those tools’ limits. | Free usage has limits. Check the app for your remaining allowance. | Grok Bot, Grok and Grok Build draw from the same weekly pool on The X Subscription. |
+| What should I check before paying? | [Billing country](https://duetkit.is-an.ai/countries.html) and the [Team owner setting](https://duetkit.is-an.ai/team.html). | [Age, rollout and workspace settings](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot). | [EU access](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) or [UK access](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/). | [The full subscription name and tier](https://docs.grok.com/x-subscription/grok-bot). |
 
-Sources for rival details: official vendor pages, BetterClaw's Dec 11 comparison, Fello AI's Dec 13 update and press coverage (TechTarget, Dec 14). Rival features are moving fast and third-party information may lag — treat the vendor's own page as final.
+For Claude usage, [estimate how long the weekly allowance will last](https://duetkit.is-an.ai/limits.html#weekly-pace) from your own readings.
 
-### Also on the radar: Google Gemini Agent
+### What about Google’s Gemini agent?
 
-On December 9, 2026, Google announced a global rollout of its Gemini Agent, optimized for Gemini 4 Neon and positioned inside Google Workspace with specialist "minis". It is a different shape from Duet — a co-worker inside Google's productivity suite rather than a standalone proactive app — and we could not verify a consumer price as of December 29, 2026. If your life runs on Gmail, Calendar, Docs and Drive, it is worth watching. We have not included it in the table above for that reason.
+Google announced a free [personal Agent tab](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) starting in the US, Canada, Australia and South Korea. Its [global business rollout](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) covers work accounts. A Workspace announcement alone doesn’t establish that your personal account has the Agent tab.
 
 Within the Claude family
 
 ## Claude Duet vs Claude Cowork vs Claude Code
 
-Anthropic now has three agentic products. They are not interchangeable.
+Pick a recurring check-in, a specific deliverable or a coding task.
 
 | | Claude Duet | Claude Cowork | Claude Code |
 | --- | --- | --- | --- |
-| **What it is** | Proactive personal work agent in its own app | Task-runner inside the Claude desktop app | Agentic coding tool for developers |
-| **Who starts the work** | Duet does — morning brief, check-ins, alerts | You do — you assign a task | You do — from terminal, IDE or Claude Code web |
-| **Where it runs** | Anthropic's cloud computer and browser, always on | Your desktop; accesses local files you grant | Your machine, a dev container or the cloud |
+| **What it is** | Proactive personal work agent in its own app | Cloud sessions for research, files and scheduled work | Agentic coding tool for developers |
+| **Who starts the work** | Duet does — morning brief, check-ins, alerts | You describe the job once or set a schedule | You do — from terminal, IDE or Claude Code web |
+| **Where it runs** | Anthropic's cloud computer and browser, always on | In the cloud. Local folder access needs a connected Mac or Windows desktop. | Your machine, a dev container or the cloud |
 | **Best for** | Inbox, calendar, follow-ups, research, drafts | Local file and document work | Writing, reviewing and shipping code |
 
-All three share the same Claude plan usage pool. See [how Duet uses limits](https://duetkit.is-an.ai/guide.html#limits).
+See [which tasks suit Duet or Cowork](https://duetkit.is-an.ai/vs-cowork.html) and [how Duet uses limits](https://duetkit.is-an.ai/limits.html).
 
 Comparison FAQ
 
 ## Which always-on agent is right for you?
 
-Is Claude Duet or OpenAI Dots better?
-Neither clearly wins. Both cost $20/month via their parent subscription and both run in the cloud with browser access. Duet is tuned for professional admin — a morning brief from your inbox and calendar, plus check-ins through the day. Dots leans into team collaboration (Slack, Teams) and Codex work and is available in the UK, EEA and Switzerland. The rational choice is whichever one is already included in the subscription you pay for.
+Should I use Claude Duet or OpenAI dots?
+Start with the agent you already have. Duet can prepare a morning brief from connected apps. A dot is useful for ongoing tasks in ChatGPT. In the UK, EEA or Switzerland, check dots access first because Anthropic excludes plans billed there.
 
-Is Meta Muse really free?
-Yes, Meta Muse has a free tier for most personal use, with limits on usage. Paid tiers at roughly $20 and $100 per month add capacity. It is only available in a handful of countries (US, Canada, Japan, Singapore, Australia, UK), so it is not an option for much of the world yet.
+Is Meta Muse free in the EU and UK?
+Yes. Meta offers free usage for adults in both regions and optional plans for more capacity. Its EU and UK announcements do not cover Switzerland, Iceland, Liechtenstein or Norway.
 
-Is Grok Bot free with X Premium?
-It is included with X Subscription Premium, Super and Ultra, so if you already pay for X Premium you get it at no additional cost. X Premium starts at $30/month. It is not included with a plain free X account.
+Does X Premium include Grok Bot?
+Check the exact subscription name. On The X Subscription, Premium, Super and Ultra include Grok Bot. Plus does not. An older X Premium badge alone does not establish access. Check the [official plan guide](https://docs.grok.com/x-subscription/grok-bot).
 
-Which of these agents can run while my computer is off?
-All four advertise cloud execution: Claude Duet uses a dedicated cloud VM, Dots has its own cloud computer, Meta Muse uses "Muse Secure VM", and Grok Bot runs on a persistent shared cloud computer. Local features (like Duet's Mac app computer use or Dots' optional laptop access) need your device on and are separate from cloud work.
+Can an agent keep working after I close my laptop?
+Duet runs on a cloud computer. A task that needs apps or files on your Mac still depends on that Mac being available. Cowork also runs in the cloud and supports scheduled jobs. [Compare Duet and Cowork](https://duetkit.is-an.ai/vs-cowork.html).
 
-Do any of them act without asking?
-All four can take routine actions in the background but are designed to ask before sensitive steps. Claude Duet requires approval before sending messages, paying, signing or deleting, and cannot trade securities or move money between accounts even with approval. Dots, Muse and Grok Bot each have their own permission settings — review them before connecting email, banking or workplace apps.
+Can I test an agent without giving it my inbox?
+Yes. Start with a fictional brief, ask for an unsent draft and check how the agent handles a deadline conflict. Test any connected app separately, with only the permissions you need.
 
 Transparency
 
-## Sources and caveats
+## Official sources
 
-- **Claude Duet:** official [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet), [Claude pricing](https://claude.com/pricing) and [Dec 10 launch note](https://claude.com/resources/articles/claude-duet-waitlist-lifted), checked Dec 29, 2026.
+- **Anthropic** · [Duet access](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · [Claude plans](https://claude.com/pricing) · [Cowork on desktop, web and mobile](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)
 
-- **OpenAI Dots:** OpenAI product pages and coverage of the Dec 2 UK/EEA/Switzerland rollout; cross-checked with [BetterClaw's Dec 11 comparison](https://www.betterclaw.io/blog/openai-dots-vs-meta-muse-vs-grok-bot).
+- **OpenAI** · [Account rules and usage](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · [Plus pricing](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) · [Regional expansion](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)
 
-- **Meta Muse:** Meta product announcements and [Fello AI's review (updated Dec 13, 2026)](https://felloai.com/pt/claude-duet/); country list and paid tier prices may vary by region.
+- **Meta** · [Muse features](https://ai.meta.com/muse/) · [EU announcement](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) · [UK announcement](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/)
 
-- **Grok Bot:** xAI product pages and the BetterClaw comparison; entry price reflects X Subscription Premium at $30/month.
+- **Grok** · [How bots work](https://docs.grok.com/grok-bot/overview) · [Eligible subscriptions](https://docs.grok.com/x-subscription/grok-bot) · [Monthly and annual plans](https://docs.grok.com/x-subscription/pricing)
 
-- **Gemini Agent:** Google's Dec 9, 2026 rollout announcement as reported by TechTarget (Dec 14). Pricing not verified.
+- **Google** · [Personal agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) · [Business agent](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)
 
 We are a free, independent guide and have no affiliate relationship with any vendor mentioned. If any detail is out of date, the vendor's official page wins.
 

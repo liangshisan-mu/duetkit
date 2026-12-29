@@ -48,9 +48,9 @@ Three practical options while Anthropic works on the region.
 
 Anthropic now offers a waitlist for the UK, Switzerland and the EEA on the official Claude Duet product page. Join it to hear when the region opens, and watch the help article for country-list changes. [Join the waitlist →](https://claude.com/product/claude-duet) [Help article →](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 
-### Try an agent that works here now
+### Which other agents are available?
 
-OpenAI Dots is available in the UK, EEA and Switzerland with ChatGPT Plus (since December 2, 2026), and Grok Bot has a global rollout. [Claude Duet alternatives →](https://duetkit.is-an.ai/alternatives.html)
+Adults in Sweden with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta also offers Muse with free usage for adults in Sweden. Check each app before buying a second plan. [Check regional options and sources →](https://duetkit.is-an.ai/alternatives.html#eu)
 
 ### Skip the waiting game
 
@@ -89,7 +89,7 @@ Does a VPN make Claude Duet available in Sweden?
 No. Eligibility follows the country your paid Claude plan is billed in, so a VPN or a different app store does not change it. DuetKit does not provide advice on circumventing regional availability.
 
 What can I use in Sweden instead of Claude Duet?
-OpenAI Dots is available in the UK, EEA and Switzerland with ChatGPT Plus (since December 2, 2026), and Grok Bot has a global rollout. Meta Muse is live in a smaller set of countries. Our comparison explains how each one differs from Claude Duet.
+Adults in Sweden with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta also offers Muse with free usage for adults in Sweden. Check each app before buying a second plan.
 
 More: [cost calculator](https://duetkit.is-an.ai/pricing.html) · [is Claude Duet free?](https://duetkit.is-an.ai/free.html) · [troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) · [usage limits](https://duetkit.is-an.ai/limits.html) · [alternatives](https://duetkit.is-an.ai/alternatives.html)
 

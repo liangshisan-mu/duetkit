@@ -1,87 +1,110 @@
-# Claude Duet alternatives: what to use when Duet isn't available
+# Claude Duet alternatives in the UK, EEA and Switzerland
 
 > Source: https://duetkit.is-an.ai/alternatives.html · Unofficial Claude Duet reference · Last updated December 29, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Alternatives
 
-Alternatives
+Eligible adults can use ChatGPT dots in all three regions. Meta Muse has free usage in the UK and EU. Upgrading Claude won’t open Duet for a bill from any of these regions.
 
-If your Claude plan is billed in the UK, Switzerland or the EEA — or you simply want a different always-on agent — these are the options that exist in December 2026, and which one fits your situation.
+[UK](https://duetkit.is-an.ai/alternatives.html#uk)
+[European Union](https://duetkit.is-an.ai/alternatives.html#eu)
+[Iceland, Liechtenstein & Norway](https://duetkit.is-an.ai/alternatives.html#eea-efta)
+[Switzerland](https://duetkit.is-an.ai/alternatives.html#switzerland)
 
-Comparison guide
-Rival details checked against vendor pages, December 29, 2026
+Checked December 29, 2026
+[Anthropic’s billing rule](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+[Check a different country](https://duetkit.is-an.ai/countries.html)
 
-**Quick answer:** Claude Duet is not available yet for paid plans billed in the UK, Switzerland or the EEA. [OpenAI Dots](https://duetkit.is-an.ai/compare.html) is already available in those regions with ChatGPT Plus (since December 2, 2026), Grok Bot has a global rollout, and Meta Muse is live in a handful of countries including the UK. If you are in a supported country and already pay for Claude, stick with Duet.
+Regional availability
 
-The four always-on agents
+## Which agents can you try where you live?
 
-## Claude Duet vs the alternatives at a glance
+The UK and Switzerland have separate rules. Three EEA countries are outside the EU.
 
-All four can use a cloud computer and ask before consequential actions. Price and country lists differ a lot.
+### United Kingdom
 
-| Agent | Price | Where it works | Best fit |
-| --- | --- | --- | --- |
-| **Claude Duet** Anthropic | $20/mo — included with Claude Pro, Max, Ultra and Team | 153 countries. Not the UK, Switzerland or the EEA | Inbox, calendar and work admin inside the Claude ecosystem |
-| **OpenAI Dots** ChatGPT | $20/mo — included with ChatGPT Plus, Pro and Business | UK, EEA and Switzerland since Dec 2, 2026 | Teams and builders already on ChatGPT |
-| **Meta Muse** Meta | Free start; paid plans for more usage | US, Canada, Japan, Singapore, Australia, UK | Personal errands, shopping and bookings |
-| **Grok Bot** X / xAI | X Premium+ or SuperGrok | Global rollout | People who already live in X Premium |
+You can try **Meta Muse** for free on the web, iOS, Android or WhatsApp. If you already have ChatGPT Plus or Pro, look for **dots** in ChatGPT before paying for more usage.
 
-Prices exclude tax. Rival details checked against vendor pages and Fello AI's December 13 comparison — see the [full comparison and sources](https://duetkit.is-an.ai/compare.html).
+[Muse in the UK ↗](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/) [Check dots access ↗](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)
 
-Which one?
+### European Union
 
-## Pick the alternative that fits your situation
+**Meta Muse** is available with free usage for adults in the EU on the web, iOS and Android. **OpenAI dots** is included with eligible ChatGPT Plus and Pro accounts across the EEA.
 
-Start from where you are billed and what you already pay for.
+[Muse in the EU ↗](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) [Check dots access ↗](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)
 
-### You're in the UK, EEA or Switzerland and already pay for ChatGPT Plus
+### Iceland, Liechtenstein and Norway
 
-**OpenAI Dots.** It is the closest like-for-like swap: an always-on agent at the same $20/month entry point, already live in your region since December 2, 2026, with Slack, Teams and Codex integrations.
+These countries are in the EEA and outside the EU. OpenAI covers the EEA for **dots** on eligible Plus and Pro accounts. Meta’s EU announcement leaves **Muse** access here unconfirmed.
 
-### You're in the UK and want an agent for personal life admin
+[Check dots access ↗](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) [EEA membership ↗](https://www.efta.int/eea-relations-eu/eea-institutions-two-pillar-structure/eea-efta-states)
 
-**Meta Muse.** It has a free start for most use — errands, shopping and bookings — and is live in the UK, US, Canada, Japan, Singapore and Australia. Good for trying an always-on agent without a subscription.
+### Switzerland
 
-### You already pay for X Premium+ or SuperGrok
+OpenAI names Switzerland separately and includes **dots** for eligible Plus and Pro users. Switzerland is outside the EU and EEA. Meta’s EU and UK announcements leave Swiss **Muse** access unconfirmed.
 
-**Grok Bot.** It is in global rollout, uses a weekly usage pool and costs nothing extra if you are already on X Subscription Premium.
+[Check dots access ↗](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) [Swiss status in EFTA ↗](https://www.efta.int/eea-relations-eu/eea-institutions-two-pillar-structure/eea-efta-states)
 
-### You're in a supported country with Claude Pro or higher
+A regional announcement may cover only certain accounts or features. Check the account you intend to use. [See Meta’s Muse product page](https://ai.meta.com/muse/).
 
-**Claude Duet** is already included — there is nothing extra to buy. Check your country with the [country checker](https://duetkit.is-an.ai/countries.html).
+A practical comparison
 
-### You don't want another inbox-watcher — you want output
+## Start with the task you need done
 
-**Claude Cowork.** Cowork is task-based: you hand it a job and it produces files and deliverables. Duet is proactive: it monitors and messages you. [Duet vs Cowork →](https://duetkit.is-an.ai/vs-cowork.html)
+Use the same small task to compare two tools. Give both a public document and ask for a draft you can review.
 
-### You're weighing whether to wait for Duet
+### Keep track of a recurring task
 
-Anthropic has not given a date for the UK, Switzerland or the EEA. We update each country page when the official list changes — see [Claude Duet in the UK](https://duetkit.is-an.ai/claude-duet-united-kingdom.html) or [search your country](https://duetkit.is-an.ai/countries.html).
+If you already have ChatGPT, try a dot with a specific job. For example, ask it to check a supplier’s public updates on Monday and flag only changes to delivery times.
+
+[Check ChatGPT account requirements ↗](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)
+
+### Plan a personal errand for free
+
+In the UK or EU, ask Muse for a shortlist of repair shops with Saturday hours and a link to each source. Check the results before sharing personal information or booking.
+
+[What Muse can do ↗](https://ai.meta.com/muse/)
+
+### Make a spreadsheet or a report
+
+Look for Cowork on your existing paid Claude plan. It can run a scheduled task in the cloud. Work with local folders needs the Mac or Windows desktop app open and connected.
+
+[See when to use Cowork →](https://duetkit.is-an.ai/vs-cowork.html)
+
+### Divide work among several bots
+
+Check the plan name on your bill. The X Subscription includes Grok Bot on Premium, Super and Ultra. Plus excludes it. Older SuperGrok subscriptions have separate eligibility rules.
+
+[Check the Grok Bot plan list ↗](https://docs.grok.com/x-subscription/grok-bot)
+
+### Waiting specifically for Claude Duet?
+
+Anthropic offers a [regional waitlist](https://claude.com/product/claude-duet) for the UK, Switzerland and the EEA. There’s no published opening date in the [access guide](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet). If Duet is the only reason to upgrade, wait for confirmation first.
 
 FAQ
 
-## Claude Duet alternatives: common questions
+## Questions about access
 
-What is the closest alternative to Claude Duet?
-OpenAI Dots is the closest equivalent: an always-on agent included with ChatGPT Plus at $20/month. It reached the UK, EEA and Switzerland on December 2, 2026 — regions where Claude Duet is not yet available. [Full comparison →](https://duetkit.is-an.ai/compare.html)
+Can I get Claude Duet in Europe?
+Access depends on the billing country of your paid Claude plan. Anthropic currently excludes the UK, Switzerland and the EEA. Other European countries can have different results. [Check the country on your bill](https://duetkit.is-an.ai/countries.html).
 
-Is there a free alternative to Claude Duet?
-Meta Muse has a free start for most use, with paid plans for more usage. It is live in the US, Canada, Japan, Singapore, Australia and the UK. Claude Duet itself has no free tier — it requires a paid Claude plan. [Why Claude Duet isn't free →](https://duetkit.is-an.ai/free.html)
+Can I try an alternative for free in the UK or EU?
+Yes. Meta offers free Muse usage to adults in the [UK](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/) and [EU](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/). Optional plans add capacity. The announcements do not establish availability in Switzerland, Iceland, Liechtenstein or Norway.
 
-Can UK and EU users get Claude Duet yet?
-No. Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA. Anthropic says it is working on those regions but has not announced a date; you can join a regional waitlist on the official product page. [Check your country →](https://duetkit.is-an.ai/countries.html)
+Does ChatGPT Plus include dots in Europe?
+OpenAI includes dots for eligible adults on ChatGPT Plus and Pro in the EEA, UK and Switzerland. The rollout can vary by account. Check [OpenAI’s setup guide](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) if you can’t find the feature.
 
-Does Claude Cowork replace Claude Duet?
-No. Claude Duet is proactive: it watches your inbox and calendar and messages you first. Claude Cowork is task-based: you hand it a job and it works on files and deliverables. [Duet vs Cowork compared →](https://duetkit.is-an.ai/vs-cowork.html)
+Can I use Cowork if I can’t get Duet?
+Check [Cowork eligibility](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) on your paid Claude account. Cowork can run a job you describe or schedule. Duet adds proactive check-ins and a morning brief based on the apps you connect.
 
-Is Grok Bot available worldwide?
-Grok Bot is in global rollout and requires an X Subscription Premium or SuperGrok plan. It uses a weekly usage pool.
+Is X Premium the same as The X Subscription Premium?
+The names can refer to different plans. Check your subscription before assuming it includes Grok Bot. [Grok’s plan guide](https://docs.grok.com/x-subscription/grok-bot) lists Premium, Super and Ultra on The X Subscription.
 
 More: [full agent comparison](https://duetkit.is-an.ai/compare.html) · [Claude Duet vs Cowork](https://duetkit.is-an.ai/vs-cowork.html) · [Claude Duet in the UK](https://duetkit.is-an.ai/claude-duet-united-kingdom.html) · [Claude Duet in Germany](https://duetkit.is-an.ai/claude-duet-germany.html)
 
 ## Check whether Claude Duet works where you're billed
 
-Search 249 countries against Anthropic's official 153-country list — it takes a second and stores nothing.
+Check your billing country against Anthropic’s supported list before changing plans.
 
 [Open country checker](https://duetkit.is-an.ai/countries.html)
 [Compare all four](https://duetkit.is-an.ai/compare.html)
