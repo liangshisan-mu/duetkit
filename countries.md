@@ -4,15 +4,14 @@
 
 [Home](https://duetkit.is-an.ai/) / Countries
 
-Availability checker
+Claude Duet is available in **153 billing countries**. Plans billed in the UK, Switzerland or the EEA don’t have access yet.
 
-Claude Duet is available in 153 countries. Choose the country on your **Claude invoice** and your plan. If your employer pays, use the billing country of that workspace.
+[Download all 249 entries (CSV) ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv)
+Checked December 29, 2026
 
-153 supported
-32 not yet: UK, Switzerland & EEA
-Official list last checked December 29, 2026
+## Check your billing country
 
-## Look up a billing country
+Use the country on your Claude invoice. For a work account, use the workspace’s bill.
 
 Search countries
 
@@ -23,9 +22,11 @@ Team setting
 Showing all countries.
 
 All 153 supported billing countries, A–Z
-Albania · Algeria · Andorra · Angola · Antigua & Barbuda · Argentina · Armenia · Australia · Azerbaijan · Bahamas · Bahrain · Bangladesh · Barbados · Belize · Benin · Bhutan · Bolivia · Bosnia & Herzegovina · Botswana · Brazil · Brunei · Burkina Faso · Burundi · Cambodia · Cameroon · Canada · Cape Verde · Central African Republic · Chad · Chile · Colombia · Comoros · Costa Rica · Côte d’Ivoire · Djibouti · Dominica · Dominican Republic · DR Congo · Ecuador · Egypt · El Salvador · Equatorial Guinea · Eritrea · Eswatini · Ethiopia · Fiji · Gabon · Gambia · Georgia · Ghana · Grenada · Guatemala · Guinea · Guinea-Bissau · Guyana · Haiti · Honduras · India · Indonesia · Iraq · Israel · Jamaica · Japan · Jordan · Kazakhstan · Kenya · Kiribati · Kuwait · Kyrgyzstan · Laos · Lebanon · Lesotho · Liberia · Libya · Madagascar · Malawi · Malaysia · Maldives · Mali · Marshall Islands · Mauritania · Mauritius · Mexico · Micronesia · Moldova · Monaco · Mongolia · Montenegro · Morocco · Mozambique · Namibia · Nauru · Nepal · New Zealand · Nicaragua · Niger · Nigeria · North Macedonia · Oman · Pakistan · Palau · Palestinian Territories · Panama · Papua New Guinea · Paraguay · Peru · Philippines · Qatar · Republic of the Congo · Rwanda · Samoa · San Marino · São Tomé & Príncipe · Saudi Arabia · Senegal · Serbia · Seychelles · Sierra Leone · Singapore · Solomon Islands · Somalia · South Africa · South Korea · South Sudan · Sri Lanka · St. Kitts & Nevis · St. Lucia · St. Vincent & Grenadines · Sudan · Suriname · Taiwan · Tajikistan · Tanzania · Thailand · Timor-Leste · Togo · Tonga · Trinidad & Tobago · Tunisia · Türkiye (Turkey) · Turkmenistan · Tuvalu · Uganda · Ukraine · United Arab Emirates · United States · Uruguay · Uzbekistan · Vanuatu · Vatican City · Vietnam · Zambia · Zimbabwe
+Albania · Algeria · Andorra · Angola · Antigua & Barbuda · Argentina · Armenia · Australia · Azerbaijan · Bahamas · Bahrain · Bangladesh · Barbados · Belize · Benin · Bhutan · Bolivia · Bosnia & Herzegovina · Botswana · Brazil · Brunei · Burkina Faso · Burundi · Cambodia · Cameroon · Canada · Cape Verde · Central African Republic · Chad · Chile · Colombia · Comoros · Costa Rica · Côte d’Ivoire · Djibouti · Dominica · Dominican Republic · DR Congo · Ecuador · Egypt · El Salvador · Equatorial Guinea · Eritrea · Eswatini · Ethiopia · Fiji · Gabon · Gambia · Georgia · Ghana · Grenada · Guatemala · Guinea · Guinea-Bissau · Guyana · Haiti · Honduras · India · Indonesia · Iraq · Israel · Jamaica · Japan · Jordan · Kazakhstan · Kenya · Kiribati · Kuwait · Kyrgyzstan · Laos · Lebanon · Lesotho · Liberia · Libya · Madagascar · Malawi · Malaysia · Maldives · Mali · Marshall Islands · Mauritania · Mauritius · Mexico · Micronesia · Moldova · Monaco · Mongolia · Montenegro · Morocco · Mozambique · Namibia · Nauru · Nepal · New Zealand · Nicaragua · Niger · Nigeria · North Macedonia · Oman · Pakistan · Palau · Palestine · Panama · Papua New Guinea · Paraguay · Peru · Philippines · Qatar · Republic of the Congo · Rwanda · Samoa · San Marino · São Tomé & Príncipe · Saudi Arabia · Senegal · Serbia · Seychelles · Sierra Leone · Singapore · Solomon Islands · Somalia · South Africa · South Korea · South Sudan · Sri Lanka · St. Kitts & Nevis · St. Lucia · St. Vincent & Grenadines · Sudan · Suriname · Taiwan · Tajikistan · Tanzania · Thailand · Timor-Leste · Togo · Tonga · Trinidad & Tobago · Tunisia · Türkiye (Turkey) · Turkmenistan · Tuvalu · Uganda · Ukraine · United Arab Emirates · United States · Uruguay · Uzbekistan · Vanuatu · Vatican City · Vietnam · Zambia · Zimbabwe
 
 Ukraine has regional exceptions listed below. For teams, an owner must also enable Duet.
+
+**Using the list for work?** The spreadsheet separates 153 supported billing countries, 32 awaiting access and 64 places Anthropic doesn’t list. Each row includes an ISO code, a source and a link to recheck that country. [CSV download ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv) · [JSON data →](https://duetkit.is-an.ai/api/countries.json)
 
 ** Available — on the official 153-country list
 ** Not yet — UK, Switzerland or EEA

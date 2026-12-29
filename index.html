@@ -52,7 +52,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/share/access.png">
 <meta name="twitter:image:alt" content="DuetKit billing country and plan check with a Malaysia Team example">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/f77b9266/assets/styles.css?v=f77b9266">
+<link rel="stylesheet" href="_v/da34ad0e/assets/styles.css?v=da34ad0e">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -195,6 +195,7 @@
 <div class="access-picks">
   <label>Your Claude plan
     <select id="access-plan">
+      <option value="any">Check country only</option>
       <option value="pro">Pro</option><option value="free">Free</option>
       <option value="max">Max</option><option value="ultra">Ultra</option>
       <option value="team">Team</option><option value="enterprise">Enterprise</option>
@@ -508,7 +509,7 @@
 </footer>
 
 <script src="_v/84163432/assets/countries.js?v=84163432"></script>
-<script src="_v/57d4489e/assets/main.js?v=57d4489e"></script>
+<script src="_v/3558ba80/assets/main.js?v=3558ba80"></script>
 <script data-billing-check>
 // Shared by the home page and the country directory. Inlined by enhance-site.
 (function () {
@@ -542,7 +543,59 @@
     clearTimeout(timer);
     render();
   }
-  function render() {
+  function addShare(country, tier) {
+    var link = new URL("countries.html", location.href);
+    link.search = "utm_source=country_link&utm_medium=referral&utm_campaign=availability";
+    var params = new URLSearchParams({country:country.code});
+    if (tier !== "any") params.set("plan",tier);
+    link.hash = params.toString();
+    var bar = element("div", "check-share", "");
+    var btn = element("button", "chip", tier === "any" ? "Copy country link" : "Copy country + plan link");
+    btn.type = "button";
+    var note = element("span","qr-note",tier === "team" ? "Your Team setting stays private." : "");
+    note.setAttribute("role","status");
+    btn.addEventListener("click", async function () {
+      try {
+        await navigator.clipboard.writeText(link.href);
+        note.textContent = "Link copied for " + country.name + ".";
+        K.track("country_link_copy",{country_code:country.code,plan:tier,source:source});
+      } catch (_) {
+        note.textContent = "Select and copy the link below.";
+        var manual = bar.querySelector("input");
+        if (!manual) {
+          manual = element("input", "country-link", "");
+          manual.type = "text";
+          manual.readOnly = true;
+          manual.value = link.href;
+          manual.setAttribute("aria-label","Country check link");
+          bar.append(manual);
+        }
+        manual.focus();
+        manual.select();
+      }
+    });
+    bar.append(btn,note);
+    result.append(bar);
+  }
+  function restoreCountry() {
+    if (home) return false;
+    var params = new URLSearchParams(location.hash.slice(1));
+    var country = K.byCode((params.get("country") || "").toUpperCase());
+    if (!country) return false;
+    var preset = params.get("plan");
+    plan.value = Array.from(plan.options).some(function (o) { return o.value === preset; }) ? preset : "any";
+    org.value = "unknown";
+    clearTimeout(timer);
+    input.value = country.name;
+    input.dispatchEvent(new Event("country:prefill"));
+    render(true);
+    if (result.getBoundingClientRect().bottom > window.innerHeight) {
+      var title = document.querySelector(".dir-heading");
+      if (title) title.scrollIntoView({block:"start",behavior:"instant"});
+    }
+    return true;
+  }
+  function render(passive) {
     var q = input.value.trim();
     var c = K.resolveCountry(q);
     var tier = plan.value;
@@ -583,6 +636,11 @@
       detail = "Anthropic does not list this location for Duet. Verify eligibility before buying a plan for it.";
       url = help;
       label = "Check Anthropic’s list";
+    } else if (tier === "any") {
+      heading = "Duet is available in " + c.name;
+      detail = "Pro, Max, Ultra and Team qualify. A Team owner must enable Duet. Choose your plan above to check your next step.";
+      url = help;
+      label = "See Anthropic’s requirements";
     } else if (tier === "free") {
       state = "free";
       heading = "Free doesn’t include Duet";
@@ -620,6 +678,8 @@
       compare.dataset.source = source;
       result.append(compare);
     }
+    addShare(c,tier);
+    if (passive === true) { last = ""; return; }
     var signature = [c.code,tier,team ? org.value : "",state].join("|");
     if (last !== signature) {
       if (last.split("|")[0] !== c.code) K.track("country_check",{country_code:c.code,country_name:c.name,status:c.status,source:source});
@@ -636,7 +696,8 @@
   document.querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click",function () { choose(b.dataset.country); });
   });
-  render();
+  if (!restoreCountry()) render(true);
+  window.addEventListener("hashchange",restoreCountry);
 })();
 </script>
 </body>

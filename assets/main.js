@@ -304,11 +304,14 @@
     "republic of korea": "KR", "czech republic": "CZ",
     "ivory coast": "CI", "cote d ivoire": "CI", "vatican": "VA", "holy see": "VA",
     "russia": "RU", "turkey": "TR", "turkiye": "TR", "viet nam": "VN",
+    "cabo verde": "CV", "congo brazzaville": "CG", "congo kinshasa": "CD",
+    "congo democratic republic of drc": "CD", "democratic republic of the congo": "CD",
+    "saint kitts and nevis": "KN", "saint lucia": "LC", "saint vincent and the grenadines": "VC",
     "drc": "CD", "palestinian territories": "PS", "hong kong": "HK", "macau": "MO"
   };
 
   function normalize(s) {
-    return (s || "").toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+    return (s || "").toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
   }
 
   function matchCountries(query) {

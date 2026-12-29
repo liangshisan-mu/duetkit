@@ -64,6 +64,7 @@ When the browser supports WebMCP, `assets/main.js` registers four read-only tool
 
 ## Machine-readable endpoints
 
+- https://duetkit.is-an.ai/downloads/claude-duet-countries.csv — offline list with ISO codes, billing status, notes, check date, lookup and source. Use /countries.html#country=MY&plan=team to prefill a lookup. The plan is optional.
 - https://duetkit.is-an.ai/api/countries.json — 249 countries: `{ code, name, status: available|excluded|other, note, page }` plus summary counts and sources
 - https://duetkit.is-an.ai/api/pricing.json — individual and Team plan prices in USD, annual options, seat limits, checked date
 - https://duetkit.is-an.ai/openapi.json — OpenAPI 3.1 contract for both JSON endpoints (no authentication)

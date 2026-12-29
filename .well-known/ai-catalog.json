@@ -39,6 +39,20 @@
       ]
     },
     {
+      "identifier": "urn:air:duetkit.is-an.ai:data/countries-csv",
+      "displayName": "Claude Duet billing countries (spreadsheet)",
+      "type": "text/csv",
+      "url": "https://duetkit.is-an.ai/downloads/claude-duet-countries.csv",
+      "description": "Offline table of billing countries and regions, their availability, exceptions, source and a link to each country check. Verified December 29, 2026.",
+      "capabilities": [
+        "country-availability"
+      ],
+      "representativeQueries": [
+        "download Claude Duet countries as CSV",
+        "which billing regions can I filter in a spreadsheet"
+      ]
+    },
+    {
       "identifier": "urn:air:duetkit.is-an.ai:data/pricing",
       "displayName": "Claude Duet pricing reference (USD)",
       "type": "application/json",

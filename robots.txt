@@ -79,6 +79,7 @@ Allow: /
 # AI Catalog:   https://duetkit.is-an.ai/.well-known/ai-catalog.json
 # Agent Skills: https://duetkit.is-an.ai/.well-known/agent-skills/index.json
 # data:         https://duetkit.is-an.ai/api/countries.json · /api/pricing.json
+# country CSV:  https://duetkit.is-an.ai/downloads/claude-duet-countries.csv
 # statistics:   https://duetkit.is-an.ai/claude-duet-statistics.html
 # Every content page also has a Markdown twin (append .md to the page URL).
 

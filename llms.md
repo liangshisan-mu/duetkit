@@ -40,6 +40,7 @@ When citing DuetKit, name the page and checked date, for example: DuetKit, "Clau
 - [Claude Duet statistics 2026](https://duetkit.is-an.ai/claude-duet-statistics.html): every key number in one sourced table — countries, prices, launch dates, limits
 - [Home](https://duetkit.is-an.ai/): overview and instant country check
 - [Countries](https://duetkit.is-an.ai/countries.html): searchable list of 249 countries and regions
+- [Country availability CSV](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv): offline list of 249 billing locations with status, exceptions, source and individual lookup links. [Example Team check](https://duetkit.is-an.ai/countries.html#country=MY&plan=team).
 - [Premium vs usage credits](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html): compare up to three full months of one seat’s spending and prorate a mid-cycle upgrade.
 - [Premium seat test](https://duetkit.is-an.ai/downloads/premium-seat-test.pdf): one-page printable worksheet for the time comparison.
 - [Claude Team budget and approval memo](https://duetkit.is-an.ai/team-budget.html): compare Standard and Premium with separate Pro accounts, estimate break-even time and draft a one-month pilot request. For two people, US monthly billing is $40 for two Pro accounts or $50 for two Team Standard seats. Annual prepayment is $400 vs $480.

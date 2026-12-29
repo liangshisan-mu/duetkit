@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Claude Duet Countries: Check Your Billing Country &amp; Plan</title>
-<meta name="description" content="Check all 153 supported Claude Duet countries, your plan and your Team setting. See why access may be missing and what to do before you pay.">
+<title>Claude Duet Countries | Full List and Access Checker</title>
+<meta name="description" content="See all 153 supported Claude Duet countries, check your billing region and plan, or download the full list with regional exceptions as a free CSV.">
 <link rel="canonical" href="https://duetkit.is-an.ai/countries.html">
 <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
 <link rel="alternate" type="text/markdown" href="https://duetkit.is-an.ai/countries.md">
@@ -28,20 +28,20 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DuetKit">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Claude Duet Countries: Check Your Billing Country &amp; Plan">
-<meta property="og:description" content="Search every country and region against Anthropic's official Claude Duet availability list.">
+<meta property="og:title" content="Claude Duet Countries | Full List and Access Checker">
+<meta property="og:description" content="Check access by billing country and plan. Look up 249 places or download the complete table as a free CSV.">
 <meta property="og:url" content="https://duetkit.is-an.ai/countries.html">
 <meta property="og:image" content="https://duetkit.is-an.ai/share/access.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Claude Duet country checker with a Malaysia Team example">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Claude Duet Countries: Check Your Billing Country &amp; Plan">
-<meta name="twitter:description" content="Search every country and region against Anthropic's official Claude Duet availability list.">
+<meta name="twitter:title" content="Claude Duet Countries | Full List and Access Checker">
+<meta name="twitter:description" content="Check access by billing country and plan. Look up 249 places or download the complete table as a free CSV.">
 <meta name="twitter:image" content="https://duetkit.is-an.ai/share/access.png">
 <meta name="twitter:image:alt" content="Claude Duet country checker with a Malaysia Team example">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/f77b9266/assets/styles.css?v=f77b9266">
+<link rel="stylesheet" href="_v/da34ad0e/assets/styles.css?v=da34ad0e">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -146,16 +146,39 @@
   }
 }
 </script>
+<script type="application/ld+json" data-country-dataset>
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://duetkit.is-an.ai/countries.html#country-data",
+  "name": "Claude Duet availability by billing country",
+  "description": "An independent table of Claude Duet access for 249 countries and regions, with billing country codes, availability status, regional exceptions and links to the source.",
+  "url": "https://duetkit.is-an.ai/countries.html",
+  "dateModified": "2026-12-29",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "name": "DuetKit",
+    "url": "https://duetkit.is-an.ai/about.html"
+  },
+  "isBasedOn": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://duetkit.is-an.ai/downloads/claude-duet-countries.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://duetkit.is-an.ai/api/countries.json"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<div class="announce">
-  <div class="container">
-    <span><b>Updated Dec 29, 2026:</b> Anthropic's official list has 153 countries. UK, Switzerland and the EEA are still out.</span>
-    <a href="pricing.html">What does it cost? →</a>
-  </div>
-</div>
 
 <header class="site-header">
   <div class="container nav">
@@ -190,24 +213,23 @@
 
 <main id="main">
 
-<section class="page-head">
+<section class="page-head country-head">
   <div class="container">
     <div class="breadcrumb"><a href="./">Home</a> / Countries</div>
-    <div class="eyebrow">Availability checker</div>
     <h1>Where is Claude Duet available?</h1>
-    <p class="lead">Claude Duet is available in 153 countries. Choose the country on your <strong>Claude invoice</strong> and your plan. If your employer pays, use the billing country of that workspace.</p>
+    <p class="lead">Claude Duet is available in <strong>153 billing countries</strong>. Plans billed in the UK, Switzerland or the EEA don’t have access yet.</p>
     <div class="page-meta">
-      <span class="pill pill-green pill-dot">153 supported</span>
-      <span class="pill pill-amber pill-dot">32 not yet: UK, Switzerland &amp; EEA</span>
-      <span>Official list last checked December 29, 2026</span>
+      <a href="downloads/claude-duet-countries.csv" download class="next-link" data-dk-event="country_csv_click" data-source="directory">Download all 249 entries (CSV) ↓</a>
+      <span>Checked December 29, 2026</span>
     </div>
   </div>
 </section>
 
-<section class="section tight" style="padding-top:24px;">
+<section class="section tight country-lookup">
   <div class="container">
 
-    <h2 class="dir-heading">Look up a billing country</h2>
+    <h2 class="dir-heading">Check your billing country</h2>
+    <p class="tiny">Use the country on your Claude invoice. For a work account, use the workspace’s bill.</p>
     <div class="dir-toolbar">
       <div class="dir-controls">
         <div class="search-wrap">
@@ -219,6 +241,7 @@
 <div class="access-picks">
   <label>Your Claude plan
     <select id="access-plan">
+      <option value="any">Check country only</option>
       <option value="pro">Pro</option><option value="free">Free</option>
       <option value="max">Max</option><option value="ultra">Ultra</option>
       <option value="team">Team</option><option value="enterprise">Enterprise</option>
@@ -238,7 +261,7 @@
           <button class="dir-tab" type="button" data-filter="all" aria-pressed="true">All <span id="count-all">249</span></button>
           <button class="dir-tab" type="button" data-filter="available" aria-pressed="false">Available <span id="count-available">153</span></button>
           <button class="dir-tab" type="button" data-filter="excluded" aria-pressed="false">Not yet <span id="count-excluded">32</span></button>
-          <button class="dir-tab" type="button" data-filter="other" aria-pressed="false">Other <span id="count-other">64</span></button>
+          <button class="dir-tab" type="button" data-filter="other" aria-pressed="false">Not listed <span id="count-other">64</span></button>
         </div>
       </div>
     </div>
@@ -247,9 +270,10 @@
     <div class="country-grid" id="country-grid"></div>
     <button class="btn btn-secondary btn-sm" type="button" id="expand-list" aria-controls="country-grid" aria-expanded="false" hidden>Show full list</button>
     <details class="full-list"><summary>All 153 supported billing countries, A–Z</summary>
-      <p id="supported-list">Albania · Algeria · Andorra · Angola · Antigua &amp; Barbuda · Argentina · Armenia · Australia · Azerbaijan · Bahamas · Bahrain · Bangladesh · Barbados · Belize · Benin · Bhutan · Bolivia · Bosnia &amp; Herzegovina · Botswana · Brazil · Brunei · Burkina Faso · Burundi · Cambodia · Cameroon · Canada · Cape Verde · Central African Republic · Chad · Chile · Colombia · Comoros · Costa Rica · Côte d’Ivoire · Djibouti · Dominica · Dominican Republic · DR Congo · Ecuador · Egypt · El Salvador · Equatorial Guinea · Eritrea · Eswatini · Ethiopia · Fiji · Gabon · Gambia · Georgia · Ghana · Grenada · Guatemala · Guinea · Guinea-Bissau · Guyana · Haiti · Honduras · India · Indonesia · Iraq · Israel · Jamaica · Japan · Jordan · Kazakhstan · Kenya · Kiribati · Kuwait · Kyrgyzstan · Laos · Lebanon · Lesotho · Liberia · Libya · Madagascar · Malawi · Malaysia · Maldives · Mali · Marshall Islands · Mauritania · Mauritius · Mexico · Micronesia · Moldova · Monaco · Mongolia · Montenegro · Morocco · Mozambique · Namibia · Nauru · Nepal · New Zealand · Nicaragua · Niger · Nigeria · North Macedonia · Oman · Pakistan · Palau · Palestinian Territories · Panama · Papua New Guinea · Paraguay · Peru · Philippines · Qatar · Republic of the Congo · Rwanda · Samoa · San Marino · São Tomé &amp; Príncipe · Saudi Arabia · Senegal · Serbia · Seychelles · Sierra Leone · Singapore · Solomon Islands · Somalia · South Africa · South Korea · South Sudan · Sri Lanka · St. Kitts &amp; Nevis · St. Lucia · St. Vincent &amp; Grenadines · Sudan · Suriname · Taiwan · Tajikistan · Tanzania · Thailand · Timor-Leste · Togo · Tonga · Trinidad &amp; Tobago · Tunisia · Türkiye (Turkey) · Turkmenistan · Tuvalu · Uganda · Ukraine · United Arab Emirates · United States · Uruguay · Uzbekistan · Vanuatu · Vatican City · Vietnam · Zambia · Zimbabwe</p>
+      <p id="supported-list">Albania · Algeria · Andorra · Angola · Antigua &amp; Barbuda · Argentina · Armenia · Australia · Azerbaijan · Bahamas · Bahrain · Bangladesh · Barbados · Belize · Benin · Bhutan · Bolivia · Bosnia &amp; Herzegovina · Botswana · Brazil · Brunei · Burkina Faso · Burundi · Cambodia · Cameroon · Canada · Cape Verde · Central African Republic · Chad · Chile · Colombia · Comoros · Costa Rica · Côte d’Ivoire · Djibouti · Dominica · Dominican Republic · DR Congo · Ecuador · Egypt · El Salvador · Equatorial Guinea · Eritrea · Eswatini · Ethiopia · Fiji · Gabon · Gambia · Georgia · Ghana · Grenada · Guatemala · Guinea · Guinea-Bissau · Guyana · Haiti · Honduras · India · Indonesia · Iraq · Israel · Jamaica · Japan · Jordan · Kazakhstan · Kenya · Kiribati · Kuwait · Kyrgyzstan · Laos · Lebanon · Lesotho · Liberia · Libya · Madagascar · Malawi · Malaysia · Maldives · Mali · Marshall Islands · Mauritania · Mauritius · Mexico · Micronesia · Moldova · Monaco · Mongolia · Montenegro · Morocco · Mozambique · Namibia · Nauru · Nepal · New Zealand · Nicaragua · Niger · Nigeria · North Macedonia · Oman · Pakistan · Palau · Palestine · Panama · Papua New Guinea · Paraguay · Peru · Philippines · Qatar · Republic of the Congo · Rwanda · Samoa · San Marino · São Tomé &amp; Príncipe · Saudi Arabia · Senegal · Serbia · Seychelles · Sierra Leone · Singapore · Solomon Islands · Somalia · South Africa · South Korea · South Sudan · Sri Lanka · St. Kitts &amp; Nevis · St. Lucia · St. Vincent &amp; Grenadines · Sudan · Suriname · Taiwan · Tajikistan · Tanzania · Thailand · Timor-Leste · Togo · Tonga · Trinidad &amp; Tobago · Tunisia · Türkiye (Turkey) · Turkmenistan · Tuvalu · Uganda · Ukraine · United Arab Emirates · United States · Uruguay · Uzbekistan · Vanuatu · Vatican City · Vietnam · Zambia · Zimbabwe</p>
       <p>Ukraine has regional exceptions listed below. For teams, an owner must also enable Duet.</p>
     </details>
+    <div id="country-data" class="country-data"><strong>Using the list for work?</strong> The spreadsheet separates 153 supported billing countries, 32 awaiting access and 64 places Anthropic doesn’t list. Each row includes an ISO code, a source and a link to recheck that country. <a href="downloads/claude-duet-countries.csv" download data-dk-event="country_csv_click" data-source="data_note">CSV download ↓</a> · <a href="api/countries.json">JSON data →</a></div>
     <div class="legend">
       <span><i style="background:var(--green-600);"></i> Available — on the official 153-country list</span>
       <span><i style="background:#e39a2e;"></i> Not yet — UK, Switzerland or EEA</span>
@@ -462,7 +486,7 @@
 </footer>
 
 <script src="_v/84163432/assets/countries.js?v=84163432"></script>
-<script src="_v/57d4489e/assets/main.js?v=57d4489e"></script>
+<script src="_v/3558ba80/assets/main.js?v=3558ba80"></script>
 <script>
 (function () {
   var K = window.DuetKit;
@@ -535,12 +559,12 @@
       var pillClass = c.status === "available" ? "pill-green" : (c.status === "excluded" ? "pill-amber" : "pill-gray");
       var link = guides[c.code] ? '<a class="next-link" href="' + guides[c.code] + '">Read guide →</a>' : "";
       return '<div class="country-card is-' + c.status + '">' +
-        '<div><div class="cname">' + esc(c.name) + '</div><div class="ccode">' + c.code + '</div><div class="cnote">' + esc(noteFor(c)) + '</div>' + (q && !K.resolveCountry(q) ? '<button class="select-country" type="button" data-code="' + c.code + '">Select</button> ' : '') + link + '</div>' +
+        '<div><div class="cname">' + esc(c.name) + '</div><div class="ccode">' + c.code + '</div><div class="cnote">' + esc(noteFor(c)) + '</div>' + (!K.resolveCountry(q) ? '<button class="select-country" type="button" data-code="' + c.code + '" aria-label="Check ' + esc(c.name) + '">Check</button> ' : '') + link + '</div>' +
         '<span class="pill ' + pillClass + ' pill-dot">' + K.statusLabel(c.status) + '</span>' +
         '</div>';
     }).join("");
     grid.innerHTML = html;
-    countEl.textContent = "Showing " + rows.length + " of " + total + " countries and regions" + (q ? ' matching "' + q + '"' : "") + (filter !== "all" ? " · " + K.statusLabel(filter) : "") + ".";
+    countEl.textContent = total === 1 ? "1 match · " + rows[0].name : "Showing " + rows.length + " of " + total + " countries and regions" + (q ? ' matching "' + q + '"' : "") + (filter !== "all" ? " · " + K.statusLabel(filter) : "") + ".";
   }
 
   grid.addEventListener("click", function (event) {
@@ -548,7 +572,8 @@
     if (!code) return;
     search.value = K.byCode(code).name;
     search.dispatchEvent(new Event("input"));
-    search.focus();
+    search.focus({preventScroll:true});
+    search.scrollIntoView({block:"center"});
   });
   function syncTabs() {
     tabs.forEach(function (t) { t.setAttribute("aria-pressed", t.getAttribute("data-filter") === filter ? "true" : "false"); });
@@ -561,11 +586,15 @@
     });
   });
   var searchTimer = null;
-  search.addEventListener("input", function () {
+  function updateDirectory() {
     expanded = false;
     if (search.value.trim() && filter !== "all") { filter = "all"; syncTabs(); }
     render();
     clearTimeout(searchTimer);
+  }
+  search.addEventListener("country:prefill", updateDirectory);
+  search.addEventListener("input", function () {
+    updateDirectory();
     var q = search.value.trim();
     if (!q) return;
     searchTimer = setTimeout(function () {
@@ -610,7 +639,59 @@
     clearTimeout(timer);
     render();
   }
-  function render() {
+  function addShare(country, tier) {
+    var link = new URL("countries.html", location.href);
+    link.search = "utm_source=country_link&utm_medium=referral&utm_campaign=availability";
+    var params = new URLSearchParams({country:country.code});
+    if (tier !== "any") params.set("plan",tier);
+    link.hash = params.toString();
+    var bar = element("div", "check-share", "");
+    var btn = element("button", "chip", tier === "any" ? "Copy country link" : "Copy country + plan link");
+    btn.type = "button";
+    var note = element("span","qr-note",tier === "team" ? "Your Team setting stays private." : "");
+    note.setAttribute("role","status");
+    btn.addEventListener("click", async function () {
+      try {
+        await navigator.clipboard.writeText(link.href);
+        note.textContent = "Link copied for " + country.name + ".";
+        K.track("country_link_copy",{country_code:country.code,plan:tier,source:source});
+      } catch (_) {
+        note.textContent = "Select and copy the link below.";
+        var manual = bar.querySelector("input");
+        if (!manual) {
+          manual = element("input", "country-link", "");
+          manual.type = "text";
+          manual.readOnly = true;
+          manual.value = link.href;
+          manual.setAttribute("aria-label","Country check link");
+          bar.append(manual);
+        }
+        manual.focus();
+        manual.select();
+      }
+    });
+    bar.append(btn,note);
+    result.append(bar);
+  }
+  function restoreCountry() {
+    if (home) return false;
+    var params = new URLSearchParams(location.hash.slice(1));
+    var country = K.byCode((params.get("country") || "").toUpperCase());
+    if (!country) return false;
+    var preset = params.get("plan");
+    plan.value = Array.from(plan.options).some(function (o) { return o.value === preset; }) ? preset : "any";
+    org.value = "unknown";
+    clearTimeout(timer);
+    input.value = country.name;
+    input.dispatchEvent(new Event("country:prefill"));
+    render(true);
+    if (result.getBoundingClientRect().bottom > window.innerHeight) {
+      var title = document.querySelector(".dir-heading");
+      if (title) title.scrollIntoView({block:"start",behavior:"instant"});
+    }
+    return true;
+  }
+  function render(passive) {
     var q = input.value.trim();
     var c = K.resolveCountry(q);
     var tier = plan.value;
@@ -651,6 +732,11 @@
       detail = "Anthropic does not list this location for Duet. Verify eligibility before buying a plan for it.";
       url = help;
       label = "Check Anthropic’s list";
+    } else if (tier === "any") {
+      heading = "Duet is available in " + c.name;
+      detail = "Pro, Max, Ultra and Team qualify. A Team owner must enable Duet. Choose your plan above to check your next step.";
+      url = help;
+      label = "See Anthropic’s requirements";
     } else if (tier === "free") {
       state = "free";
       heading = "Free doesn’t include Duet";
@@ -688,6 +774,8 @@
       compare.dataset.source = source;
       result.append(compare);
     }
+    addShare(c,tier);
+    if (passive === true) { last = ""; return; }
     var signature = [c.code,tier,team ? org.value : "",state].join("|");
     if (last !== signature) {
       if (last.split("|")[0] !== c.code) K.track("country_check",{country_code:c.code,country_name:c.name,status:c.status,source:source});
@@ -704,7 +792,8 @@
   document.querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click",function () { choose(b.dataset.country); });
   });
-  render();
+  if (!restoreCountry()) render(true);
+  window.addEventListener("hashchange",restoreCountry);
 })();
 </script>
 </body>
