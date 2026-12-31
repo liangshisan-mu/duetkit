@@ -4,21 +4,19 @@
 
 [Home](https://duetkit.is-an.ai/) / Countries
 
-Claude Duet is available in **153 billing countries**. Plans billed in the UK, Switzerland or the EEA don’t have access yet.
-
-[Compare two countries ↓](https://duetkit.is-an.ai/countries.html#country-compare)
-[All 249 entries (CSV) ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv)
-Checked December 31, 2026
+**153 billing countries qualify.** Plans billed in the UK, Switzerland or the EEA don’t have access yet.
 
 ## Check your billing country
 
-Use the country on your invoice or Team bill. Try India, भारत or IN. [Check location rules separately](https://duetkit.is-an.ai/countries.html#country-compare).
-
-Search countries
+Country on your invoice or Team bill
 
 Your Claude plan
 
 Team setting
+
+[Compare two countries ↓](https://duetkit.is-an.ai/countries.html#country-compare)
+[Download CSV ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv)
+Checked December 31, 2026
 
 All 153 supported billing countries, A–Z
 Ukraine has regional exceptions listed below. Most eligible teams have Duet on by default. If it is off, ask an owner to enable it.

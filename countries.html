@@ -52,7 +52,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/share/access.png">
 <meta name="twitter:image:alt" content="Claude Duet country checker with a Malaysia Team example">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/ae7772bb/assets/styles.css?v=ae7772bb">
+<link rel="stylesheet" href="_v/ac5fe457/assets/styles.css?v=ac5fe457">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -277,33 +277,27 @@
   <div class="container">
     <div class="breadcrumb"><a href="./">Home</a> / Countries</div>
     <h1>Where is Claude Duet available?</h1>
-    <p class="lead">Claude Duet is available in <strong>153 billing countries</strong>. Plans billed in the UK, Switzerland or the EEA don’t have access yet.</p>
-    <div class="page-meta">
-      <a class="next-link" href="#country-compare">Compare two countries ↓</a>
-      <a href="downloads/claude-duet-countries.csv" download class="next-link" data-dk-event="country_csv_click" data-source="directory">All 249 entries (CSV) ↓</a>
-      <span>Checked December 31, 2026</span>
-    </div>
+    <p class="lead"><strong>153 billing countries qualify.</strong> Plans billed in the UK, Switzerland or the EEA don’t have access yet.</p>
   </div>
 </section>
 
 <section class="section tight country-lookup">
   <div class="container">
-
-    <h2 class="dir-heading">Check your billing country</h2>
-    <p class="tiny">Use the country on your invoice or Team bill. Try India, भारत or IN. <a href="#country-compare">Check location rules separately</a>.</p>
-    <div id="country-tools" hidden>
-      <div class="dir-toolbar">
-        <div class="dir-controls">
-          <div class="search-wrap">
+    <h2 class="sr-only" id="country-heading">Check your billing country</h2>
+    <div id="country-tools" class="dir-toolbar" hidden role="search" aria-labelledby="country-heading">
+      <div class="dir-controls">
+        <div class="search-wrap">
+          <label for="country-search">Country on your invoice or Team bill</label>
+          <div class="dir-field">
             <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-            <label for="country-search" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Search countries</label>
-            <input id="country-search" type="search" dir="auto" autocomplete="off" placeholder="Country name or code, e.g. US">
+            <input id="country-search" type="search" dir="auto" autocomplete="off" enterkeyhint="search" placeholder="Try India, भारत or IN">
           </div>
+        </div>
           <!-- access-fields -->
 <div class="access-picks">
   <label>Your Claude plan
     <select id="access-plan">
-      <option value="any">Check country only</option>
+      <option value="any">Country only</option>
       <option value="pro">Pro</option><option value="free">Free</option>
       <option value="max">Max</option><option value="ultra">Ultra</option>
       <option value="team">Team</option><option value="enterprise">Enterprise</option>
@@ -314,21 +308,23 @@
   </label>
 </div>
 <!-- end-access-fields -->
-        </div>
+        <button class="btn btn-primary" type="button" id="country-go" aria-label="Check access" aria-controls="quick-result country-grid">Check</button>
       </div>
-      <div id="quick-result" class="quick-result" aria-live="polite" hidden></div>
-      <div>
-        <div>
-          <div class="dir-tabs" role="group" aria-label="Filter countries">
-            <button class="dir-tab" type="button" data-filter="all" aria-pressed="true">All <span id="count-all">249</span></button>
-            <button class="dir-tab" type="button" data-filter="available" aria-pressed="false">Available <span id="count-available">153</span></button>
-            <button class="dir-tab" type="button" data-filter="excluded" aria-pressed="false">Not yet <span id="count-excluded">32</span></button>
-            <button class="dir-tab" type="button" data-filter="other" aria-pressed="false">Not listed <span id="count-other">64</span></button>
-          </div>
-        </div>
+    </div>
+    <div id="quick-result" class="quick-result" aria-live="polite" tabindex="-1" hidden></div>
+    <div class="page-meta country-actions">
+      <a class="next-link" href="#country-compare">Compare two countries ↓</a>
+      <a href="downloads/claude-duet-countries.csv" download class="next-link" data-dk-event="country_csv_click" data-source="directory">Download CSV ↓</a>
+      <span>Checked December 31, 2026</span>
+    </div>
+    <div id="country-results" hidden>
+      <div class="dir-tabs" role="group" aria-label="Filter countries">
+        <button class="dir-tab" type="button" data-filter="all" aria-pressed="true">All <span id="count-all">249</span></button>
+        <button class="dir-tab" type="button" data-filter="available" aria-pressed="false">Available <span id="count-available">153</span></button>
+        <button class="dir-tab" type="button" data-filter="excluded" aria-pressed="false">Not yet <span id="count-excluded">32</span></button>
+        <button class="dir-tab" type="button" data-filter="other" aria-pressed="false">Not listed <span id="count-other">64</span></button>
       </div>
-
-      <div class="dir-count" id="dir-count" aria-live="polite"></div>
+      <div class="dir-count" id="dir-count" aria-live="polite" tabindex="-1"></div>
       <div class="country-grid" id="country-grid"></div>
       <button class="btn btn-secondary btn-sm" type="button" id="expand-list" aria-controls="country-grid" aria-expanded="false" hidden>Show full list</button>
     </div>
@@ -652,9 +648,9 @@
 
   function render() {
     var q = search.value.trim();
-    var rows;
+    var rows, exact;
     if (q) {
-      var exact = K.resolveCountry(q);
+      exact = K.resolveCountry(q);
       rows = exact ? [exact] : K.matchCountries(q);
       if (filter !== "all") rows = rows.filter(function (c) { return c.status === filter; });
     } else {
@@ -667,7 +663,7 @@
     if (!expanded) rows = rows.slice(0,12);
     if (!rows.length) {
       grid.innerHTML = '<div class="empty-state"><strong>No matches.</strong><br>Try a full country name, a two-letter code, or <button type="button" class="chip" id="clear-search">clear search</button>.</div>';
-      countEl.textContent = "No countries match your filter.";
+      countEl.textContent = filter === "all" ? "No matching billing country." : "No countries match this filter.";
       var cs = document.getElementById("clear-search");
       if (cs) cs.addEventListener("click", function () { search.value = ""; filter = "all"; search.dispatchEvent(new Event("input")); syncTabs(); search.focus(); });
       return;
@@ -676,12 +672,18 @@
       var pillClass = c.status === "available" ? "pill-green" : (c.status === "excluded" ? "pill-amber" : "pill-gray");
       var link = guides[c.code] ? '<a class="next-link" href="' + guides[c.code] + '">Read guide →</a>' : "";
       return '<div class="country-card is-' + c.status + '">' +
-        '<div><div class="cname">' + esc(c.name) + '</div><div class="ccode">' + c.code + '</div><div class="cnote">' + esc(noteFor(c)) + '</div>' + (!K.resolveCountry(q) ? '<button class="select-country" type="button" data-code="' + c.code + '" aria-label="Check ' + esc(c.name) + '">Check</button> ' : '') + link + '</div>' +
+        '<div><div class="cname">' + esc(c.name) + '</div><div class="ccode">' + c.code + '</div><div class="cnote">' + esc(noteFor(c)) + '</div>' + (!exact ? '<button class="select-country" type="button" data-code="' + c.code + '" aria-label="Check ' + esc(c.name) + '">Check</button> ' : '') + link + '</div>' +
         '<span class="pill ' + pillClass + ' pill-dot">' + K.statusLabel(c.status) + '</span>' +
         '</div>';
     }).join("");
     grid.innerHTML = html;
-    countEl.textContent = total === 1 ? "1 match · " + rows[0].name : "Showing " + rows.length + " of " + total + " countries and regions" + (q ? ' matching "' + q + '"' : "") + (filter !== "all" ? " · " + K.statusLabel(filter) : "") + ".";
+    if (q && !exact) {
+      countEl.textContent = total === 1 ? "Select " + rows[0].name + " to confirm." :
+        "Choose a billing country. Showing " + rows.length + " of " + total + " matches.";
+    } else {
+      countEl.textContent = total === 1 ? "1 match · " + rows[0].name :
+        "Showing " + rows.length + " of " + total + " countries and regions" + (filter !== "all" ? " · " + K.statusLabel(filter) : "") + ".";
+    }
   }
 
   grid.addEventListener("click", function (event) {
@@ -689,8 +691,7 @@
     if (!code) return;
     search.value = K.byCode(code).name;
     search.dispatchEvent(new Event("input"));
-    search.focus({preventScroll:true});
-    search.scrollIntoView({block:"center"});
+    showAnswer();
   });
   function syncTabs() {
     tabs.forEach(function (t) { t.setAttribute("aria-pressed", t.getAttribute("data-filter") === filter ? "true" : "false"); });
@@ -704,6 +705,7 @@
   });
   var searchTimer = null;
   function updateDirectory() {
+    search.setCustomValidity("");
     expanded = false;
     if (search.value.trim() && filter !== "all") { filter = "all"; syncTabs(); }
     render();
@@ -724,11 +726,32 @@
       if (K.track) K.track("country_search", { query_length: q.length, matches: matches.length, first_status: exact ? exact.status : (matches.length ? "suggestions" : "none"), page_path: location.pathname });
     }, 700);
   }
+  function showAnswer() {
+    if (!search.value.trim()) {
+      search.focus();
+      search.setCustomValidity("Enter a billing country or its two-letter code.");
+      search.reportValidity();
+      return;
+    }
+    if (filter !== "all") { filter = "all"; syncTabs(); render(); }
+    search.dispatchEvent(new Event("country:confirm"));
+    var answer = document.getElementById("quick-result");
+    var target = answer.hidden ? countEl : answer;
+    target.focus({preventScroll:true});
+    target.scrollIntoView({block:answer.hidden ? "start" : "nearest", behavior:"instant"});
+  }
+  document.getElementById("country-go").addEventListener("click",showAnswer);
+  search.addEventListener("keydown",function (event) {
+    if (event.key !== "Enter" || event.isComposing || event.keyCode === 229) return;
+    event.preventDefault();
+    showAnswer();
+  });
   search.addEventListener("compositionstart", onSearch);
   search.addEventListener("compositionend", onSearch);
   search.addEventListener("input", onSearch);
   render();
   tools.hidden = false;
+  document.getElementById("country-results").hidden = false;
 })();
 </script>
 <script data-country-compare>
@@ -948,8 +971,8 @@
     input.dispatchEvent(new Event("country:prefill"));
     render(true);
     if (result.getBoundingClientRect().bottom > window.innerHeight) {
-      var title = document.querySelector(".dir-heading");
-      if (title) title.scrollIntoView({block:"start",behavior:"instant"});
+      var toolbar = document.getElementById("country-tools");
+      if (toolbar) toolbar.scrollIntoView({block:"start",behavior:"instant"});
     }
     return true;
   }
@@ -1069,6 +1092,7 @@
   input.addEventListener("compositionstart",queueCheck);
   input.addEventListener("compositionend",queueCheck);
   input.addEventListener("input",queueCheck);
+  if (!home) input.addEventListener("country:confirm",function () { clearTimeout(timer); render(); });
   [plan,org].forEach(function (el) { el.addEventListener("change",function () { clearTimeout(timer); render(); }); });
   document.querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click",function () { choose(b.dataset.country); });

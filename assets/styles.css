@@ -320,9 +320,11 @@ details .faq-a p:last-child { margin-bottom: 0; }
 
 /* Countries directory */
 .dir-toolbar { position: sticky; top: 66px; z-index: 20; background: var(--toolbar-bg); backdrop-filter: blur(8px); padding: 14px 0; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
-.dir-controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
-.dir-controls .search-wrap { flex: 1 1 260px; position: relative; }
+.dir-controls { display: grid; grid-template-columns: minmax(0,1fr) minmax(290px,1fr) auto; gap: 10px 14px; align-items: end; }
+.dir-field { position: relative; margin-top: 4px; }
 .dir-controls input { padding-left: 38px; }
+.dir-controls input, .dir-controls .access-picks select, .dir-controls .btn { height: 48px; }
+.dir-controls .btn { padding-block: 8px; min-width: 94px; }
 .dir-controls .search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; color: var(--muted); pointer-events: none; }
 .dir-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
 .dir-tab { border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 99px; padding: 8px 12px; font-weight: 700; font-size: .82rem; cursor: pointer; }
@@ -522,12 +524,11 @@ details .faq-a p:last-child { margin-bottom: 0; }
 .access-picks label, .pilot-fields label { min-width: 0; flex: 1 1 130px; }
 .access-picks select, .pilot-fields input, #hourly { min-height: 46px; width: 100%; margin: 4px 0; }
 .candidates { margin: 10px 0 0; }
-.dir-controls { align-items: end; }
-.dir-controls .access-picks { flex: 1 1 325px; margin: 0; }
+.dir-controls .access-picks { margin: 0; min-width: 0; }
 .dir-controls label, .dir-controls select { margin-bottom: 0; }
-.dir-toolbar { margin-bottom: 14px; }
-.dir-heading { font-size: 1.2rem; margin: 0; scroll-margin-top: 82px; }
-.dir-toolbar + .quick-result { margin-bottom: 16px; }
+.dir-toolbar { margin-bottom: 0; }
+.dir-toolbar + .quick-result { margin-top: 14px; }
+.country-lookup :is(#quick-result, #dir-count) { scroll-margin: 112px 0 12px; }
 .next-link, .select-country { color: var(--accent-text); display: inline-flex; align-items: center; align-self: flex-start; font: inherit; font-size: .87rem; font-weight: 700; text-align: left; min-height: 44px; }
 .select-country { background: var(--surface); padding: 0 8px 0 0; border: 0; cursor: pointer; }
 .select-country:hover, .next-link:hover { text-decoration: underline; }
@@ -581,7 +582,9 @@ details .faq-a p:last-child { margin-bottom: 0; }
 @media (max-width: 800px) {
   .pilot-grid { grid-template-columns: minmax(0,1fr); gap: 16px; }
   .dir-toolbar { position: static; }
-  .dir-controls .access-picks { flex-basis: 100%; }
+  .dir-controls { grid-template-columns: minmax(0,1fr) auto; }
+  .dir-controls .search-wrap { grid-column: 1 / -1; }
+  .country-lookup :is(#quick-result, #dir-count) { scroll-margin-top: 0; }
   .budget-head { padding: 26px 0; }
   .section.pilot-section { padding: 20px 0 32px; }
   .stepper button, .chip, #expand-list { min-height: 44px; }
@@ -666,9 +669,8 @@ details .faq-a p:last-child { margin-bottom: 0; }
   .market-selects select { margin:0; }
 }
 .country-head { padding: 30px 0 20px; }
-.country-head .page-meta { gap: 0 18px; margin-top: 6px; }
-.country-lookup.section { padding-top: 24px; }
-.country-lookup .dir-heading + p { margin: 5px 0 0; }
+.country-actions { gap: 0 18px; margin: 6px 0 14px; }
+.country-lookup.section { padding-top: 6px; }
 .check-share { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 6px; border-top: 1px solid var(--line); padding-top: 10px; }
 .check-share .chip { min-height: 44px; }
 .check-share .qr-note { margin: 0; }
@@ -683,9 +685,14 @@ details .faq-a p:last-child { margin-bottom: 0; }
   .country-head { padding: 18px 0; }
   .country-head .lead { font-size: 1rem; }
   .country-head h1 { font-size: 1.9rem; margin-bottom: 8px; }
-  .country-lookup.section { padding-top: 18px; }
+  .country-actions { gap: 0 12px; }
   .country-lookup .dir-toolbar { padding-top: 8px; }
   .country-lookup .dir-tabs { display: grid; grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 440px) {
+  .dir-controls .access-picks:has(label + label:not([hidden])),
+  .dir-controls .access-picks:has(label + label:not([hidden])) + .btn { grid-column: 1 / -1; }
 }
 
 /* Weekly pace and device guidance */

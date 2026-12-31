@@ -67,7 +67,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/share/access.png">
 <meta name="twitter:image:alt" content="DuetKit billing country and plan check with a Malaysia Team example">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/ae7772bb/assets/styles.css?v=ae7772bb">
+<link rel="stylesheet" href="_v/ac5fe457/assets/styles.css?v=ac5fe457">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -246,7 +246,7 @@
 <div class="access-picks">
   <label>Your Claude plan
     <select id="access-plan">
-      <option value="any">Check country only</option>
+      <option value="any">Country only</option>
       <option value="pro">Pro</option><option value="free">Free</option>
       <option value="max">Max</option><option value="ultra">Ultra</option>
       <option value="team">Team</option><option value="enterprise">Enterprise</option>
@@ -646,8 +646,8 @@
     input.dispatchEvent(new Event("country:prefill"));
     render(true);
     if (result.getBoundingClientRect().bottom > window.innerHeight) {
-      var title = document.querySelector(".dir-heading");
-      if (title) title.scrollIntoView({block:"start",behavior:"instant"});
+      var toolbar = document.getElementById("country-tools");
+      if (toolbar) toolbar.scrollIntoView({block:"start",behavior:"instant"});
     }
     return true;
   }
@@ -767,6 +767,7 @@
   input.addEventListener("compositionstart",queueCheck);
   input.addEventListener("compositionend",queueCheck);
   input.addEventListener("input",queueCheck);
+  if (!home) input.addEventListener("country:confirm",function () { clearTimeout(timer); render(); });
   [plan,org].forEach(function (el) { el.addEventListener("change",function () { clearTimeout(timer); render(); }); });
   document.querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click",function () { choose(b.dataset.country); });
