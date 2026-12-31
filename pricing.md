@@ -10,7 +10,8 @@ There is no separate Claude Duet subscription. Eligible paid plans include Duet.
 
 Official prices
 Checked against claude.com/pricing on December 31, 2026
-Prices exclude tax
+US reference prices exclude tax
+[Compare web and app prices →](https://duetkit.is-an.ai/pricing.html#checkout)
 
 ## 1. Build your plan
 
@@ -66,6 +67,20 @@ Billed monthly. Prices exclude tax.
 
 [Draft a free approval memo →](https://duetkit.is-an.ai/team-budget.html)
 Prices from claude.com/pricing, checked Dec 31, 2026. Claude Duet availability also depends on your paid plan's billing country. [Check your country →](https://duetkit.is-an.ai/countries.html)
+
+Local prices · Claude Pro
+
+## Is Pro cheaper on the web or in the app?
+
+Enter two or more prices for the same plan in one currency. Treat tax the same way for each. For annual plans, enter the **full year**. Leave other fields blank.
+
+### When does paying annually save money?
+
+At the US web price, 10 monthly payments of $20 equal the $200 annual charge. At 11 months, annual billing saves $20. At 12, it saves $40.
+
+Monthly total = price per month × months used. Annual total = the full amount due up front, even for a shorter comparison. This assumes a new subscription at a stable price and no refunds or credits.
+
+[Regional Pro prices](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan) can differ. If you already pay for Pro, [check who bills you](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs) before starting another subscription.
 
 Official price list
 

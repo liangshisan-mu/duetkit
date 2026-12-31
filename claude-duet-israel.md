@@ -6,69 +6,45 @@
 
 Claude Duet availability
 
-Yes. Israel is on Anthropic's official list of 153 countries where Claude Duet is available. Check your plan, the cost and the steps to turn it on.
+Yes. Israel is a supported billing country. If Duet opens on your personal account but disappears when you switch to work, check which subscription pays for that workspace.
 
 Available
 153-country official list
 Official list checked December 31, 2026
 [Compare Israel and the United Kingdom →](https://duetkit.is-an.ai/countries.html#compare=IL,GB)
 
-### Short answer: yes
+Working in Israel
 
-Claude Duet works in Israel with a paid Claude Pro, Max, Ultra or Team plan billed in Israel. The waitlist was lifted on December 10, 2026, so there is no invite code to wait for.
+## Two accounts, two different answers
 
-Eligibility
+### Personal Pro billed in Israel
 
-## What you need to use Claude Duet in Israel
+The billing country qualifies for Duet. If the app shows Free, check the account on the receipt and sign into the paid one. You can also try [Duet on the web](https://claude.ai/duet).
 
-Three boxes to tick before you pay for a plan.
+[Check Israel with Pro →](https://duetkit.is-an.ai/countries.html#country=IL&plan=pro)
 
-### A paid Claude plan
+### Company Team billed in the UK
 
-Claude Duet is included with Pro, Max, Ultra and Team. It is **not included on Claude Free**. Enterprise organizations can request private beta access.
+The employee may be in Israel, but this workspace has a UK billing country. Duet has not opened for UK billing. Switching that seat to Premium does not change this.
 
-### A plan billed in Israel
+[Check the UK Team case →](https://duetkit.is-an.ai/countries.html#country=GB&plan=team)
 
-Check the billing country on your subscription. If you travel, also check [Anthropic’s regional policy](https://www.anthropic.com/legal/supported-regions) for your location and organization.
+This example assumes the billing countries shown. Confirm the actual company plan with its owner. [Duet eligibility](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) and [general location and organization requirements](https://www.anthropic.com/legal/supported-regions) both apply.
 
-### An iPhone, Android, Mac or browser
+## What to ask the workspace owner
 
-Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 31, 2026.
+“Can you confirm the billing country on our Claude Team plan and whether Claude Duet is on under Organization settings → Products? I can open it on my personal account, but it disappears when I switch to work.”
 
-Step by step
+If the company plan is billed in Israel, most eligible teams have Duet on by default. The owner can confirm exceptions. A second personal subscription will not enable the company workspace.
 
-## How to get Claude Duet in Israel
+[Check Team settings](https://duetkit.is-an.ai/team.html)
+[Estimate a two-seat pilot →](https://duetkit.is-an.ai/team-budget.html#seats=2,0)
 
-The whole setup takes minutes once your plan is active.
+## Comparing personal Pro prices in shekels
 
-- **Check your plan.** You need Claude Pro, Max, Ultra or Team billed in Israel.
+If both offers show ₪, select ILS in the calculator and compare the same number of months. Use the annual amount due today. Confirm [current regional pricing](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan) on the purchase screen.
 
-- **Upgrade if you are on Free.** Pro is $20/month, or $17/month when billed annually ($200 upfront). [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html)
-
-- **Sign in and open Duet.** Use the iPhone, Android or Mac app, or go to **claude.ai/duet**. On a Team plan, an owner may need to enable it under *Organization settings → Products → Claude Duet*.
-
-- **Connect the tools you actually use.** Email, calendar and the apps you want Duet to check — nothing more than you need. [Safety & permissions →](https://duetkit.is-an.ai/safety.html)
-
-- **Send a first task.** Ask for a draft first and review proposed actions before approving them. [Full setup guide →](https://duetkit.is-an.ai/guide.html)
-
-Guide: [what Claude Duet actually is](https://duetkit.is-an.ai/what-is-claude-duet.html) · [why the Free plan is not eligible](https://duetkit.is-an.ai/free.html) · [Duet missing from your account?](https://duetkit.is-an.ai/troubleshoot.html)
-
-Cost check
-
-## What Claude Duet costs in Israel
-
-Duet has no separate subscription fee. Most eligible Team workspaces have it on by default. An owner can turn it off.
-
-| Plan | Monthly billing | Annual billing | Includes Claude Duet? |
-| --- | --- | --- | --- |
-| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | Yes |
-| **Claude Max** | $100 / month | — | Yes |
-| **Claude Ultra** | $200 / month | — | Yes |
-| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | Yes (2–150 seats) |
-| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | Yes (2–150 seats) |
-| **Claude Free** | $0 | — | **No** |
-
-Prices in US dollars before applicable taxes. Confirm your final amount on [claude.com/pricing](https://claude.com/pricing).
+[Compare my personal offers](https://duetkit.is-an.ai/pricing.html#checkout)
 
 FAQ
 
@@ -76,17 +52,14 @@ FAQ
 
 Short answers checked against Anthropic's official help center on December 31, 2026.
 
-Is Claude Duet available in Israel?
-Yes. Israel is on Anthropic's official 153-country list, so Claude Duet is available to paid Claude Pro, Max, Ultra and Team plans billed in Israel. There is no waitlist or invite code as of December 10, 2026.
+Does Duet come with an Israeli Free account?
+No. A qualifying billing country is only one condition. You also need Pro, Max, Ultra or an eligible Team seat. Enterprise access is a separate private beta.
 
-How much does Claude Duet cost in Israel?
-Claude Duet has no separate fee — it is included with a paid plan. Claude Pro is $20 per month or $200 up front for a year. Max is $100 per month and Ultra is $200 per month. A Team Standard seat is $25 per month or $240 up front for a year ($20 per month). Team has a two-seat minimum. Prices are quoted in US dollars and local tax may apply.
+Can I use my card’s country to check a company seat?
+A personal payment card cannot tell you the billing country of your employer’s workspace. Ask the owner for the country on the company plan.
 
-Does travelling change whether I can use Duet in Israel?
-A trip does not change your plan’s billing country. If you travel with a plan billed in Israel, check that Anthropic supports Claude where you will use it. Your organization must also meet the regional requirements.
-
-Can I use Claude Duet in Israel on the Claude Free plan?
-No. Claude Duet is not included on Claude Free. You need Claude Pro, Max, Ultra or Team. Enterprise organizations can request private beta access through Anthropic.
+Can an owner enable Duet if the company is billed in the UK?
+An owner controls the workspace switch, but the UK billing restriction still applies. Recheck Anthropic’s availability list before changing the seat mix.
 
 More: [cost calculator](https://duetkit.is-an.ai/pricing.html) · [is Claude Duet free?](https://duetkit.is-an.ai/free.html) · [troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) · [usage limits](https://duetkit.is-an.ai/limits.html) · [alternatives](https://duetkit.is-an.ai/alternatives.html)
 
@@ -99,10 +72,3 @@ Same question, different billing country — or [search all 249 countries](https
 [Claude Duet in the United Kingdom](https://duetkit.is-an.ai/claude-duet-united-kingdom.html)
 [Claude Duet in Turkey](https://duetkit.is-an.ai/claude-duet-turkey.html)
 [Claude Duet in the United Arab Emirates](https://duetkit.is-an.ai/claude-duet-united-arab-emirates.html)
-
-## Planning a Claude Duet subscription in Israel?
-
-Run the numbers for Pro, Max, Ultra and Team before you pay — monthly vs annual, one seat or a team.
-
-[Open cost calculator](https://duetkit.is-an.ai/pricing.html)
-[Setup guide](https://duetkit.is-an.ai/guide.html)

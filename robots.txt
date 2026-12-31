@@ -76,6 +76,7 @@ Allow: /
 # Regional alternatives: https://duetkit.is-an.ai/alternatives.html
 # Weekly usage and Duet promotional credit calculators: https://duetkit.is-an.ai/limits.html
 # Device guide: https://duetkit.is-an.ai/app.html
+# Pro web and app price comparison: https://duetkit.is-an.ai/pricing.html#checkout
 # Team decision tool: https://duetkit.is-an.ai/team-budget.html
 # llms.txt:     https://duetkit.is-an.ai/llms.txt
 # agent.md:     https://duetkit.is-an.ai/agent.md

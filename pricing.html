@@ -16,7 +16,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Claude Duet Cost Calculator for Pro, Max, Ultra and Team</title>
-<meta name="description" content="Compare Claude Duet plan costs. Pro is $20 a month or $200 a year. Calculate monthly bills and annual payments for individuals or mixed Team seats.">
+<meta name="description" content="Estimate Claude Duet plan costs for one person or a team. Compare Pro web and app checkout prices in your currency and see when annual billing saves money.">
 <link rel="canonical" href="https://duetkit.is-an.ai/pricing.html">
 <link rel="ai-catalog" href=".well-known/ai-catalog.json">
 <link rel="alternate" type="text/markdown" href="https://duetkit.is-an.ai/pricing.md">
@@ -40,7 +40,7 @@
 <meta property="og:site_name" content="DuetKit">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Claude Duet Cost Calculator for Pro, Max, Ultra and Team">
-<meta property="og:description" content="Compare Claude Duet plan costs. Pro is $20 a month or $200 a year. Calculate monthly bills and annual payments for individuals or mixed Team seats.">
+<meta property="og:description" content="Estimate Claude Duet plan costs for one person or a team. Compare Pro web and app checkout prices in your currency and see when annual billing saves money.">
 <meta property="og:url" content="https://duetkit.is-an.ai/pricing.html">
 <meta property="og:image" content="https://duetkit.is-an.ai/og.png">
 <meta property="og:image:width" content="1200">
@@ -48,11 +48,11 @@
 <meta property="og:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Claude Duet Cost Calculator for Pro, Max, Ultra and Team">
-<meta name="twitter:description" content="Compare Claude Duet plan costs. Pro is $20 a month or $200 a year. Calculate monthly bills and annual payments for individuals or mixed Team seats.">
+<meta name="twitter:description" content="Estimate Claude Duet plan costs for one person or a team. Compare Pro web and app checkout prices in your currency and see when annual billing saves money.">
 <meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
 <meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/5f679483/assets/styles.css?v=5f679483">
+<link rel="stylesheet" href="_v/ae7772bb/assets/styles.css?v=ae7772bb">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -145,7 +145,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "How much does Claude Duet cost?",
-  "description": "Compare Claude Duet plan costs. Pro is $20 a month or $200 a year. Calculate monthly bills and annual payments for individuals or mixed Team seats.",
+  "description": "Estimate Claude Duet plan costs for one person or a team. Compare Pro web and app checkout prices in your currency and see when annual billing saves money.",
   "inLanguage": "en",
   "dateModified": "2026-12-31",
   "author": {
@@ -189,13 +189,13 @@
   "citation": [
     "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "https://claude.com/pricing",
-    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    "https://support.claude.com/en/articles/8325606-what-is-the-pro-plan",
+    "https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs"
   ],
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
-      ".lead",
-      ".callout p"
+      ".lead"
     ]
   }
 }
@@ -253,7 +253,8 @@
     <div class="page-meta">
       <span class="pill pill-blue">Official prices</span>
       <span>Checked against claude.com/pricing on December 31, 2026</span>
-      <span>Prices exclude tax</span>
+      <span>US reference prices exclude tax</span>
+      <a href="#checkout" data-dk-event="checkout_open" data-source="pricing_header">Compare web and app prices →</a>
     </div>
   </div>
 </section>
@@ -358,6 +359,62 @@
         <p class="res-note">Prices from claude.com/pricing, checked Dec 31, 2026. Claude Duet availability also depends on your paid plan's billing country. <a href="countries.html" style="color:#93c5fd;font-weight:700;">Check your country →</a></p>
       </aside>
 
+    </div>
+  </div>
+</section>
+
+<section class="section tight" id="checkout" aria-labelledby="quote-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Local prices · Claude Pro</div>
+        <h2 id="quote-title">Is Pro cheaper on the web or in the app?</h2>
+      </div>
+      <p>Enter two or more prices for the same plan in one currency. Treat tax the same way for each. For annual plans, enter the <strong>full year</strong>. Leave other fields blank.</p>
+    </div>
+    <div class="quote-grid">
+      <noscript><p>For the interactive comparison, turn on JavaScript or calculate each option using the formula below.</p></noscript>
+      <form class="calc-panel" id="quote-entry" aria-labelledby="quote-title" autocomplete="off" novalidate hidden>
+        <div class="quote-pair">
+          <label>Compare over<select id="quote-months"><option value="1">1 month</option><option value="2">2 months</option><option value="3">3 months</option><option value="4">4 months</option><option value="5">5 months</option><option value="6">6 months</option><option value="7">7 months</option><option value="8">8 months</option><option value="9">9 months</option><option value="10">10 months</option><option value="11">11 months</option><option value="12" selected>12 months</option></select></label>
+          <label>Currency label<select id="quote-unit" aria-describedby="quote-help"><option value="">No label</option><option>AUD</option><option>BRL</option><option>CAD</option><option>EUR</option><option>GBP</option><option>ILS</option><option>INR</option><option>JPY</option><option>MXN</option><option>MYR</option><option>PHP</option><option>SGD</option><option>THB</option><option>USD</option></select></label>
+        </div>
+        <fieldset><legend>Claude web</legend>
+          <div class="quote-pair">
+            <label>Monthly price<input type="text" inputmode="decimal" id="quote-web-month" data-offer="Web monthly" data-period="monthly" aria-describedby="quote-help quote-error"></label>
+            <label>Annual total<input type="text" inputmode="decimal" id="quote-web-year" data-offer="Web annual" data-period="annual" aria-describedby="quote-help quote-error"></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>App Store or Google Play</legend>
+          <div class="quote-pair">
+            <label>Monthly price<input type="text" inputmode="decimal" id="quote-app-month" data-offer="App monthly" data-period="monthly" aria-describedby="quote-help quote-error"></label>
+            <label>Annual total<input type="text" inputmode="decimal" id="quote-app-year" data-offer="App annual" data-period="annual" aria-describedby="quote-help quote-error"></label>
+          </div>
+        </fieldset>
+        <p class="small muted" id="quote-help">Numbers only, up to two decimal places. No currency conversion. Amounts stay in this tab.</p>
+        <p role="alert" id="quote-error" hidden></p>
+        <div class="btn-row">
+          <button type="submit" class="btn btn-primary" id="quote-submit">Compare prices</button>
+          <button type="button" class="btn btn-secondary" id="quote-example">Try US example</button>
+          <button type="reset" class="chip" id="quote-clear">Clear</button>
+        </div>
+      </form>
+      <div>
+        <div class="card" id="quote-result" role="region" tabindex="-1" aria-labelledby="quote-leading" hidden>
+          <p class="tiny" id="quote-sample-note" hidden>US example · before tax</p>
+          <h3 id="quote-leading"></h3>
+          <p id="quote-total"></p>
+          <p id="quote-delta"></p>
+          <ul id="quote-list"></ul>
+          <p class="small mb-0" id="quote-crossover" hidden></p>
+        </div>
+        <div class="callout quote-method">
+          <h3>When does paying annually save money?</h3>
+          <p>At the US web price, 10 monthly payments of $20 equal the $200 annual charge. At 11 months, annual billing saves $20. At 12, it saves $40.</p>
+          <p class="small">Monthly total = price per month × months used. Annual total = the full amount due up front, even for a shorter comparison. This assumes a new subscription at a stable price and no refunds or credits.</p>
+          <p class="small mb-0"><a href="https://support.claude.com/en/articles/8325606-what-is-the-pro-plan">Regional Pro prices</a> can differ. If you already pay for Pro, <a href="https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs">check who bills you</a> before starting another subscription.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -759,6 +816,125 @@
   window.addEventListener("hashchange",function () { if (location.hash === "#team") setMode("team"); });
   setMode(mode);
   calcInit = false;
+})();
+</script>
+<script data-checkout-compare>
+// Quotes never leave this page. Work in hundredths to preserve exact ties.
+(function () {
+  "use strict";
+  const byId = id => document.getElementById(id);
+  const form = byId("quote-entry");
+  if (!form) return;
+  const inputs = [...form.querySelectorAll("input[data-offer]")];
+  const months = byId("quote-months"), currency = byId("quote-unit");
+  const example = byId("quote-example"), error = byId("quote-error");
+  const panel = byId("quote-result"), list = byId("quote-list");
+  const sample = ["20", "200", "", ""];
+  let previous = "", demo = false;
+
+  const amount = s => {
+    if (!/^\d{1,9}(?:[.,]\d{1,2})?$/.test(s)) return 0;
+    const [whole, fraction = ""] = s.split(/[.,]/);
+    return Number(whole) * 100 + Number(fraction.padEnd(2, "0"));
+  };
+  function format(cents) {
+    const value = (cents / 100).toLocaleString("en-US", {
+      minimumFractionDigits: cents % 100 ? 2 : 0, maximumFractionDigits: 2
+    });
+    return currency.value ? currency.value + " " + value : value;
+  }
+  function clearResult() {
+    panel.hidden = true;
+    error.hidden = true;
+    inputs.forEach(input => input.removeAttribute("aria-invalid"));
+  }
+  function invalid(input, message) {
+    error.textContent = message;
+    error.hidden = false;
+    input.setAttribute("aria-invalid","true");
+    input.focus();
+  }
+  function compare() {
+    clearResult();
+    const duration = Number(months.value);
+    const offers = [];
+    const prices = inputs.map(input => amount(input.value.trim()));
+    for (let i = 0; i < inputs.length; i++) {
+      const input = inputs[i];
+      if (!input.value.trim()) continue;
+      if (!prices[i]) return invalid(input, "Use a positive price with up to two decimal places. Leave out currency signs and thousands separators.");
+      const annual = input.dataset.period === "annual";
+      offers.push({label:input.dataset.offer, annual, price:prices[i], total:prices[i] * (annual ? 1 : duration)});
+    }
+    if (offers.length < 2) return invalid(inputs.find(el => !el.value.trim()), "Enter at least two prices in the same currency. You can leave other fields blank.");
+
+    offers.sort((a,b) => a.total - b.total);
+    const best = offers[0], gap = offers[1].total - best.total;
+    const winners = offers.filter(q => q.total === best.total);
+    const term = duration + (duration === 1 ? " month" : " months");
+    byId("quote-leading").textContent = gap ? best.label + " costs less" : winners.length + " options tie";
+    byId("quote-total").textContent = format(best.total);
+    byId("quote-delta").textContent = gap
+      ? "For " + term + ", you pay " + format(gap) + " less than " + offers[1].label + "."
+      : "Same lowest total for " + term + ". Check when each payment is due.";
+    list.replaceChildren();
+    for (const q of offers) {
+      const row = document.createElement("li"), name = document.createElement("span"), total = document.createElement("b");
+      name.textContent = q.label + (q.annual ? " · up front" : " × " + duration);
+      total.textContent = format(q.total);
+      row.append(name,total);
+      list.append(row);
+    }
+    const monthly = offers.find(q => !q.annual), annual = offers.find(q => q.annual);
+    const crossing = byId("quote-crossover");
+    crossing.hidden = !monthly || !annual;
+    if (monthly && annual) {
+      const start = Math.floor(annual.price / monthly.price) + 1;
+      const equal = annual.price % monthly.price === 0 && start <= 13;
+      const tieAt = equal ? "The best monthly and annual prices tie at " + (start - 1) + (start === 2 ? " month. " : " months. ") : "";
+      crossing.textContent = tieAt + (start > 12
+        ? "Annual billing never costs less in the first year."
+        : "Annual billing costs less from month " + start + " at the lowest prices entered.");
+    }
+    byId("quote-sample-note").hidden = !demo;
+    panel.hidden = false;
+    panel.focus({preventScroll:true});
+    if (panel.getBoundingClientRect().bottom > window.innerHeight || panel.getBoundingClientRect().top < 60) {
+      panel.scrollIntoView({block:"nearest"});
+    }
+    const signature = prices.join("/") + "/" + duration;
+    if (!demo && signature !== previous) {
+      previous = signature;
+      window.DuetKit?.track("checkout_compare",{page_path:location.pathname});
+    }
+  }
+  form.addEventListener("input", event => {
+    clearResult();
+    if (inputs.includes(event.target)) {
+      if (demo && inputs.some((x,i) => x.value !== sample[i])) demo = false;
+      example.hidden = inputs.some(el => el.value.trim());
+    }
+    if (event.target === currency && demo && currency.value !== "USD") {
+      inputs.forEach(x => x.value = "");
+      demo = false;
+      example.hidden = false;
+    }
+  });
+  form.addEventListener("submit", event => { event.preventDefault(); compare(); });
+  example.addEventListener("click", () => {
+    demo = true;
+    currency.value = "USD";
+    months.value = "12";
+    inputs.forEach((el,i) => el.value = sample[i]);
+    example.hidden = true;
+    compare();
+  });
+  form.addEventListener("reset", () => {
+    clearResult();
+    demo = false;
+    example.hidden = false;
+  });
+  form.hidden = false;
 })();
 </script>
 </body>

@@ -6,75 +6,40 @@
 
 Claude Duet availability
 
-Yes. Malaysia is on Anthropic's official list of 153 countries where Claude Duet is available. Check your plan, the cost and the steps to turn it on.
+Yes. Pro, Max, Ultra and Team plans billed in Malaysia can include Duet even when neither shopping wallet appears. Start with the account that pays for Claude.
 
 Available
 153-country official list
 Official list checked December 31, 2026
 [Compare Malaysia and Singapore →](https://duetkit.is-an.ai/countries.html#compare=MY,SG)
 
-### Short answer: yes
+Malaysia and Singapore
 
-Claude Duet works in Malaysia with a paid Claude Pro, Max, Ultra or Team plan billed in Malaysia. The waitlist was lifted on December 10, 2026, so there is no invite code to wait for.
+## Why you can open Duet but cannot add Link
 
-## Why you might see Duet in Malaysia but no shopping wallet
+| What you are checking | Malaysia | Singapore |
+| --- | --- | --- |
+| Duet billing on Pro, Max, Ultra or Team | Listed | Listed |
+| Link for purchases inside Duet | Not listed | Listed on personal paid plans |
+| Shop Pay inside Duet | Not listed | Not listed |
 
-Malaysia is on the access list. It is outside the published Link and Shop Pay coverage for purchases inside Duet. A missing wallet alone does not mean your subscription failed. For a Malaysian-billed Team workspace, check the owner’s product setting before buying a second subscription.
+Anthropic publishes separate lists for [Duet billing](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet), [Link by Stripe](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet) and [Shop Pay](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet). The wallets pay merchants for purchases you approve. They do not pay your Claude subscription.
 
-[Find the Team switch](https://duetkit.is-an.ai/team.html) · [Compare wallet coverage in Singapore](https://duetkit.is-an.ai/claude-duet-singapore.html) · [Verify with Anthropic](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+If a colleague in Singapore sees Link and you do not, upgrading your Malaysian account to Max or Ultra will not add Malaysia to the wallet list. If Duet itself is missing on Team, ask an owner to check **Organization settings → Products → Claude Duet**.
 
-Eligibility
+[Check a Malaysian Team plan](https://duetkit.is-an.ai/countries.html#country=MY&plan=team)
+[Find the official app →](https://duetkit.is-an.ai/app.html)
 
-## What you need to use Claude Duet in Malaysia
+Subscription cost
 
-Three boxes to tick before you pay for a plan.
+## What will Pro cost in ringgit?
 
-### A paid Claude plan
+The [US web price for Pro](https://claude.com/pricing) is $20 a month or $200 a year before tax. The number on a Malaysian checkout can differ. A conversion of the US price alone will not tell you what the app store will charge.
 
-Claude Duet is included with Pro, Max, Ultra and Team. It is **not included on Claude Free**. Enterprise organizations can request private beta access.
+If both screens show RM, choose MYR in the calculator. Enter the monthly amount and the full annual payment. Leave any price shown only in a different currency blank. If you already subscribe, start with your [existing receipt](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs).
 
-### A plan billed in Malaysia
-
-Check the billing country on your subscription. If you travel, also check [Anthropic’s regional policy](https://www.anthropic.com/legal/supported-regions) for your location and organization.
-
-### An iPhone, Android, Mac or browser
-
-Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 31, 2026.
-
-Step by step
-
-## How to get Claude Duet in Malaysia
-
-The whole setup takes minutes once your plan is active.
-
-- **Check your plan.** You need Claude Pro, Max, Ultra or Team billed in Malaysia.
-
-- **Upgrade if you are on Free.** Pro is $20/month, or $17/month when billed annually ($200 upfront). [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html)
-
-- **Sign in and open Duet.** Use the iPhone, Android or Mac app, or go to **claude.ai/duet**. On a Team plan, an owner may need to enable it under *Organization settings → Products → Claude Duet*.
-
-- **Connect the tools you actually use.** Email, calendar and the apps you want Duet to check — nothing more than you need. [Safety & permissions →](https://duetkit.is-an.ai/safety.html)
-
-- **Send a first task.** Ask for a draft first and review proposed actions before approving them. [Full setup guide →](https://duetkit.is-an.ai/guide.html)
-
-Guide: [what Claude Duet actually is](https://duetkit.is-an.ai/what-is-claude-duet.html) · [why the Free plan is not eligible](https://duetkit.is-an.ai/free.html) · [Duet missing from your account?](https://duetkit.is-an.ai/troubleshoot.html)
-
-Cost check
-
-## What Claude Duet costs in Malaysia
-
-Duet has no separate subscription fee. Most eligible Team workspaces have it on by default. An owner can turn it off.
-
-| Plan | Monthly billing | Annual billing | Includes Claude Duet? |
-| --- | --- | --- | --- |
-| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | Yes |
-| **Claude Max** | $100 / month | — | Yes |
-| **Claude Ultra** | $200 / month | — | Yes |
-| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | Yes (2–150 seats) |
-| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | Yes (2–150 seats) |
-| **Claude Free** | $0 | — | **No** |
-
-Prices in US dollars before applicable taxes. Confirm your final amount on [claude.com/pricing](https://claude.com/pricing).
+[Compare my Pro prices](https://duetkit.is-an.ai/pricing.html#checkout)
+[How regional prices work →](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan)
 
 FAQ
 
@@ -82,17 +47,14 @@ FAQ
 
 Short answers checked against Anthropic's official help center on December 31, 2026.
 
-Is Claude Duet available in Malaysia?
-Yes. Malaysia is on Anthropic's official 153-country list, so Claude Duet is available to paid Claude Pro, Max, Ultra and Team plans billed in Malaysia. There is no waitlist or invite code as of December 10, 2026.
+Do I need an invite for a Malaysia-billed subscription?
+No. Check that you are signed into Pro, Max, Ultra or an eligible Team workspace. The Free plan does not include Duet.
 
-How much does Claude Duet cost in Malaysia?
-Claude Duet has no separate fee — it is included with a paid plan. Claude Pro is $20 per month or $200 up front for a year. Max is $100 per month and Ultra is $200 per month. A Team Standard seat is $25 per month or $240 up front for a year ($20 per month). Team has a two-seat minimum. Prices are quoted in US dollars and local tax may apply.
+Can I use the shopping wallet from my Team seat?
+Link and Shop Pay in Duet are for personal Pro, Max and Ultra accounts in the wallet’s listed locations. A Team seat does not include those wallets.
 
-Does travelling change whether I can use Duet in Malaysia?
-A trip does not change your plan’s billing country. If you travel with a plan billed in Malaysia, check that Anthropic supports Claude where you will use it. Your organization must also meet the regional requirements.
-
-Can I use Claude Duet in Malaysia on the Claude Free plan?
-No. Claude Duet is not included on Claude Free. You need Claude Pro, Max, Ultra or Team. Enterprise organizations can request private beta access through Anthropic.
+I am in Kuala Lumpur with a UK-billed plan. Does that change access?
+If your plan is still billed in the UK, Duet is unavailable on that plan. The general Claude location rules also apply when travelling.
 
 More: [cost calculator](https://duetkit.is-an.ai/pricing.html) · [is Claude Duet free?](https://duetkit.is-an.ai/free.html) · [troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) · [usage limits](https://duetkit.is-an.ai/limits.html) · [alternatives](https://duetkit.is-an.ai/alternatives.html)
 
@@ -105,10 +67,3 @@ Same question, different billing country — or [search all 249 countries](https
 [Claude Duet in Singapore](https://duetkit.is-an.ai/claude-duet-singapore.html)
 [Claude Duet in Indonesia](https://duetkit.is-an.ai/claude-duet-indonesia.html)
 [Claude Duet in Australia](https://duetkit.is-an.ai/claude-duet-australia.html)
-
-## Planning a Claude Duet subscription in Malaysia?
-
-Run the numbers for Pro, Max, Ultra and Team before you pay — monthly vs annual, one seat or a team.
-
-[Open cost calculator](https://duetkit.is-an.ai/pricing.html)
-[Setup guide](https://duetkit.is-an.ai/guide.html)

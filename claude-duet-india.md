@@ -6,69 +6,43 @@
 
 Claude Duet availability
 
-Yes. India is on Anthropic's official list of 153 countries where Claude Duet is available. Check your plan, the cost and the steps to turn it on.
+Yes. India is on the Duet billing list for Pro, Max, Ultra and Team. Before subscribing, compare what each checkout will charge today.
 
 Available
 153-country official list
 Official list checked December 31, 2026
 [Compare India and Singapore →](https://duetkit.is-an.ai/countries.html#compare=IN,SG)
 
-### Short answer: yes
+Compare in rupees
 
-Claude Duet works in India with a paid Claude Pro, Max, Ultra or Team plan billed in India. The waitlist was lifted on December 10, 2026, so there is no invite code to wait for. A Team owner can confirm the organization setting before you buy a personal subscription.
+## One price says “per month”. What is due today?
 
-Eligibility
+On the annual plan the smaller number can be a monthly equivalent. The amount due is the full year. [Anthropic’s Pro guide](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan) also explains why region and how tax is shown can affect the displayed price.
 
-## What you need to use Claude Duet in India
+- **Check the billing period.** Write down the amount due for one month on the web and in your phone’s store. Record the total due for a year separately.
 
-Three boxes to tick before you pay for a plan.
+- **Match the two checkouts.** If both show ₹, choose INR. Use both after-tax totals or both before-tax totals. Do not mix a dollar amount with rupees.
 
-### A paid Claude plan
+- **Choose how long you need Pro.** For a short project, compare the full annual payment with just those months of monthly billing.
 
-Claude Duet is included with Pro, Max, Ultra and Team. It is **not included on Claude Free**. Enterprise organizations can request private beta access.
+[Compare web and app totals](https://duetkit.is-an.ai/pricing.html#checkout)
+[Check India with Pro →](https://duetkit.is-an.ai/countries.html#country=IN&plan=pro)
 
-### A plan billed in India
+## Already paying for Claude in India?
 
-Check the billing country on your subscription. If you travel, also check [Anthropic’s regional policy](https://www.anthropic.com/legal/supported-regions) for your location and organization.
+### Bought on the web
 
-### An iPhone, Android, Mac or browser
+Open Claude’s Settings → Billing → Invoices. Check that your receipt matches the account you use to open Duet. There is no separate Duet subscription to buy.
 
-Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 31, 2026.
+[Find a web invoice](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs)
 
-Step by step
+### Bought on a phone
 
-## How to get Claude Duet in India
+Look for the receipt in the Apple App Store or Google Play. Check the account and the billing period there before starting a new plan on the web.
 
-The whole setup takes minutes once your plan is active.
+[Paid but Duet is missing?](https://duetkit.is-an.ai/troubleshoot.html)
 
-- **Check your plan.** You need Claude Pro, Max, Ultra or Team billed in India.
-
-- **Upgrade if you are on Free.** Pro is $20/month, or $17/month when billed annually ($200 upfront). [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html)
-
-- **Sign in and open Duet.** Use the iPhone, Android or Mac app, or go to **claude.ai/duet**. On a Team plan, an owner may need to enable it under *Organization settings → Products → Claude Duet*.
-
-- **Connect the tools you actually use.** Email, calendar and the apps you want Duet to check — nothing more than you need. [Safety & permissions →](https://duetkit.is-an.ai/safety.html)
-
-- **Send a first task.** Ask for a draft first and review proposed actions before approving them. [Full setup guide →](https://duetkit.is-an.ai/guide.html)
-
-Guide: [what Claude Duet actually is](https://duetkit.is-an.ai/what-is-claude-duet.html) · [why the Free plan is not eligible](https://duetkit.is-an.ai/free.html) · [Duet missing from your account?](https://duetkit.is-an.ai/troubleshoot.html)
-
-Cost check
-
-## What Claude Duet costs in India
-
-Duet has no separate subscription fee. Most eligible Team workspaces have it on by default. An owner can turn it off.
-
-| Plan | Monthly billing | Annual billing | Includes Claude Duet? |
-| --- | --- | --- | --- |
-| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | Yes |
-| **Claude Max** | $100 / month | — | Yes |
-| **Claude Ultra** | $200 / month | — | Yes |
-| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | Yes (2–150 seats) |
-| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | Yes (2–150 seats) |
-| **Claude Free** | $0 | — | **No** |
-
-Prices in US dollars before applicable taxes. Confirm your final amount on [claude.com/pricing](https://claude.com/pricing).
+For a work seat, use the [Team organization setting](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) and the billing country on the company plan. A personal app receipt describes a different subscription.
 
 FAQ
 
@@ -76,17 +50,14 @@ FAQ
 
 Short answers checked against Anthropic's official help center on December 31, 2026.
 
-Is Claude Duet available in India?
-Yes. India is on Anthropic's official 153-country list, so Claude Duet is available to paid Claude Pro, Max, Ultra and Team plans billed in India. There is no waitlist or invite code as of December 10, 2026.
+What is the exact price of Claude Duet in India?
+Duet has no separate fee. For a current INR amount, read the total on your Pro, Max or Ultra checkout. Team is priced by seat. The publicly listed US price is only a reference.
 
-How much does Claude Duet cost in India?
-Claude Duet has no separate fee — it is included with a paid plan. Claude Pro is $20 per month or $200 up front for a year. Max is $100 per month and Ultra is $200 per month. A Team Standard seat is $25 per month or $240 up front for a year ($20 per month). Team has a two-seat minimum. Prices are quoted in US dollars and local tax may apply.
+If my phone shows a lower monthly price, is the app cheaper?
+Compare the same billing period, currency and tax treatment first. An annual offer can display a lower monthly equivalent while charging for twelve months at once.
 
-Does travelling change whether I can use Duet in India?
-A trip does not change your plan’s billing country. If you travel with a plan billed in India, check that Anthropic supports Claude where you will use it. Your organization must also meet the regional requirements.
-
-Can I use Claude Duet in India on the Claude Free plan?
-No. Claude Duet is not included on Claude Free. You need Claude Pro, Max, Ultra or Team. Enterprise organizations can request private beta access through Anthropic.
+Do I need to pay again to use Duet on a computer?
+Sign into the same eligible account on the web first. If you cannot see Duet, check the plan and workspace you opened before considering another purchase.
 
 More: [cost calculator](https://duetkit.is-an.ai/pricing.html) · [is Claude Duet free?](https://duetkit.is-an.ai/free.html) · [troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) · [usage limits](https://duetkit.is-an.ai/limits.html) · [alternatives](https://duetkit.is-an.ai/alternatives.html)
 
@@ -99,10 +70,3 @@ Same question, different billing country — or [search all 249 countries](https
 [Claude Duet in Singapore](https://duetkit.is-an.ai/claude-duet-singapore.html)
 [Claude Duet in Pakistan](https://duetkit.is-an.ai/claude-duet-pakistan.html)
 [Claude Duet in the United Arab Emirates](https://duetkit.is-an.ai/claude-duet-united-arab-emirates.html)
-
-## Planning a Claude Duet subscription in India?
-
-Run the numbers for Pro, Max, Ultra and Team before you pay — monthly vs annual, one seat or a team.
-
-[Open cost calculator](https://duetkit.is-an.ai/pricing.html)
-[Setup guide](https://duetkit.is-an.ai/guide.html)

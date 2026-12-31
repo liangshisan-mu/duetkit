@@ -22,6 +22,7 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 | Country directory | https://duetkit.is-an.ai/countries.html | Search + filter across 249 countries and regions |
 | Country comparison | https://duetkit.is-an.ai/countries.html#compare=MY,SG | Compare the general Claude policy, Duet billing and personal shopping wallets for two ISO codes |
 | Cost calculator | https://duetkit.is-an.ai/pricing.html | Monthly and annual cost for individual and Team plans |
+| Pro checkout comparison | https://duetkit.is-an.ai/pricing.html#checkout | Web and app totals using the visitor’s own quotes in one currency. Annual totals are paid up front. Do not infer the local price from a US price. |
 | Weekly usage calculator | https://duetkit.is-an.ai/limits.html#weekly-pace | Estimate remaining points per day or hour from one weekly usage bar. Two readings give a steady-pace scenario, without account access. |
 | December 2026 Duet credit | https://duetkit.is-an.ai/limits.html#duet-credit | Check how much of the promotional balance could be usable before reset or the scheduled end. Ask whether a 24-hour limit is displayed. Keep dollar amounts separate from plan percentages. |
 | Agent comparison | https://duetkit.is-an.ai/compare.html | Duet, ChatGPT dots, Meta Muse and Grok Bot plans, a sample brief and source links. Personal Gemini agent and business rollout are covered separately. |
