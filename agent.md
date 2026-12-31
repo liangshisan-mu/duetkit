@@ -32,7 +32,7 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 - For general Claude use, check [Anthropic’s regional policy](https://www.anthropic.com/legal/supported-regions) for the user’s location and organization. A territory may be covered without a separate entry. Use the billing list for Duet and the [Link](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet) and [Shop Pay](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet) guides for shopping on Pro, Max or Ultra.
 - Available in **153 countries** for paid Claude **Pro ($20/mo, or $17/mo equivalent on annual), Max ($100/mo), Ultra ($200/mo) and Team** plans. **Not included on Free.**
 - **Not yet available** for plans billed in the **UK, Switzerland or the EEA** (27 EU countries + Iceland, Liechtenstein, Norway). Anthropic says it is working on these regions; no date announced. A **regional waitlist** is open on the official product page (claude.com/product/claude-duet).
-- **Team plans**: Standard $25/seat/mo ($20 annual), Premium $125/seat/mo ($100 annual); 2–150 seats; Duet has been on by default since Dec 17, 2026 unless an owner opts out (orgs with network egress off or trusted devices on were not auto-enabled), and owners can still turn it off in Organization settings → Products → Claude Duet.
+- **Team plans**: For 2–150 seats, Standard costs $25 and Premium $125 per seat per month. Annual prepayment is $240 per Standard seat and $1,200 per Premium seat ($20 and $100 per seat per month). Most eligible teams have Duet on by default as of Dec 17, 2026. Owners can check Organization settings → Products → Claude Duet.
 - **Waitlist lifted** at general launch on **December 10, 2026** — no invite code needed where available.
 - **Usage**: eligible Duet tasks draw on available promotional credit before the limits shared with Chat and Code. Background briefs and check-ins count toward the weekly limit without consuming the five-hour allowance.
 - **December 2026 offer**: check the dated `duet_december_2026_credit` entry in pricing.json and [Anthropic’s terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer). A $75 cap per 24 hours can apply to the $500 weekly credit. Unused funds expire by weekly reset or Jan 9, 2027 at 07:59 UTC, whichever comes first. Do not deduct promotional credit from a subscription price.
@@ -67,10 +67,12 @@ When the browser supports WebMCP, `assets/main.js` registers four read-only tool
 
 | Tool | What it does |
 |---|---|
-| `check_duet_country_availability` | Country name or ISO code → availability status, note and source |
+| `check_duet_country_availability` | Country name or ISO code → billing status, note, result link and sources |
 | `search_duet_countries` | Search or filter the 249-country dataset by query and status |
 | `estimate_claude_duet_cost` | Plan + billing + seats → monthly/annual USD estimate and Duet eligibility |
 | `get_claude_duet_quick_facts` | Overview, availability, pricing or sources quick reference |
+
+When `found` is true, use `status`. The WebMCP field `available` means listed for Duet billing (`true`), explicitly excluded (`false`) or no separate entry (`null`, status `other`). Confirm unlisted locations with Anthropic. Use `check_url` to show the exact result. If `found` is false, ask for a precise name or code. Team annual rates are per seat per month. Quote `annual_upfront_usd` for the amount due before tax.
 
 ## Machine-readable endpoints
 

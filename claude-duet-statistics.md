@@ -121,10 +121,10 @@ How many countries have Claude Duet?
 As of December 31, 2026, Claude Duet is available in 153 countries and regions for paid Claude plans. It is not yet available for paid plans billed in 32 markets: the 30 countries of the EEA, the United Kingdom and Switzerland. Eligibility follows the billing country of your paid plan.
 
 How much does Claude Duet cost?
-There is no separate Claude Duet fee. It is included with Claude Pro ($20/month, or about $17/month with annual billing at $200 up front), Max ($100/month), Ultra ($200/month) and Team plans ($25/seat/month Standard or $125/seat/month Premium monthly; $20 or $100 annual). Claude Free does not include Duet. [Open the cost calculator →](https://duetkit.is-an.ai/pricing.html)
+There is no separate Claude Duet fee. It is included with Claude Pro ($20/month, or about $17/month with annual billing at $200 up front), Max ($100/month), Ultra ($200/month) and Team plans. A Standard seat costs $25 per month or $240 for a year up front. A Premium seat costs $125 per month or $1,200 for a year up front. Claude Free does not include Duet. [Open the cost calculator →](https://duetkit.is-an.ai/pricing.html)
 
 When did Claude Duet launch?
-Claude Duet opened as a waitlisted research preview on October 21, 2026. Anthropic lifted the waitlist and made it generally available on December 10, 2026. Team plans switched Duet on by default on December 17, 2026 unless an owner opted out. [Waitlist details →](https://duetkit.is-an.ai/waitlist.html)
+Claude Duet opened as a waitlisted research preview on October 21, 2026. Anthropic lifted the waitlist and made it generally available on December 10, 2026. Duet turned on by default for most eligible teams on December 17, 2026. Owners can change that setting. [Waitlist details →](https://duetkit.is-an.ai/waitlist.html)
 
 Is Claude Duet free?
 No. Claude Duet has no separate fee, but it requires a paid Claude Pro, Max, Ultra or Team plan. It is not included on the Claude Free plan. Background briefs and check-ins also count toward the plan's weekly usage limit. [Free-plan rules →](https://duetkit.is-an.ai/free.html)

@@ -174,7 +174,7 @@ Does it depend on where I am or where I'm billed?
 A VPN does not change the **country on your paid plan**. Plans billed in the UK, Switzerland or the EEA still lack Duet. Claude’s rules for your physical location also apply. [Compare the two lists](https://duetkit.is-an.ai/countries.html#country-compare).
 
 When did Claude Duet launch — and what changes on Dec 17?
-Claude Duet opened as a waitlisted research preview on October 21, 2026. On December 10, 2026, Anthropic lifted the waitlist and made it generally available in 153 countries for Pro, Max, Ultra and Team plans. **Team plans switched Duet on by default on December 17, 2026** unless an owner chose "Keep disabled" — and owners can still turn it off. [Full waitlist update →](https://duetkit.is-an.ai/waitlist.html) [Team rollout checklist →](https://duetkit.is-an.ai/team.html)
+Claude Duet opened as a waitlisted research preview on October 21, 2026. On December 10, 2026, Anthropic lifted the waitlist and made it generally available in 153 countries for Pro, Max, Ultra and Team plans. **Most eligible teams got Duet by default on December 17, 2026.** Owners can check the setting or turn it off. [Full waitlist update →](https://duetkit.is-an.ai/waitlist.html) [Team rollout checklist →](https://duetkit.is-an.ai/team.html)
 
 What's the cheapest way to try it?
 If you're an individual, Claude Pro is the cheapest route: $20/month, or $17/month if you pay $200 for a year up front. If you only need it for a short project, monthly Pro is cheaper than committing to a year. [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html)

@@ -58,11 +58,46 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "What is the difference between Claude Duet and Claude Cowork?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Duet is a proactive assistant: it sends a morning brief, checks connected apps during the day and messages you when something needs a decision. Claude Cowork is a task-based agent: you describe an outcome and it plans and executes the work, including document creation and, on desktop, local file work."}},
-    {"@type": "Question", "name": "Are Claude Duet and Claude Cowork included in Claude Pro?", "acceptedAnswer": {"@type": "Answer", "text": "Both are included with paid Claude plans, with no separate add-on fee listed. Claude Duet is available on Pro, Max, Ultra and Team in 153 supported countries. Claude Cowork is available on Pro, Max, Ultra, Team and Enterprise. Claude Duet is not included on Claude Free."}},
-    {"@type": "Question", "name": "Does Claude Cowork work on Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude Cowork has a desktop app for macOS, Windows and Linux (beta), plus web and mobile availability on paid plans. Claude Duet has no separate Windows app listed; Windows users open claude.ai/duet in a browser."}},
-    {"@type": "Question", "name": "Can Claude Duet access my local files like Cowork?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Duet cannot see the files on your computer except files you attach, drop in or open with the Mac app. On a Mac it can read folders and use apps you allow. Claude Cowork on desktop can read from and write to local folders you connect."}},
-    {"@type": "Question", "name": "Can I use Claude Duet and Claude Cowork together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Anthropic says Claude Duet can work with your Cowork tasks, projects and Claude Code sessions. Duet is designed to ask before messaging a session, task or project unless you choose to always allow it."}}
+    {
+      "@type": "Question",
+      "name": "Is Claude Duet the same as Claude Cowork?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. They share Anthropic's agentic architecture and plan usage, but the trigger is different: Duet acts proactively from what it notices in connected apps and messages you first; Cowork executes a task you describe. Cowork also has direct local-folder access on desktop, while Duet's computer access is mainly its cloud computer and opted-in Mac folders."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which one is better for writing and research?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a specific brief, report or slide deck you hand off once, Cowork is the more natural fit. Duet is better when the work should be monitored continuously and brought to you — an inbox summary, a follow-up on a quiet thread or a check across business apps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need both?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Start with the one that matches your bottleneck. If you mostly need deliverables from files and notes, use Cowork. If your day is fragmented across email, calendar and chat, start with Duet. Both use the same plan usage pool, so running both heavily can hit limits faster."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Claude Cowork work on Windows while Duet has no Windows app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Correct as of December 29, 2026. Cowork has a Claude Desktop app for macOS, Windows and Linux (beta). Claude Duet is available on iPhone, Android, Mac and the web at claude.ai/duet; no separate Windows Duet app is listed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are both included in Claude Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, both are available on Pro with no separate add-on fee. Duet still depends on your billing country: it is not yet available for plans billed in the UK, Switzerland or the EEA."
+      }
+    }
   ]
 }
 </script>
@@ -381,7 +416,7 @@
     <div class="stat-row">
       <div class="stat"><div class="n">$20<span style="font-size:1rem;font-weight:700;color:var(--muted);">/mo</span></div><div class="l">Claude Pro: the cheapest individual plan that includes Duet and Cowork. Annual billing is about $17/month ($200 up front).</div></div>
       <div class="stat"><div class="n">$100<span style="font-size:1rem;font-weight:700;color:var(--muted);">/mo</span></div><div class="l">Claude Max: more usage and access to Fable in Duet.</div></div>
-      <div class="stat"><div class="n">$25<span style="font-size:1rem;font-weight:700;color:var(--muted);">/seat</span></div><div class="l">Team Standard monthly ($20 annual) with 2–150 seats; Duet must be enabled by an owner.</div></div>
+      <div class="stat"><div class="n">$25<span style="font-size:1rem;font-weight:700;color:var(--muted);">/seat</span></div><div class="l">Team Standard per month, or $240 per seat up front for a year. Check the Team setting.</div></div>
     </div>
     <p class="small muted mt-2"><a href="pricing.html">Run the plan cost calculator →</a> · <a href="free.html">Is Claude Duet free?</a></p>
   </div>
@@ -496,6 +531,6 @@
   </div>
 </footer>
 
-<script src="_v/0f31a59b/assets/main.js?v=0f31a59b"></script>
+<script src="_v/a67419ef/assets/main.js?v=a67419ef"></script>
 </body>
 </html>

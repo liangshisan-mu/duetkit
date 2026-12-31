@@ -58,11 +58,46 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "Does Claude Duet ask before sending emails or spending money?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic says Claude Duet is designed to ask for approval before sending messages, paying, signing or deleting. It also says Duet never trades securities or moves money between accounts."}},
-    {"@type": "Question", "name": "What apps can Claude Duet access?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Duet can work with connectors you have already connected in Claude, such as Gmail, Google Calendar, Google Drive and Slack. You can disconnect an app from Claude settings at any time."}},
-    {"@type": "Question", "name": "Can Claude Duet access my local files?", "acceptedAnswer": {"@type": "Answer", "text": "The Mac app can read folders and use apps you allow. The cloud computer runs in its own virtual machine, so work can continue after you close your laptop."}},
-    {"@type": "Question", "name": "Who can turn on Claude Duet for a Team plan?", "acceptedAnswer": {"@type": "Answer", "text": "An owner turns Claude Duet on or off under Organization settings → Products → Claude Duet. Some organizations with network egress off or trusted devices enabled do not get automatic activation, so an owner may need to check the setting."}},
-    {"@type": "Question", "name": "Can Claude Duet buy things for me?", "acceptedAnswer": {"@type": "Answer", "text": "Only with your approval per purchase. Claude Duet supports Link (Stripe's wallet) in the US, Brazil, Canada, Japan, Mexico and Singapore, and Shop Pay (Shopify's wallet) in the US, on Pro, Max and Ultra plans. Each purchase uses a one-time card that works once, up to the amount you approved. You connect these wallets inside Claude Duet, not in the connectors directory."}}
+    {
+      "@type": "Question",
+      "name": "Can Claude Duet send email without asking me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Anthropic says Claude Duet is designed to ask before sending messages. Keep “draft only” in your first routines and review the recipient, tone and facts before sending anything."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Claude Duet have access to my computer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude Duet works in its own cloud computer. If you use the Mac app, it can read folders and use apps you allow. It does not automatically get access to everything on your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I disconnect an app later?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Anthropic says you can disconnect an app at any time from Claude settings. Start with the minimum and review connected apps regularly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Claude Duet buy things for me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only with your approval per purchase. Duet supports Link (US, Brazil, Canada, Japan, Mexico, Singapore) and Shop Pay (US) on Pro, Max and Ultra plans. Each approved purchase uses a one-time card capped at the amount you approved. You connect the wallets inside Claude Duet itself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Claude Duet available on the Free plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It requires a paid Pro, Max, Ultra or Team plan in a supported billing country."
+      }
+    }
   ]
 }
 </script>
@@ -465,6 +500,6 @@
   </div>
 </footer>
 
-<script src="_v/0f31a59b/assets/main.js?v=0f31a59b"></script>
+<script src="_v/a67419ef/assets/main.js?v=a67419ef"></script>
 </body>
 </html>

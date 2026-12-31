@@ -27,7 +27,7 @@ Open the Apple menu and choose **About This Mac**. Look for the [chip or process
 
 If you created your account with Apple, use the email listed in your Claude account settings. Sign in with Apple is unavailable in the Duet Mac app.
 
-If your organization requires a particular browser for single sign-on, try Duet on the web in that browser. A Team owner must also enable Duet.
+If your organization requires a particular browser for single sign-on, try Duet on the web in that browser. Most eligible teams have Duet on by default. If it is off, ask an owner to enable it.
 
 [Check your plan and billing country](https://duetkit.is-an.ai/countries.html)
 

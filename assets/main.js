@@ -129,10 +129,24 @@
       };
     }
 
+    // Only the billing list is being checked. An omitted location is not a rejection.
+    function billingNote(c) {
+      if (c.status === "other") {
+        var raw = window.DUET_COUNTRIES;
+        var territory = c.claude_region === "territory_example" ||
+          (raw && raw.policyTerritories && raw.policyTerritories.includes(c.code));
+        return (territory ? "Claude's general policy covers this territory. " : "") +
+          "No separate Duet billing entry. Verify eligibility with Anthropic before subscribing.";
+      }
+      if (c.status === "excluded") return "Not yet available for plans billed here. No launch date announced.";
+      var exception = c.code === "UA" ? "Except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions. " : "";
+      return exception + "Listed for Pro, Max, Ultra and Team billing. Check general access rules and, for Team, the organization setting.";
+    }
+
     var jobs = [
       {
         name: "check_duet_country_availability",
-        description: "Check Claude Duet access for a billing country or ISO code.",
+        description: "Check Duet billing by country name or ISO code. A missing listing returns null, not a denial.",
         inputSchema: {
           type: "object",
           additionalProperties: false,
@@ -156,9 +170,11 @@
             code: c.code,
             name: c.name,
             status: c.status,
-            available: c.status === "available",
+            available: c.status === "other" ? null : c.status === "available",
             label: api.statusLabel(c.status),
-            note: c.note,
+            note: billingNote(c),
+            check_url: SITE + "/countries.html#country=" + c.code,
+            region_source: "https://www.anthropic.com/legal/supported-regions",
             checked: api.countryChecked || CHECKED,
             source: SITE + "/countries.html",
             official_source: OFFICIAL_COUNTRIES
@@ -173,7 +189,7 @@
           additionalProperties: false,
           properties: {
             query: { type: "string", description: "Country, alias or ISO code fragment." },
-            status: { type: "string", enum: ["all", "available", "excluded", "other"], description: "Excluded means UK, Switzerland or EEA.", default: "all" },
+            status: { type: "string", enum: ["all", "available", "excluded", "other"], description: "Excluded covers the UK, Switzerland and EEA. Other means no separate Duet billing entry.", default: "all" },
             limit: { type: "integer", minimum: 1, maximum: 50, description: "Result limit.", default: 10 }
           }
         },
@@ -217,7 +233,7 @@
             return Object.assign(out, { billing: "monthly", monthly_usd: 0, annual_upfront_usd: 0, yearly_total_usd: 0, includes_duet: false, note: "Free excludes Duet. Pro starts at $20/month." });
           }
           if (plan === "pro") {
-            if (billing === "annual") return Object.assign(out, { monthly_usd: 20, monthly_equivalent_usd: 16.67, annual_upfront_usd: 200, yearly_total_usd: 200, annual_savings_usd: 40, note: "Annual prepayment." });
+            if (billing === "annual") return Object.assign(out, { monthly_usd: 20, monthly_equivalent_usd: 16.67, annual_upfront_usd: 200, yearly_total_usd: 200, annual_savings_usd: 40, note: "Pay $200 up front for one year. The $20 monthly price is for comparison only." });
             return Object.assign(out, { monthly_usd: 20, annual_upfront_usd: 0, yearly_total_usd: 240, monthly_equivalent_usd: 20, note: "Monthly billing." });
           }
           if (plan === "max" || plan === "ultra") {
@@ -260,8 +276,8 @@
           var section = (args && args.section) || "overview";
           var facts = {
             overview: { what: "Claude Duet is Anthropic's always-on work agent, generally available since Dec 10, 2026 (preview from Oct 21, 2026).", included: "Included with paid Pro, Max, Ultra and Team plans billed in a supported country; not on Free.", limits: "Shares the usage pool with Claude Chat and Claude Code.", team: "Most eligible teams have Duet on by default. Check organization settings." },
-            availability: { supported: 153, not_yet: "UK, Switzerland and EEA (32 countries total); no date announced.", total: 249, rule: "Eligibility follows the billing country of the paid plan.", data: SITE + "/api/countries.json" },
-            pricing: { free: "$0, Duet not included", pro: "$20/mo, or $200/yr (about $16.67/mo), Duet included", max: "$100/mo, Duet included", ultra: "$200/mo, Duet included", team_standard: "$25/seat/mo or $20 annual, Duet included, 2-150 seats", team_premium: "$125/seat/mo or $100 annual, Duet included", currency: "USD excluding tax", data: SITE + "/api/pricing.json" },
+            availability: { supported: 153, not_yet: "UK, Switzerland and EEA (32 countries total); no date announced.", total: 249, unlisted: 64, rule: "Use the paid plan's billing country. Confirm unlisted locations with Anthropic. Physical location, organization restrictions and Team settings still apply.", data: SITE + "/api/countries.json" },
+            pricing: { free: "$0, Duet not included", pro: "$20/mo, or $200/yr (about $16.67/mo), Duet included", max: "$100/mo, Duet included", ultra: "$200/mo, Duet included", team_standard: "$25 per seat per month, or $20 per seat per month billed annually ($240 per seat up front). Duet included, 2-150 seats.", team_premium: "$125 per seat per month, or $100 per seat per month billed annually ($1,200 per seat up front). Duet included.", currency: "USD excluding tax", data: SITE + "/api/pricing.json" },
             sources: { help_center: OFFICIAL_COUNTRIES, pricing: OFFICIAL_PRICING, waitlist: "https://claude.com/resources/articles/claude-duet-waitlist-lifted", pages: [SITE + "/countries.html", SITE + "/pricing.html", SITE + "/guide.html", SITE + "/compare.html"], llms: SITE + "/llms.txt", agent: SITE + "/agent.md", disclaimer: "Independent, not affiliated with Anthropic." }
           };
           if (!facts[section]) throw new Error("Unknown section. Use overview, availability, pricing or sources.");
@@ -284,27 +300,7 @@
     var excluded = new Set(raw.excluded);
     var eea = new Set(raw.eea);
 
-    var nameOverrides = {
-      US: "United States", GB: "United Kingdom", KR: "South Korea", KP: "North Korea",
-      RU: "Russia", VN: "Vietnam", TR: "Türkiye (Turkey)", CI: "Côte d'Ivoire", CZ: "Czechia",
-      CD: "DR Congo", CG: "Republic of the Congo", PS: "Palestine", TW: "Taiwan",
-      VA: "Vatican City", AE: "United Arab Emirates", BO: "Bolivia", BN: "Brunei", LA: "Laos",
-      MD: "Moldova", TZ: "Tanzania", VE: "Venezuela", IR: "Iran", SY: "Syria",
-      HK: "Hong Kong", MO: "Macao", PR: "Puerto Rico"
-    };
-    var displayNames = null;
-    try {
-      displayNames = new Intl.DisplayNames(["en"], { type: "region" });
-    } catch (e) { /* older browser */ }
-
-    function niceName(c) {
-      if (nameOverrides[c.code]) return nameOverrides[c.code];
-      if (displayNames) {
-        try { var n = displayNames.of(c.code); if (n && n !== c.code) return n; } catch (e) {}
-      }
-      return c.name;
-    }
-
+    var names = raw.displayNames || {};
     return raw.all.map(function (c) {
       var status = supported.has(c.code) ? "available" : (excluded.has(c.code) ? "excluded" : "other");
       var note = "";
@@ -312,7 +308,7 @@
       if (status === "excluded") note = eea.has(c.code) ? "EEA — Anthropic is working on this region" : "Anthropic is working on this region";
       if (status === "other") note = "Not on the official 153-country list";
       if (c.code === "UA" && status === "available") note = "Available except Crimea, Donetsk, Kherson, Luhansk & Zaporizhzhia";
-      return { code: c.code, name: niceName(c), status: status, note: note };
+      return { code: c.code, name: names[c.code] || c.name, status: status, note: note };
     });
   }
 

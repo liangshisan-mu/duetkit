@@ -58,11 +58,54 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "How much does Claude Duet cost?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Duet has no separate price. It is included with Claude Pro ($20/month, or $17/month with annual billing), Max ($100/month), Ultra ($200/month), and Team ($25/seat/month monthly or $20 annual for Standard; $125/$100 for Premium). You can't get Claude Duet on the Free plan."}},
-    {"@type": "Question", "name": "Is Claude Duet included in Claude Pro?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude Duet is included with Claude Pro at no extra fee, as long as your paid plan is billed in one of the 153 supported countries. It uses the same usage limits as the rest of your Claude plan."}},
-    {"@type": "Question", "name": "Can I pay for Claude Pro annually to save money?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude Pro costs $200 billed up front for a year, which Anthropic lists as $17/month (about $16.67/month exactly) instead of $20/month. Annual billing saves $40 per year compared with paying $240 monthly. Max and Ultra are billed monthly only."}},
-    {"@type": "Question", "name": "How much does Claude Duet cost for a Team plan?", "acceptedAnswer": {"@type": "Answer", "text": "Team plans have a 2-seat minimum. A Standard seat is $25/seat/month billed monthly or $20/seat/month billed annually; a Premium seat is $125/seat/month monthly or $100/seat/month annually. Both seat types include Claude Duet, and you can mix seat types."}},
-    {"@type": "Question", "name": "Does Claude Duet use my regular Claude limits?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude Duet shares the same pool as Claude Chat, Claude Code and other Claude features, including the five-hour session limit and weekly limits. Proactive background work like the morning brief and check-ins counts toward your weekly limit but not the five-hour one."}}
+    {
+      "@type": "Question",
+      "name": "Does Claude Duet cost extra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Claude Duet is included with Claude Pro, Max, Ultra and Team at no additional fee. You still need one of those plans and your plan must be billed in one of the 153 supported countries. It is not available on the Free plan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a free trial for Claude Duet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Anthropic does not list a separate free trial for Claude Duet. The cheapest way to use it is a paid Claude Pro plan at $20 for one month. If you cancel, your plan stays active until the end of the billing period. Beware of third-party \"Duet invite\" or \"free trial\" offers — there are no invite codes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is annual billing worth it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pro costs $200 up front for a year, about $16.67 per month. Ten $20 monthly payments cost the same. If you pay for all twelve months, annual billing saves $40. For two Team Standard seats, expect $480 up front for a year or $50 each month. Both examples exclude tax."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my Team total say 2 seats minimum?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude Team requires 2 to 150 seats. You can mix Standard and Premium seats. Annual billing costs $240 per Standard seat and $1,200 per Premium seat up front. Both include Duet in supported billing countries if the organization has it on."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I hit my usage limit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wait for it to reset, move to a higher plan, or turn on usage credits on paid plans to keep working at standard API rates. For Claude Duet specifically, the morning brief and check-ins pause until your limit resets; other routines continue only if usage credits are on. Limits are shared across Claude Chat, Claude Code and Claude Duet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do these prices come from?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All prices were checked on claude.com/pricing on December 31, 2026, and cross-checked with Anthropic's Get started with Claude Duet help article. Amounts exclude tax and may change."
+      }
+    }
   ]
 }
 </script>
@@ -424,11 +467,11 @@
       </details>
       <details>
         <summary>Is annual billing worth it?</summary>
-        <div class="faq-a"><p>On Pro, annual billing is $200 up front instead of $240 paid monthly — a $40/year saving (Anthropic lists it as "$17/month"; exactly it is $16.67/month). It's worth it if you're confident you'll keep the plan for a full year. If you're new to Duet, start monthly to make sure it fits your workflow and usage limits first.</p></div>
+        <div class="faq-a"><p>Pro costs $200 up front for a year, about $16.67 per month. Ten $20 monthly payments cost the same. If you pay for all twelve months, annual billing saves $40. For two Team Standard seats, expect $480 up front for a year or $50 each month. Both examples exclude tax.</p></div>
       </details>
       <details>
         <summary>Why does my Team total say 2 seats minimum?</summary>
-        <div class="faq-a"><p>Claude Team plans support teams of 2 to 150 people. A single-person account should use Pro, Max or Ultra instead. On Team you can mix Standard and Premium seats; both include Claude Duet.</p></div>
+        <div class="faq-a"><p>Claude Team requires 2 to 150 seats. You can mix Standard and Premium seats. Annual billing costs $240 per Standard seat and $1,200 per Premium seat up front. Both include Duet in supported billing countries if the organization has it on.</p></div>
       </details>
       <details>
         <summary>What happens if I hit my usage limit?</summary>
@@ -518,7 +561,7 @@
   </div>
 </footer>
 
-<script src="_v/0f31a59b/assets/main.js?v=0f31a59b"></script>
+<script src="_v/a67419ef/assets/main.js?v=a67419ef"></script>
 <script>
 (function () {
   var mode = location.hash === "#team" ? "team" : "individual";

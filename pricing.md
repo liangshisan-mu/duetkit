@@ -162,10 +162,10 @@ Is there a free trial for Claude Duet?
 Anthropic does not list a separate free trial for Claude Duet. The cheapest way to use it is a paid Claude Pro plan at $20 for one month. If you cancel, your plan stays active until the end of the billing period. Beware of third-party "Duet invite" or "free trial" offers — there are no invite codes. [Read the full free-plan breakdown →](https://duetkit.is-an.ai/free.html)
 
 Is annual billing worth it?
-On Pro, annual billing is $200 up front instead of $240 paid monthly — a $40/year saving (Anthropic lists it as "$17/month"; exactly it is $16.67/month). It's worth it if you're confident you'll keep the plan for a full year. If you're new to Duet, start monthly to make sure it fits your workflow and usage limits first.
+Pro costs $200 up front for a year, about $16.67 per month. Ten $20 monthly payments cost the same. If you pay for all twelve months, annual billing saves $40. For two Team Standard seats, expect $480 up front for a year or $50 each month. Both examples exclude tax.
 
 Why does my Team total say 2 seats minimum?
-Claude Team plans support teams of 2 to 150 people. A single-person account should use Pro, Max or Ultra instead. On Team you can mix Standard and Premium seats; both include Claude Duet.
+Claude Team requires 2 to 150 seats. You can mix Standard and Premium seats. Annual billing costs $240 per Standard seat and $1,200 per Premium seat up front. Both include Duet in supported billing countries if the organization has it on.
 
 What happens if I hit my usage limit?
 Wait for it to reset, move to a higher plan, or turn on usage credits on paid plans to keep working at standard API rates. For Claude Duet specifically, the morning brief and check-ins pause until your limit resets; other routines continue only if usage credits are on. Limits are shared across Claude Chat, Claude Code and Claude Duet.

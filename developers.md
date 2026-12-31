@@ -110,7 +110,7 @@ Checked December 31, 2026 against Anthropic's Help Center and Claude pricing pag
 
 - `excluded` — not yet available: the UK, Switzerland and the 30 EEA countries (32 total). No date announced.
 
-- `other` — not on Anthropic's official 153-country list (64 countries and regions).
+- `other` — no separate billing entry (64 locations). Verify these with Anthropic before making a purchase.
 
 Use the country on the paid plan’s invoice. A supported billing country alone cannot confirm that the organization has enabled Duet. [Check the Malaysia Team example](https://duetkit.is-an.ai/countries.html#country=MY&plan=team).
 
@@ -136,7 +136,9 @@ A browser with WebMCP can call these four read-only tools. The two country tools
 
 ### check_duet_country_availability
 
-Accepts a country name or ISO code and returns availability status, note and source.
+Pass a country name or two-letter code. Read `status` first. The `available` field is `true` for listed billing countries, `false` for explicit exclusions and `null` for `other`. A missing entry needs confirmation.
+
+For example, [Puerto Rico](https://duetkit.is-an.ai/countries.html#country=PR) is covered by the general Claude policy but has no separate Duet billing entry. Use `check_url` to open the matching result. If `found` is false, ask for a precise country or code.
 
 ### search_duet_countries
 
@@ -144,7 +146,7 @@ Searches the 249-country dataset with an optional status filter and result limit
 
 ### estimate_claude_duet_cost
 
-Estimates monthly or annual cost for Free, Pro, Max, Ultra, Team Standard or Team Premium, including seat totals.
+Compare plan costs in USD before tax. For two Standard seats billed annually, `monthly_equivalent_usd` is 40 and `annual_upfront_usd` is 480. Use the up-front amount for the payment due.
 
 ### get_claude_duet_quick_facts
 

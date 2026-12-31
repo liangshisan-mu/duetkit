@@ -80,7 +80,7 @@ Is Claude Duet available in Colombia?
 Yes. Colombia is on Anthropic's official 153-country list, so Claude Duet is available to paid Claude Pro, Max, Ultra and Team plans billed in Colombia. There is no waitlist or invite code as of December 10, 2026.
 
 How much does Claude Duet cost in Colombia?
-Claude Duet has no separate fee — it is included with a paid plan. Claude Pro is $20 per month, or $17 per month billed annually ($200 upfront); Max is $100 per month; Ultra is $200 per month; Team starts at $25 per seat per month ($20 billed annually). Prices are quoted in US dollars and local tax may apply.
+Claude Duet has no separate fee — it is included with a paid plan. Claude Pro is $20 per month or $200 up front for a year. Max is $100 per month and Ultra is $200 per month. A Team Standard seat is $25 per month or $240 up front for a year ($20 per month). Team has a two-seat minimum. Prices are quoted in US dollars and local tax may apply.
 
 Does travelling change whether I can use Duet in Colombia?
 A trip does not change your plan’s billing country. If you travel with a plan billed in Colombia, check that Anthropic supports Claude where you will use it. Your organization must also meet the regional requirements.

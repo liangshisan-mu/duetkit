@@ -57,7 +57,7 @@ You may have more than one Claude account. Sign in with the one that has the pai
 
 ### On a Team plan?
 
-An owner has to turn Claude Duet on under **Organization settings → Products → Claude Duet**. Some organizations with network egress off or trusted devices on are not switched on automatically. [Team rollout checklist →](https://duetkit.is-an.ai/team.html)
+Most eligible teams have Duet on by default. An owner can check **Organization settings → Products → Claude Duet**. Some organizations with network egress off or trusted devices on are not switched on automatically. [Team rollout checklist →](https://duetkit.is-an.ai/team.html)
 
 ### Using the official URL?
 
@@ -104,7 +104,7 @@ Does Claude Duet work on iPhone and Android?
 Yes. Anthropic lists standalone apps for iPhone and Android, plus Mac and the web at claude.ai/duet. Sign in with the same Claude account as your paid plan.
 
 I downloaded it, but Duet does not appear after login.
-Check the four causes in order: wrong Claude account, Team workspace not enabled by an owner, unsupported billing country, or plan not active. [Work through the 7-point checklist →](https://duetkit.is-an.ai/troubleshoot.html)
+Check the four causes in order: wrong Claude account, Duet turned off for the Team workspace, unsupported billing country, or plan not active. [Work through the 7-point checklist →](https://duetkit.is-an.ai/troubleshoot.html)
 
 ## Download sorted. Now check if it will work for you.
 

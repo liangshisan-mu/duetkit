@@ -43,7 +43,7 @@ console.log(uk.status, uk.note);
 |---|---|---|
 | `available` | Included with paid Claude Pro, Max, Ultra and Team plans billed in that country. | 153 |
 | `excluded` | Not yet available: the UK, Switzerland and the EEA. No date announced; a regional waitlist is open at claude.com/product/claude-duet. | 32 |
-| `other` | Not on Anthropic's official 153-country list. | 64 |
+| `other` | No separate Duet billing entry. Confirm eligibility with Anthropic. | 64 |
 
 Each country object has `code`, `name`, `status`, `note` and `page` (a dedicated guide URL or `null`).
 
@@ -51,7 +51,7 @@ Each country object has `code`, `name`, `status`, `note` and `page` (a dedicated
 
 - Claude Duet has no separate fee; it is included with paid plans in supported countries and not on the Free plan.
 - Pro $20/month (or $200/year up front, about $16.67/month), Max $100/month, Ultra $200/month.
-- Team Standard $25/seat/month ($20 annual), Team Premium $125/seat/month ($100 annual), 2–150 seats.
+- Team (2–150 seats) costs $25 per Standard seat or $125 per Premium seat each month. Annual billing is $20 or $100 per seat per month respectively, paid up front at $240 or $1,200 per seat for the year.
 - Prices are USD and exclude tax; checked 2026-12-31 against https://claude.com/pricing.
 
 ## Errors
@@ -65,6 +65,7 @@ The host is a static object store. Only the documented paths return data; unknow
 - Agent quick reference: https://duetkit.is-an.ai/agent.md
 - Page index: https://duetkit.is-an.ai/llms.txt
 - Developer guide: https://duetkit.is-an.ai/developers.html
+- For a matched WebMCP lookup, `available` is true for a supported billing country, false for an explicit exclusion and null for `other`. Quote the result from `check_url` and keep general region rules separate.
 - WebMCP browser tools: `check_duet_country_availability`, `search_duet_countries`, `estimate_claude_duet_cost`, `get_claude_duet_quick_facts` (registered by `assets/main.js` via `document.modelContext.registerTool`).
 
 ## Source

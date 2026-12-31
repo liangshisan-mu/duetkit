@@ -113,10 +113,46 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "Is Claude Duet free?", "acceptedAnswer": {"@type": "Answer", "text": "No. Claude Duet has no separate fee, but it requires a paid Claude Pro ($20/month or $17/month billed annually), Max ($100/month), Ultra ($200/month) or Team plan. It is not included on the Free plan."}},
-    {"@type": "Question", "name": "Which countries can use Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "As of December 31, 2026, Claude Duet is available in 153 countries, including the US, Canada, Australia, India, Japan, Singapore and Malaysia. It is not yet available for plans billed in the UK, Switzerland or the EEA; a regional waitlist for those regions is open on the official Claude Duet product page. Eligibility depends on the billing country of your paid plan."}},
-    {"@type": "Question", "name": "When did Claude Duet launch?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Duet opened as a waitlisted research preview on October 21, 2026. Anthropic lifted the waitlist and made it generally available on December 10, 2026. Team plans switched it on by default on December 17, 2026 unless an owner opted out."}},
-    {"@type": "Question", "name": "What is the cheapest way to get Claude Duet?", "acceptedAnswer": {"@type": "Answer", "text": "The cheapest individual route is Claude Pro at $20 per month, or about $17 per month if billed annually ($200 up front). If you are on a Team plan, Duet is included with both Standard and Premium seats."}}
+    {
+      "@type": "Question",
+      "name": "Is Claude Duet free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no separate Claude Duet subscription, but it requires a paid Claude plan: Pro ($20/month, or $17/month billed annually at $200 up front), Max ($100/month), Ultra ($200/month) or Team. It is not included on the Claude Free plan. Having a paid plan also doesn't make Duet \"unlimited\" — it uses your plan's shared usage limits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which countries can use Claude Duet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As of December 31, 2026, 153 countries are supported, including the US, Canada, Australia, India, Japan, Singapore, Brazil and most of the world. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported; Anthropic says it is working on those regions but has not given a date. Users there can join a regional waitlist on the official product page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it depend on where I am or where I'm billed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A VPN does not change the country on your paid plan. Plans billed in the UK, Switzerland or the EEA still lack Duet. Claude’s rules for your physical location also apply. Compare the two lists."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When did Claude Duet launch — and what changes on Dec 17?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude Duet opened as a waitlisted research preview on October 21, 2026. On December 10, 2026, Anthropic lifted the waitlist and made it generally available in 153 countries for Pro, Max, Ultra and Team plans. Most eligible teams got Duet by default on December 17, 2026. Owners can check the setting or turn it off."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the cheapest way to try it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you're an individual, Claude Pro is the cheapest route: $20/month, or $17/month if you pay $200 for a year up front. If you only need it for a short project, monthly Pro is cheaper than committing to a year."
+      }
+    }
   ]
 }
 </script>
@@ -406,7 +442,7 @@
       </details>
       <details>
         <summary>When did Claude Duet launch — and what changes on Dec 17?</summary>
-        <div class="faq-a"><p>Claude Duet opened as a waitlisted research preview on October 21, 2026. On December 10, 2026, Anthropic lifted the waitlist and made it generally available in 153 countries for Pro, Max, Ultra and Team plans. <strong>Team plans switched Duet on by default on December 17, 2026</strong> unless an owner chose "Keep disabled" — and owners can still turn it off. <a href="waitlist.html">Full waitlist update →</a> <a href="team.html">Team rollout checklist →</a></p></div>
+        <div class="faq-a"><p>Claude Duet opened as a waitlisted research preview on October 21, 2026. On December 10, 2026, Anthropic lifted the waitlist and made it generally available in 153 countries for Pro, Max, Ultra and Team plans. <strong>Most eligible teams got Duet by default on December 17, 2026.</strong> Owners can check the setting or turn it off. <a href="waitlist.html">Full waitlist update →</a> <a href="team.html">Team rollout checklist →</a></p></div>
       </details>
       <details>
         <summary>What's the cheapest way to try it?</summary>
@@ -523,8 +559,8 @@
   </div>
 </footer>
 
-<script src="_v/964c64c6/assets/countries.js?v=964c64c6"></script>
-<script src="_v/0f31a59b/assets/main.js?v=0f31a59b"></script>
+<script src="_v/77c17c2a/assets/countries.js?v=77c17c2a"></script>
+<script src="_v/a67419ef/assets/main.js?v=a67419ef"></script>
 <script data-billing-check>
 // Shared by the home page and the country directory. Inlined by enhance-site.
 (function () {

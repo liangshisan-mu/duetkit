@@ -113,7 +113,7 @@ Claude Max: more usage and access to Fable in Duet.
 
 $25 /seat
 
-Team Standard monthly ($20 annual) with 2–150 seats; Duet must be enabled by an owner.
+Team Standard per month, or $240 per seat up front for a year. Check the Team setting.
 
 [Run the plan cost calculator →](https://duetkit.is-an.ai/pricing.html) · [Is Claude Duet free?](https://duetkit.is-an.ai/free.html)
 
