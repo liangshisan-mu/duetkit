@@ -1,6 +1,6 @@
-# Claude Duet waitlist is gone — here is how to get access now
+# Who still needs the Claude Duet waitlist?
 
-> Source: https://duetkit.is-an.ai/waitlist.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/waitlist.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Waitlist lifted
 
@@ -8,10 +8,10 @@ Claude Duet access update
 
 Anthropic lifted the Claude Duet waitlist on **December 10, 2026**, when Duet left research preview. If your paid plan is eligible, there is no waitlist to join and no invite code to hunt for. Access is decided by your paid plan and its billing country — and users in the UK, Switzerland and the EEA can now join a regional waitlist.
 
-No waitlist since Dec 10, 2026
-Checked against Anthropic's launch note, December 29, 2026
+General waitlist lifted Dec 10, 2026
+Checked against Anthropic's launch note, December 31, 2026
 
-## No waitlist
+## No waitlist for eligible plans
 
 The research-preview waitlist was lifted on December 10, 2026. Eligible subscribers can sign in and start using Duet directly.
 
@@ -35,7 +35,7 @@ Claude Duet is out of research preview. Here are the three dates that matter.
 | **Dec 10, 2026** | Claude Duet left research preview in more than 150 countries | Waitlist lifted; Pro, Max, Ultra and Team subscribers could sign in directly |
 | **Dec 17, 2026** | Default activation for eligible Team organizations | Team admins could enable early or opt out; otherwise Duet switched on by default — with some exemptions. Owners can still turn it off. [Team rollout details →](https://duetkit.is-an.ai/team.html) |
 
-Sources: Anthropic, "Work has a new rhythm with Claude Duet" (December 10, 2026); Anthropic Help Center, "Get started with Claude Duet" (updated December 29, 2026).
+Sources: Anthropic, "Work has a new rhythm with Claude Duet" (December 10, 2026); Anthropic Help Center, "Get started with Claude Duet" (updated December 31, 2026).
 
 Get access now
 
@@ -49,7 +49,7 @@ Claude Duet is included with **Pro, Max, Ultra and Team**. It is not included on
 
 ### Check your plan's billing country
 
-Eligibility depends on the country your paid plan is billed in, not where you are sitting. **153 countries** are supported; the UK, Switzerland and the EEA are not yet.
+Check the country on your paid plan. Claude’s [regional rules](https://www.anthropic.com/legal/supported-regions) still apply where you use it. **153 countries** are supported; the UK, Switzerland and the EEA are not yet.
 
 [Check your country](https://duetkit.is-an.ai/countries.html)
 
@@ -67,7 +67,7 @@ Still not eligible?
 
 Claude Duet is not available yet for paid plans billed in the **UK, Switzerland or the EEA** — all 27 EU countries plus Iceland, Liechtenstein and Norway. Anthropic says it is working to bring Duet to these regions next, but has not announced a date.
 
-As of December 29, 2026, Anthropic points users in these regions to a **regional waitlist** on the official Claude Duet product page — join it to be notified when the region opens. Joining does not unlock access today, and a VPN does not change billing-country eligibility. Check the [full country list](https://duetkit.is-an.ai/countries.html) and our [troubleshooting checks](https://duetkit.is-an.ai/troubleshoot.html) if you expected access.
+As of December 31, 2026, Anthropic points users in these regions to a **regional waitlist** on the official Claude Duet product page — join it to be notified when the region opens. Joining does not unlock access today, and a VPN does not change billing-country eligibility. Check the [full country list](https://duetkit.is-an.ai/countries.html) and our [troubleshooting checks](https://duetkit.is-an.ai/troubleshoot.html) if you expected access.
 
 [Join the regional waitlist](https://claude.com/product/claude-duet)
 [Check country list](https://duetkit.is-an.ai/countries.html)

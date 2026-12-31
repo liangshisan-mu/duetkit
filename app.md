@@ -1,6 +1,6 @@
 # Which Claude Duet app works on your device?
 
-> Source: https://duetkit.is-an.ai/app.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/app.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Claude Duet app
 
@@ -9,7 +9,7 @@ Use the web app on Windows, Linux or an Intel Mac. For the Mac app you need Appl
 [Open Duet on the web ↗](https://claude.ai/duet)
 [Get the official apps ↗](https://claude.com/product/claude-duet)
 
-Device requirements checked December 29, 2026
+Device requirements checked December 31, 2026
 
 ## Can I install Claude Duet on this Mac?
 
@@ -42,7 +42,7 @@ Anthropic's get-started article lists iPhone, Android, Mac and the web.
 | **iPhone** | Claude Duet product page → App Store | Sign in with the same Claude account as your paid plan. Not available on Claude Free. |
 | **Android** | Claude Duet product page → Google Play | The app download is free, but the account needs Pro, Max, Ultra or Team. |
 | **Mac** | Claude Duet Mac app | Requires Apple silicon and macOS 26.5 or later. [Check your Mac](https://duetkit.is-an.ai/app.html#mac-check). |
-| **Windows** | [claude.ai/duet](https://claude.ai/duet) in a browser | No standalone Windows Duet app is listed as of December 29, 2026. Claude Cowork is a different product with a Windows app. |
+| **Windows** | [claude.ai/duet](https://claude.ai/duet) in a browser | No standalone Windows Duet app is listed as of December 31, 2026. Claude Cowork is a different product with a Windows app. |
 | **Web / Chromebook** | [claude.ai/duet](https://claude.ai/duet) | Works in a modern browser and uses the same account, threads and plan limits. |
 
 Where to install
@@ -89,7 +89,7 @@ $25 /seat
 
 Team Standard monthly per seat; Duet is included and uses the plan's shared usage limits.
 
-Prices exclude tax and are checked against Claude's pricing page on December 29, 2026. [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html)
+Prices exclude tax and are checked against Claude's pricing page on December 31, 2026. [Run the cost calculator →](https://duetkit.is-an.ai/pricing.html)
 
 Quick answers
 
@@ -99,7 +99,7 @@ Where is the official Claude Duet app?
 Start at [claude.com/product/claude-duet](https://claude.com/product/claude-duet) for the iPhone, Android and Mac apps. For web, use [claude.ai/duet](https://claude.ai/duet). [Anthropic's help center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) is the source for the platform list.
 
 Can I use Claude Duet on Windows?
-Yes, through the web app at claude.ai/duet. As of December 29, 2026, Anthropic does not list a separate Windows Duet app. Claude Cowork for Windows is a different product.
+Yes, through the web app at claude.ai/duet. As of December 31, 2026, Anthropic does not list a separate Windows Duet app. Claude Cowork for Windows is a different product.
 
 Why is Claude Duet missing after I sign in?
 Check the account's plan, the billing country and Team workspace settings. Duet is not on Claude Free and is not yet available for plans billed in the UK, Switzerland or the EEA. [Work through the troubleshooting checklist →](https://duetkit.is-an.ai/troubleshoot.html)

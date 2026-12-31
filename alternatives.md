@@ -1,6 +1,6 @@
 # Claude Duet alternatives in the UK, EEA and Switzerland
 
-> Source: https://duetkit.is-an.ai/alternatives.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/alternatives.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Alternatives
 

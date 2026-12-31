@@ -1,6 +1,6 @@
 # How to set up Claude Duet (iPhone, Android, Mac & web)
 
-> Source: https://duetkit.is-an.ai/guide.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/guide.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Setup guide
 
@@ -8,7 +8,7 @@ Claude Duet setup guide
 
 Six steps from zero to your first morning brief. The whole process takes about ten minutes — most of it deciding which apps you trust an agent with.
 
-Updated December 29, 2026
+Updated December 31, 2026
 Based on Anthropic's official help center and December 10 launch notes
 
 ### Check you're eligible before paying
@@ -156,7 +156,7 @@ Setup FAQ
 ## Claude Duet setup questions
 
 Does Claude Duet work on Windows?
-Yes, through the web at `claude.ai/duet`. Anthropic offers dedicated apps for iPhone, Android and Mac, but no native Windows app as of December 29, 2026.
+Yes, through the web at `claude.ai/duet`. Anthropic offers dedicated apps for iPhone, Android and Mac, but no native Windows app as of December 31, 2026.
 
 Does Claude Duet work with my phone turned off?
 Yes. Duet runs on a cloud computer with its own browser, so it keeps working after you close your laptop or turn off your phone. Only features that reach into your Mac's apps or folders need the Mac app awake and unlocked.

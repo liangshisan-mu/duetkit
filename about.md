@@ -1,6 +1,6 @@
 # About DuetKit
 
-> Source: https://duetkit.is-an.ai/about.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/about.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / About
 
@@ -46,11 +46,11 @@ Transparency
 
 ## Sources behind every page
 
-Country eligibility and subscription prices were checked on December 29, 2026. For each alternative, we link to the provider’s own plan rules and regional announcements.
+Country eligibility and subscription prices were checked on December 31, 2026. For each alternative, we link to the provider’s own plan rules and regional announcements.
 
 ### Official Claude sources
 
-- [Get started with Claude Duet — Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (checked Dec 29, 2026) covers the 153-country list, platforms, Team setup, usage limits and safety.
+- [Get started with Claude Duet — Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (checked Dec 31, 2026) covers the 153-country list, platforms, Team setup, usage limits and safety.
 
 - [Claude pricing](https://claude.com/pricing): all plan prices, annual billing, credits, shared usage.
 
@@ -85,6 +85,8 @@ Spotted a wrong price, a missing country or a typo? DuetKit is a static, indepen
 Prices, country eligibility and product features change quickly. The official Claude pages linked above always take precedence over any summary on this site.
 
 ## Changelog
+
+- **December 31, 2026 — Country comparisons.** [Compare two locations](https://duetkit.is-an.ai/countries.html#compare=MY,SG) for Claude’s regional policy, Duet billing and personal shopping wallets. The [country spreadsheet](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv) and [JSON data](https://duetkit.is-an.ai/api/countries.json) include the same distinctions.
 
 - **December 29, 2026 — Billing and plan checks.** Updated model selection guidance, refined ambiguous country results and added a [team budget and pilot memo](https://duetkit.is-an.ai/team-budget.html). Rechecked the supported list and seat prices.
 

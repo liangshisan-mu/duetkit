@@ -1,6 +1,6 @@
 # Claude Duet review: proactive and useful — but not the right $20 for everyone
 
-> Source: https://duetkit.is-an.ai/review.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/review.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Claude Duet review
 

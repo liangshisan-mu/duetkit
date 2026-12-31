@@ -1,6 +1,6 @@
-# What Claude Duet actually costs in 2026
+# How much does Claude Duet cost?
 
-> Source: https://duetkit.is-an.ai/pricing.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/pricing.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Cost calculator
 
@@ -9,7 +9,7 @@ Claude Duet cost calculator
 There is no separate Claude Duet subscription. Eligible paid plans include Duet. Compare monthly and annual costs for one person or a mix of Standard and Premium seats.
 
 Official prices
-Checked against claude.com/pricing on December 29, 2026
+Checked against claude.com/pricing on December 31, 2026
 Prices exclude tax
 
 ## 1. Build your plan
@@ -65,7 +65,7 @@ $20 /mo
 Billed monthly. Prices exclude tax.
 
 [Draft a free approval memo →](https://duetkit.is-an.ai/team-budget.html)
-Prices from claude.com/pricing, checked Dec 29, 2026. Claude Duet availability also depends on your paid plan's billing country. [Check your country →](https://duetkit.is-an.ai/countries.html)
+Prices from claude.com/pricing, checked Dec 31, 2026. Claude Duet availability also depends on your paid plan's billing country. [Check your country →](https://duetkit.is-an.ai/countries.html)
 
 Official price list
 
@@ -171,7 +171,7 @@ What happens if I hit my usage limit?
 Wait for it to reset, move to a higher plan, or turn on usage credits on paid plans to keep working at standard API rates. For Claude Duet specifically, the morning brief and check-ins pause until your limit resets; other routines continue only if usage credits are on. Limits are shared across Claude Chat, Claude Code and Claude Duet.
 
 Where do these prices come from?
-All prices were checked on [claude.com/pricing](https://claude.com/pricing) on December 29, 2026, and cross-checked with Anthropic's [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) help article. Amounts exclude tax and may change.
+All prices were checked on [claude.com/pricing](https://claude.com/pricing) on December 31, 2026, and cross-checked with Anthropic's [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) help article. Amounts exclude tax and may change.
 
 ## Before you pay: make sure your billing country qualifies
 

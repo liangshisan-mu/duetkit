@@ -1,6 +1,6 @@
 # Claude Duet not showing up? Check these 7 things first
 
-> Source: https://duetkit.is-an.ai/troubleshoot.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/troubleshoot.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Troubleshooting
 
@@ -9,7 +9,7 @@ Claude Duet troubleshooting
 Most "Claude Duet is missing" reports come down to one of seven eligibility or setup checks. Work through them in order before assuming the rollout skipped you.
 
 Official-based checks
-Verified against Anthropic's help center, December 29, 2026
+Verified against Anthropic's help center, December 31, 2026
 
 ### Are you on a paid Claude plan?
 
@@ -21,7 +21,7 @@ Not sure which plan you are on? Claude's billing settings show your active subsc
 
 Anthropic supports **153 countries**. It is **not yet available** for paid plans billed in the **UK, Switzerland or the EEA** (all 27 EU countries plus Iceland, Liechtenstein and Norway).
 
-Eligibility is based on the **billing country of your paid plan**, not the country you are currently in. A VPN does not change it.
+Check your plan’s **billing country** for Duet. Separately, check where you can use Claude under the [regions policy](https://www.anthropic.com/legal/supported-regions).
 
 [Check your country](https://duetkit.is-an.ai/countries.html)
 
@@ -73,7 +73,7 @@ Quick diagnosis
 
 ## What will not fix a missing Claude Duet
 
-- **A VPN.** Anthropic checks the billing country of your paid plan, not your current IP location.
+- **A VPN.** It does not change your subscription’s billing country or waive regional restrictions.
 
 - **Looking for a waitlist or invite code.** The waitlist was lifted on December 10, 2026, and there is no invite code.
 
@@ -97,10 +97,10 @@ Why is Claude Duet not showing up in my Claude account?
 The two most common reasons are being on the Claude Free plan and having a paid plan billed in an unsupported country. Also check whether a Team owner has enabled Duet, whether you are signed into the right account or workspace, whether you hit a usage limit, and — on Mac — whether you have Apple silicon and macOS 26.5 or newer.
 
 Is Claude Duet available in the UK or EU yet?
-No. As of December 29, 2026, Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Anthropic says it is working on expansion but has not announced a date.
+No. As of December 31, 2026, Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Anthropic says it is working on expansion but has not announced a date.
 
 Can a VPN unlock Claude Duet?
-No. Anthropic determines eligibility by the billing country of your paid plan, not your current location. A VPN does not change billing-country eligibility, and DuetKit does not advise on circumventing regional availability.
+No. A VPN cannot change the billing country of a paid plan. Claude’s general region policy also restricts use in unsupported locations.
 
 Why are Claude Duet briefs or check-ins paused?
 Background briefs and check-ins use your weekly limit. They normally pause at the cap until it resets. A Team admin can authorize usage credits for this work.

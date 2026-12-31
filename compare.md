@@ -1,6 +1,6 @@
 # Claude Duet vs OpenAI Dots vs Meta Muse vs Grok Bot
 
-> Source: https://duetkit.is-an.ai/compare.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/compare.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Compare
 

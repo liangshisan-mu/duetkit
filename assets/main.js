@@ -97,7 +97,7 @@
     if (!mc || typeof mc.registerTool !== "function") return;
     window.__duetMcpRegistered = true;
     var ANN = { readOnlyHint: true, untrustedContentHint: false, consequentialHint: false };
-    var CHECKED = "2026-12-29";
+    var CHECKED = "2026-12-31";
     var OFFICIAL_COUNTRIES = "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet";
     var OFFICIAL_PRICING = "https://claude.com/pricing";
     var SITE = "https://duetkit.is-an.ai";

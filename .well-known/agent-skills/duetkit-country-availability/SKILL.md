@@ -1,6 +1,6 @@
 ---
 name: duetkit-country-availability
-description: Check whether Claude Duet is available in a specific country or region using DuetKit's 249-country dataset (153 available, 32 not yet available, 64 not listed; checked December 29, 2026).
+description: Check whether Claude Duet is available in a specific country or region using DuetKit's 249-country dataset (153 available, 32 not yet available, 64 not listed; checked December 31, 2026).
 ---
 
 # Check a Claude Duet billing country
@@ -17,6 +17,12 @@ Use this when someone asks whether they can use Claude Duet, or why it is missin
    - `other` means the location does not appear on the published list. Do not label it as a confirmed future launch.
 4. For a supported billing location, distinguish Pro, Max and Ultra from Free, which does not include Duet. On Team, confirm whether the organization has Duet turned on. Most eligible teams have it on by default, but an owner can disable it. Enterprise requires private beta access.
 5. Give a short conclusion, one next step and the official source. For a self-check, use the row’s `page` if present or the [country checker](https://duetkit.is-an.ai/countries.html). Never advise bypassing regional restrictions.
+
+## Location and shopping questions
+
+For travel or a cross-border team, check [the regional policy](https://www.anthropic.com/legal/supported-regions) for the user’s physical location and organization. Read the separate `claude_region` field. A territory without its own entry may still be covered. A paid plan alone cannot settle this question.
+
+For in-app shopping on Pro, Max or Ultra, read `personal_wallets` and verify [Link](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet) or [Shop Pay](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet). An empty list means neither wallet is listed. These are separate from paying for a subscription. [Compare Malaysia and Singapore](https://duetkit.is-an.ai/countries.html#compare=MY,SG).
 
 ## Example
 

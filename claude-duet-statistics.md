@@ -1,6 +1,6 @@
 # Claude Duet statistics 2026: countries, prices and launch dates
 
-> Source: https://duetkit.is-an.ai/claude-duet-statistics.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-statistics.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Claude Duet statistics
 
@@ -9,15 +9,15 @@ Data reference
 The numbers people ask about most — how many countries Claude Duet is available in, what it costs and when it launched — collected in one table with the date and source for every figure.
 
 Citable data page
-Checked against Anthropic's help center and pricing page, December 29, 2026
+Checked against Anthropic's help center and pricing page, December 31, 2026
 
-**In one sentence:** As of December 29, 2026, Claude Duet is included with paid Claude plans in 153 countries, costs from $20/month on Claude Pro, opened without a waitlist on December 10, 2026, and is not yet available for plans billed in the UK, Switzerland or the EEA.
+**In one sentence:** As of December 31, 2026, Claude Duet is included with paid Claude plans in 153 countries, costs from $20/month on Claude Pro, opened without a waitlist on December 10, 2026, and is not yet available for plans billed in the UK, Switzerland or the EEA.
 
 At a glance
 
-## Claude Duet in four numbers
+## Claude Duet in three numbers
 
-Checked December 29, 2026. Anthropic's official pages are the primary source; DuetKit is independent and not affiliated with Anthropic.
+Checked December 31, 2026. Anthropic's official pages are the primary source; DuetKit is independent and not affiliated with Anthropic.
 
 153
 
@@ -41,27 +41,28 @@ Each figure states the date it was checked. Prices are in USD and exclude tax.
 
 | Data point | Value | Checked | Source |
 | --- | --- | --- | --- |
-| Countries where Claude Duet is available | **153** | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
-| Markets not yet supported | **32** — 30 EEA countries, UK, Switzerland | Dec 29, 2026 | [DuetKit country list](https://duetkit.is-an.ai/countries.html) |
-| Countries and regions tracked by DuetKit | 249 (153 available · 32 not yet · 64 other) | Dec 29, 2026 | [api/countries.json](https://duetkit.is-an.ai/api/countries.json) |
-| Waitlisted research preview opened | October 21, 2026 | Dec 29, 2026 | [Anthropic announcement](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
-| Waitlist lifted / general availability | **December 10, 2026** | Dec 29, 2026 | [Anthropic announcement](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
-| Team plans default activation | December 17, 2026 for most eligible teams. Owners can opt out. | Dec 29, 2026 | [DuetKit Team rollout](https://duetkit.is-an.ai/team.html) |
-| Separate Claude Duet fee | **$0** — included with paid plans | Dec 29, 2026 | [claude.com/pricing](https://claude.com/pricing) |
-| Claude Free plan | Claude Duet not included | Dec 29, 2026 | [DuetKit free-plan guide](https://duetkit.is-an.ai/free.html) |
-| Duet promotional credit, December 2026 | Eligible accounts have up to $500 per week. A $75 cap per 24 hours may apply. Unused credit expires at weekly reset or by Jan 8, 2027 at 11:59 pm Pacific, whichever comes first. | Dec 29, 2026 | [December terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer) · [Credit calculator](https://duetkit.is-an.ai/limits.html#duet-credit) |
-| Shared usage pool | Duet, Chat and Code share usage. Briefs and check-ins count weekly. Verified Ultra accounts have no five-hour cap. | Dec 29, 2026 | [Ultra rules](https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan) · [Weekly usage calculator](https://duetkit.is-an.ai/limits.html#weekly-pace) |
-| Available apps | iPhone, Android, Mac and web. The Mac app needs Apple silicon and macOS 26.5 or later. Windows uses the web app. | Dec 29, 2026 | [Anthropic Mac requirements](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac) · [Check a Mac](https://duetkit.is-an.ai/app.html#mac-check) |
-| Regional waitlist (UK, Switzerland, EEA) | Open on the official Claude Duet product page; no launch date announced | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
-| Model and effort selection | Pro, Max and Ultra for user-started chats and tasks. Team depends on organization settings. Scheduled work uses defaults. | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
-| Link by Stripe checkout in Claude Duet | US, Brazil, Canada, Japan, Mexico, Singapore; Pro, Max and Ultra; one-time card per approved purchase | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
-| Shop Pay checkout in Claude Duet | US only; Pro, Max and Ultra; one-time card per approved purchase | Dec 29, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
+| General Claude access vs Duet billing | The UK is listed for Claude, but UK-billed plans are excluded from Duet. [Compare the US and UK](https://duetkit.is-an.ai/countries.html#compare=US,GB). | Dec 31, 2026 | [Regional policy](https://www.anthropic.com/legal/supported-regions) · [Duet list](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
+| Countries where Claude Duet is available | **153** | Dec 31, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
+| Markets not yet supported | **32** — 30 EEA countries, UK, Switzerland | Dec 31, 2026 | [DuetKit country list](https://duetkit.is-an.ai/countries.html) |
+| Countries and regions tracked by DuetKit | 249 (153 available · 32 not yet · 64 other) | Dec 31, 2026 | [api/countries.json](https://duetkit.is-an.ai/api/countries.json) |
+| Waitlisted research preview opened | October 21, 2026 | Dec 31, 2026 | [Anthropic announcement](https://claude.com/resources/articles/claude-duet) |
+| Waitlist lifted / general availability | **December 10, 2026** | Dec 31, 2026 | [Anthropic announcement](https://claude.com/resources/articles/claude-duet-waitlist-lifted) |
+| Team plans default activation | December 17, 2026 for most eligible teams. Owners can opt out. | Dec 31, 2026 | [DuetKit Team rollout](https://duetkit.is-an.ai/team.html) |
+| Separate Claude Duet fee | **$0** — included with paid plans | Dec 31, 2026 | [claude.com/pricing](https://claude.com/pricing) |
+| Claude Free plan | Claude Duet not included | Dec 31, 2026 | [DuetKit free-plan guide](https://duetkit.is-an.ai/free.html) |
+| Duet promotional credit, December 2026 | Eligible accounts have up to $500 per week. A $75 cap per 24 hours may apply. Unused credit expires at weekly reset or by Jan 8, 2027 at 11:59 pm Pacific, whichever comes first. | Dec 31, 2026 | [December terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer) · [Credit calculator](https://duetkit.is-an.ai/limits.html#duet-credit) |
+| Shared usage pool | Duet, Chat and Code share usage. Briefs and check-ins count weekly. Verified Ultra accounts have no five-hour cap. | Dec 31, 2026 | [Ultra rules](https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan) · [Weekly usage calculator](https://duetkit.is-an.ai/limits.html#weekly-pace) |
+| Available apps | iPhone, Android, Mac and web. The Mac app needs Apple silicon and macOS 26.5 or later. Windows uses the web app. | Dec 31, 2026 | [Anthropic Mac requirements](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac) · [Check a Mac](https://duetkit.is-an.ai/app.html#mac-check) |
+| Regional waitlist (UK, Switzerland, EEA) | Open on the official Claude Duet product page; no launch date announced | Dec 31, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
+| Model and effort selection | Pro, Max and Ultra for user-started chats and tasks. Team depends on organization settings. Scheduled work uses defaults. | Dec 31, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
+| Link by Stripe checkout in Claude Duet | US, Brazil, Canada, Japan, Mexico, Singapore; Pro, Max and Ultra; one-time card per approved purchase | Dec 31, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet) |
+| Shop Pay checkout in Claude Duet | US only; Pro, Max and Ultra; one-time card per approved purchase | Dec 31, 2026 | [Anthropic Help Center](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet) |
 
 Pricing data
 
 ## Claude Duet cost by plan
 
-No plan charges a separate Duet fee. Prices are USD, excluding tax, as listed on claude.com/pricing on December 29, 2026.
+No plan charges a separate Duet fee. Prices are USD, excluding tax, as listed on claude.com/pricing on December 31, 2026.
 
 | Plan | Monthly | Annual | Includes Duet |
 | --- | --- | --- | --- |
@@ -98,13 +99,13 @@ You may quote any figure above with attribution and the checked date.
 
 ### Suggested citation
 
-DuetKit, "Claude Duet statistics 2026: countries, prices and launch dates" (checked December 29, 2026), https://duetkit.is-an.ai/claude-duet-statistics.html
+DuetKit, "Claude Duet statistics 2026: countries, prices and launch dates" (checked December 31, 2026), https://duetkit.is-an.ai/claude-duet-statistics.html
 
-For a quick inline sentence: "As of December 29, 2026, Claude Duet is available in 153 countries and starts at $20/month via Claude Pro (DuetKit, citing Anthropic's Help Center and pricing page)."
+For a quick inline sentence: "As of December 31, 2026, Claude Duet is available in 153 countries and starts at $20/month via Claude Pro (DuetKit, citing Anthropic's Help Center and pricing page)."
 
 ### Machine-readable sources
 
-- [api/countries.json](https://duetkit.is-an.ai/api/countries.json) — status for all 249 countries and regions
+- [api/countries.json](https://duetkit.is-an.ai/api/countries.json) — Duet billing, regional policy and personal shopping wallets for 249 locations
 
 - [api/pricing.json](https://duetkit.is-an.ai/api/pricing.json) — plan prices and Duet eligibility
 
@@ -117,7 +118,7 @@ Quick answers
 ## Claude Duet statistics FAQ
 
 How many countries have Claude Duet?
-As of December 29, 2026, Claude Duet is available in 153 countries and regions for paid Claude plans. It is not yet available for paid plans billed in 32 markets: the 30 countries of the EEA, the United Kingdom and Switzerland. Eligibility follows the billing country of your paid plan.
+As of December 31, 2026, Claude Duet is available in 153 countries and regions for paid Claude plans. It is not yet available for paid plans billed in 32 markets: the 30 countries of the EEA, the United Kingdom and Switzerland. Eligibility follows the billing country of your paid plan.
 
 How much does Claude Duet cost?
 There is no separate Claude Duet fee. It is included with Claude Pro ($20/month, or about $17/month with annual billing at $200 up front), Max ($100/month), Ultra ($200/month) and Team plans ($25/seat/month Standard or $125/seat/month Premium monthly; $20 or $100 annual). Claude Free does not include Duet. [Open the cost calculator →](https://duetkit.is-an.ai/pricing.html)
@@ -129,7 +130,7 @@ Is Claude Duet free?
 No. Claude Duet has no separate fee, but it requires a paid Claude Pro, Max, Ultra or Team plan. It is not included on the Claude Free plan. Background briefs and check-ins also count toward the plan's weekly usage limit. [Free-plan rules →](https://duetkit.is-an.ai/free.html)
 
 Which countries cannot use Claude Duet yet?
-As of December 29, 2026, plans billed in the United Kingdom, Switzerland and the 30 EEA countries (the 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported. Anthropic has not announced a date for those markets; a regional waitlist is open on the official Claude Duet product page. [Check any country →](https://duetkit.is-an.ai/countries.html)
+As of December 31, 2026, plans billed in the United Kingdom, Switzerland and the 30 EEA countries (the 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported. Anthropic has not announced a date for those markets; a regional waitlist is open on the official Claude Duet product page. [Check any country →](https://duetkit.is-an.ai/countries.html)
 
 ## Sources and method
 

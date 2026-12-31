@@ -1,6 +1,6 @@
 # Claude Duet vs Claude Cowork: which Claude agent should you use?
 
-> Source: https://duetkit.is-an.ai/vs-cowork.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/vs-cowork.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Claude Duet vs Claude Cowork
 

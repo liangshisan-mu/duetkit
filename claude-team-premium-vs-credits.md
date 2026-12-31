@@ -1,6 +1,6 @@
 # Should you upgrade or buy usage credits?
 
-> Source: https://duetkit.is-an.ai/claude-team-premium-vs-credits.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/claude-team-premium-vs-credits.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Premium vs credits
 
@@ -21,7 +21,7 @@ Month Standard Premium
 2
 3
 
-One member of a Team workspace with 2–150 seats. Base prices before tax, checked [December 29, 2026](https://claude.com/pricing). Your credit amounts stay in the calculator.
+One member of a Team workspace with 2–150 seats. Base prices before tax, checked [December 31, 2026](https://claude.com/pricing). Your credit amounts stay in the calculator.
 
 Standard costs less
 

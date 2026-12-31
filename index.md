@@ -1,6 +1,6 @@
 # Can you use Claude Duet on your plan?
 
-> Source: https://duetkit.is-an.ai/ · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/ · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 Free Claude Duet tools
 
@@ -13,7 +13,7 @@ Check the country on your Claude bill and the plan you use. See whether you alre
 
 - Runs in your browser
 
-- Checked against official docs on Dec 29, 2026
+- Checked against official docs on Dec 31, 2026
 
 Instant country check
 
@@ -31,7 +31,7 @@ Pick a country to check
 
 Official list: 153 supported countries. Not yet: UK, Switzerland and the EEA.
 
-[See all 249 countries and regions →](https://duetkit.is-an.ai/countries.html)
+[See all 249 countries and regions →](https://duetkit.is-an.ai/countries.html) · [Compare two countries](https://duetkit.is-an.ai/countries.html#country-compare)
 
 153
 
@@ -68,7 +68,7 @@ Pick your next step
 
 Every tool is free, works without an account, and runs locally in your browser. No email wall, no upsell.
 
-[Country availability checker Search 249 countries and regions. See who's in, who's waiting, and why your billing country matters more than your location. Check your country](https://duetkit.is-an.ai/countries.html)
+[Country availability checker Check 249 countries and regions. Compare the general Claude policy with Duet billing and shopping wallet availability. Check your country](https://duetkit.is-an.ai/countries.html)
 [Claude Duet cost calculator Compare Pro, Max, Ultra and Team — monthly vs annual, 2 to 150 seats, Standard vs Premium. No invented fees or hidden fine print. Open the calculator](https://duetkit.is-an.ai/pricing.html)
 [Duet vs Dots, Muse & Grok Bot Compare subscription requirements and try the same fictional morning brief in two assistants. See the comparison](https://duetkit.is-an.ai/compare.html)
 
@@ -168,10 +168,10 @@ Is Claude Duet free?
 No. There is no separate Claude Duet subscription, but it requires a paid Claude plan: Pro ($20/month, or $17/month billed annually at $200 up front), Max ($100/month), Ultra ($200/month) or Team. It is **not included on the Claude Free plan**. Having a paid plan also doesn't make Duet "unlimited" — it uses your plan's shared usage limits. [Full free-plan breakdown →](https://duetkit.is-an.ai/free.html)
 
 Which countries can use Claude Duet?
-As of December 29, 2026, **153 countries** are supported, including the US, Canada, Australia, India, Japan, Singapore, Brazil and most of the world. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported; Anthropic says it is working on those regions but has not given a date. Users there can join a [regional waitlist](https://duetkit.is-an.ai/waitlist.html) on the official product page. [Search your country →](https://duetkit.is-an.ai/countries.html)
+As of December 31, 2026, **153 countries** are supported, including the US, Canada, Australia, India, Japan, Singapore, Brazil and most of the world. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not yet supported; Anthropic says it is working on those regions but has not given a date. Users there can join a [regional waitlist](https://duetkit.is-an.ai/waitlist.html) on the official product page. [Search your country →](https://duetkit.is-an.ai/countries.html)
 
 Does it depend on where I am or where I'm billed?
-Anthropic says eligibility depends on the **country your paid plan is billed in**, not where you happen to be standing. If your plan is billed in the UK, Switzerland or the EEA, Duet is not available to you yet. We don't provide advice on circumventing regional availability.
+A VPN does not change the **country on your paid plan**. Plans billed in the UK, Switzerland or the EEA still lack Duet. Claude’s rules for your physical location also apply. [Compare the two lists](https://duetkit.is-an.ai/countries.html#country-compare).
 
 When did Claude Duet launch — and what changes on Dec 17?
 Claude Duet opened as a waitlisted research preview on October 21, 2026. On December 10, 2026, Anthropic lifted the waitlist and made it generally available in 153 countries for Pro, Max, Ultra and Team plans. **Team plans switched Duet on by default on December 17, 2026** unless an owner chose "Keep disabled" — and owners can still turn it off. [Full waitlist update →](https://duetkit.is-an.ai/waitlist.html) [Team rollout checklist →](https://duetkit.is-an.ai/team.html)
@@ -181,7 +181,7 @@ If you're an individual, Claude Pro is the cheapest route: $20/month, or $17/mon
 
 ## Ready to see if your country made the list?
 
-Search 249 countries and regions against Anthropic's official 153-country list. It takes one second and nothing is stored.
+Search 249 countries and regions against Anthropic's official 153-country list. Compare two countries or download the spreadsheet.
 
 [Open country checker](https://duetkit.is-an.ai/countries.html)
 [Read the setup guide](https://duetkit.is-an.ai/guide.html)

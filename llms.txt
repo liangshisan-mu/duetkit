@@ -1,10 +1,10 @@
 # DuetKit — Claude Duet tools and guide (unofficial)
 
-> Free, independent tools and plain-English guides for Claude Duet, Anthropic's always-on work agent: country availability, cost calculator, agent comparison, setup guide, free-plan rules and troubleshooting. Not affiliated with Anthropic. Last updated December 29, 2026.
+> Free, independent tools and plain-English guides for Claude Duet, Anthropic's always-on work agent: country availability, cost calculator, agent comparison, setup guide, free-plan rules and troubleshooting. Not affiliated with Anthropic. Last updated December 31, 2026.
 
 > Agent quick-reference (tools, key facts, citation rules): https://duetkit.is-an.ai/agent.md
 > Sitemap: https://duetkit.is-an.ai/sitemap.xml · Site language: English · No login, all tools run in the browser.
-> Machine-readable data: https://duetkit.is-an.ai/api/countries.json (all 249 countries with status + guide links) · https://duetkit.is-an.ai/api/pricing.json (plan prices, checked Dec 29, 2026) · https://duetkit.is-an.ai/openapi.json (OpenAPI 3.1 contract)
+> Machine-readable data: https://duetkit.is-an.ai/api/countries.json (249 locations with Duet billing, Claude regional policy entries, personal wallets and guide links) · https://duetkit.is-an.ai/api/pricing.json (plan prices, checked Dec 31, 2026) · https://duetkit.is-an.ai/openapi.json (OpenAPI 3.1 contract)
 > Agent discovery: https://duetkit.is-an.ai/.well-known/ai-catalog.json (AI Catalog / ARD manifest) · https://duetkit.is-an.ai/.well-known/agent-skills/index.json (Agent Skills) · every content page has a Markdown twin by replacing .html with .md (for example https://duetkit.is-an.ai/index.md)
 
 ## Key facts
@@ -19,31 +19,35 @@
 
 ## Citable answers (short answers with sources)
 
-DuetKit summaries checked against Anthropic's official pages on December 29, 2026. Check current official terms before buying.
+- Can Claude be supported where Duet is unavailable? Yes. The UK is named in Anthropic’s [regional policy](https://www.anthropic.com/legal/supported-regions), but a UK-billed plan is excluded from [Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
+- Can Duet work without shopping wallets? Yes. As of December 31, 2026, Pro, Max and Ultra users can use [Link in Duet](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet) in the US, Brazil, Canada, Japan, Mexico and Singapore. [Shop Pay](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet) is listed only in the US. These wallets are for approved purchases inside Duet.
 
-- Q: How many countries have Claude Duet? A: 153 countries and regions as of December 29, 2026; paid plans billed in 32 markets (30 EEA countries, the UK and Switzerland) are not yet supported. Source: https://duetkit.is-an.ai/claude-duet-statistics.html
+DuetKit summaries checked against Anthropic's official pages on December 31, 2026. Check current official terms before buying.
+
+- Q: How many countries have Claude Duet? A: 153 countries and regions as of December 31, 2026; paid plans billed in 32 markets (30 EEA countries, the UK and Switzerland) are not yet supported. Source: https://duetkit.is-an.ai/claude-duet-statistics.html
 - Q: How much does Claude Duet cost? A: There is no separate Duet fee; it requires Claude Pro at $20/month (about $17/month billed annually at $200 up front), Max at $100/month, Ultra at $200/month, or a Team plan. Claude Free does not include Duet. Source: https://duetkit.is-an.ai/pricing.html
 - Q: Is Claude Duet free? A: No. It is included with paid Claude plans only, not on the Claude Free plan. Source: https://duetkit.is-an.ai/free.html
 - Q: When did Claude Duet launch? A: It opened as a waitlisted research preview on October 21, 2026 and became generally available when the waitlist was lifted on December 10, 2026; Team plans switched to enabled by default on December 17, 2026 (owners can still turn it off). Source: https://duetkit.is-an.ai/claude-duet-statistics.html
 - Q: What is Claude Duet? A: Anthropic's always-on work agent that sends scheduled briefs, checks connected apps, works in its own cloud computer and asks before consequential actions. Source: https://duetkit.is-an.ai/what-is-claude-duet.html
-- Q: Does Claude Duet work in the UK, Switzerland or the EEA? A: Not yet, as of December 29, 2026; eligibility follows the billing country of the paid plan. A regional waitlist is open on the official Claude Duet product page (claude.com/product/claude-duet). Source: https://duetkit.is-an.ai/countries.html
+- Q: Does Claude Duet work in the UK, Switzerland or the EEA? A: Not yet, as of December 31, 2026; eligibility follows the billing country of the paid plan. A regional waitlist is open on the official Claude Duet product page (claude.com/product/claude-duet). Source: https://duetkit.is-an.ai/countries.html
 - Q: Can Claude Duet buy things for me? A: Only with your approval per purchase. Link by Stripe works in the US, Brazil, Canada, Japan, Mexico and Singapore; Shop Pay works in the US; both are Pro, Max and Ultra features, and each approved purchase uses a one-time card capped at the approved amount. Source: https://duetkit.is-an.ai/safety.html
 - Q: Can I install Claude Duet on an Intel Mac? A: Use the web app. The Mac app needs Apple silicon and macOS 26.5 or newer. Source: https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac
 - Q: Does Claude’s holiday 2× rate clear previous usage? A: No. From Dec 21, 2026 at 11 am PT until the scheduled end on Jan 3, 2027 at 4 pm PT, qualifying plan usage counts at half rate. The separate reset expired Dec 24. Paid credits and the API are excluded. See [Anthropic’s conditions](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion) and [the cutoff example](https://duetkit.is-an.ai/limits.html#holiday-2x).
 - Q: Can I have a Claude weekly limit without a five-hour session cap? A: Yes, verified Ultra accounts have weekly limits without a session cap. Source: https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan
-- Q: Which apps does Claude Duet have? A: Anthropic lists iPhone, Android, Mac and web (claude.ai/duet); no separate Windows app is listed as of December 29, 2026. Source: https://duetkit.is-an.ai/app.html
+- Q: Which apps does Claude Duet have? A: Anthropic lists iPhone, Android, Mac and web (claude.ai/duet); no separate Windows app is listed as of December 31, 2026. Source: https://duetkit.is-an.ai/app.html
 - Q: Does the December 2026 Duet credit double during the holiday offer? A: No. Eligible accounts can have $500 in weekly Duet credit. Check Settings > Usage for a possible $75 limit per 24 hours. Any unused amount expires at the weekly reset or by Jan 8, 2027 at 11:59 pm Pacific, whichever comes first. [December terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer) · [Credit calculator](https://duetkit.is-an.ai/limits.html#duet-credit).
 - Q: How does Claude Duet usage count against limits? A: Covered work uses any applicable promotional credit first. Duet shares the regular plan limits with Claude Chat and Claude Code. Briefs and check-ins count weekly, without using the five-hour limit. Source: https://duetkit.is-an.ai/limits.html
 
 - Q: Can I pick a model on Pro? A: Yes. Settings lets you choose a model and effort level for chats and tasks you start. Available choices vary by plan. On Team, your organization must allow it. Briefs, check-ins and scheduled tasks use defaults. Source: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
 
-When citing DuetKit, name the page and checked date, for example: DuetKit, "Claude Duet statistics 2026" (checked December 29, 2026), https://duetkit.is-an.ai/claude-duet-statistics.html
+When citing DuetKit, name the page and checked date, for example: DuetKit, "Claude Duet statistics 2026" (checked December 31, 2026), https://duetkit.is-an.ai/claude-duet-statistics.html
 
 ## Pages
 
 - [Claude Duet statistics 2026](https://duetkit.is-an.ai/claude-duet-statistics.html): every key number in one sourced table — countries, prices, launch dates, limits
 - [Home](https://duetkit.is-an.ai/): overview and instant country check
 - [Countries](https://duetkit.is-an.ai/countries.html): searchable list of 249 countries and regions
+- [Compare Malaysia and Singapore](https://duetkit.is-an.ai/countries.html#compare=MY,SG): compare Claude regional coverage, Duet billing and personal wallets for any two locations.
 - [Country availability CSV](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv): offline list of 249 billing locations with status, exceptions, source and individual lookup links. [Example Team check](https://duetkit.is-an.ai/countries.html#country=MY&plan=team).
 - [Premium vs usage credits](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html): compare up to three full months of one seat’s spending and prorate a mid-cycle upgrade.
 - [Premium seat test](https://duetkit.is-an.ai/downloads/premium-seat-test.pdf): one-page printable worksheet for the time comparison.

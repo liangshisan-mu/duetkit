@@ -4,7 +4,7 @@
     "title": "DuetKit API — Claude Duet country availability & pricing",
     "version": "1.0.0",
     "summary": "Free, read-only JSON endpoints for Claude Duet country eligibility and plan pricing.",
-    "description": "DuetKit is an independent, unofficial reference for Claude Duet. This API serves two static JSON documents: Claude Duet availability for all 249 countries and regions (153 available, 32 not yet available, 64 not listed) and a structured pricing reference for Claude Pro, Max, Ultra, Team and Enterprise plans. No authentication, API key or account is required. All endpoints are HTTP GET and return application/json. Prices are in USD, exclude tax, and were checked against claude.com/pricing on December 29, 2026. Country eligibility is determined by the billing country of a paid Claude plan and was checked against Anthropic's Help Center on December 29, 2026. Versioning: major version is pinned in the path (/v1/countries.json, /v1/pricing.json); the /api/* and /v1/* paths serve the same data. Values may change within v1. Read checked for the verification date.",
+    "description": "DuetKit is an independent, unofficial reference for Claude Duet. This API serves two static JSON documents: Claude Duet availability for all 249 countries and regions (153 available, 32 not yet available, 64 not listed) and a structured pricing reference for Claude Pro, Max, Ultra, Team and Enterprise plans. No authentication, API key or account is required. All endpoints are HTTP GET and return application/json. Prices are in USD, exclude tax, and were checked against claude.com/pricing on December 31, 2026. Country eligibility is determined by the billing country of a paid Claude plan and was checked against Anthropic's Help Center on December 31, 2026. Versioning: major version is pinned in the path (/v1/countries.json, /v1/pricing.json); the /api/* and /v1/* paths serve the same data. Values may change within v1. Read checked for the verification date.",
     "contact": {
       "name": "DuetKit",
       "url": "https://github.com/liangshisan-mu/duetkit/issues"
@@ -36,7 +36,7 @@
       "get": {
         "operationId": "getClaudeDuetCountryAvailability",
         "summary": "List Claude Duet availability for all 249 countries and regions",
-        "description": "Returns every country and region with an ISO 3166-1 alpha-2 code, display name, availability status and an explanatory note. Status is 'available' when paid Claude plans billed in that country include Claude Duet, 'excluded' when Anthropic has not yet made it available (the UK, Switzerland and EEA countries), and 'other' when the country is not on Anthropic's official 153-country list. Countries that have a dedicated DuetKit guide include an absolute page URL.",
+        "description": "Returns every country and region with an ISO 3166-1 alpha-2 code, display name, availability status and an explanatory note. Status is 'available' when paid Claude plans billed in that country include Claude Duet, 'excluded' when Anthropic has not yet made it available (the UK, Switzerland and EEA countries), and 'other' when the country is not on Anthropic's official 153-country list. Read claude_region separately for the general Claude policy and personal_wallets for approved in-app purchases on Pro, Max and Ultra. Countries that have a dedicated DuetKit guide include an absolute page URL.",
         "tags": [
           "Countries"
         ],
@@ -52,12 +52,22 @@
                   "name": "DuetKit — Claude Duet country availability",
                   "source": "https://duetkit.is-an.ai/countries.html",
                   "officialSource": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-                  "checked": "2026-12-29",
+                  "regionSource": "https://www.anthropic.com/legal/supported-regions",
+                  "walletSources": [
+                    "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+                    "https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet"
+                  ],
+                  "checked": "2026-12-31",
+                  "generated": "2026-12-31",
+                  "note": "Unofficial. Status describes Duet billing only. The general region policy covers physical location and organization eligibility separately. Territories may be covered even without their own entry. Listed wallets are for purchases in Duet on Pro, Max and Ultra only.",
                   "summary": {
                     "total": 249,
                     "available": 153,
                     "excluded": 32,
-                    "other": 64
+                    "other": 64,
+                    "available_country_list_size": 153,
+                    "excluded_list_size": 32,
+                    "eea_members_in_excluded": 30
                   },
                   "countries": [
                     {
@@ -65,14 +75,21 @@
                       "name": "United Kingdom",
                       "status": "excluded",
                       "note": "Not yet available — Anthropic is working on the UK region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
-                      "page": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html"
+                      "page": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html",
+                      "claude_region": "named",
+                      "personal_wallets": []
                     },
                     {
                       "code": "US",
                       "name": "United States",
                       "status": "available",
                       "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
-                      "page": "https://duetkit.is-an.ai/claude-duet-united-states.html"
+                      "page": "https://duetkit.is-an.ai/claude-duet-united-states.html",
+                      "claude_region": "named",
+                      "personal_wallets": [
+                        "Link",
+                        "Shop Pay"
+                      ]
                     }
                   ]
                 }
@@ -102,7 +119,7 @@
                   "name": "DuetKit — Claude Duet cost reference",
                   "source": "https://duetkit.is-an.ai/pricing.html",
                   "officialSource": "https://claude.com/pricing",
-                  "checked": "2026-12-29",
+                  "checked": "2026-12-31",
                   "currency": "USD",
                   "excludes": "tax",
                   "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
@@ -174,7 +191,7 @@
       "get": {
         "operationId": "getV1ClaudeDuetCountryAvailability",
         "summary": "List Claude Duet availability for all 249 countries (versioned v1 path)",
-        "description": "Returns every country and region with an ISO 3166-1 alpha-2 code, display name, availability status and an explanatory note. Status is 'available' when paid Claude plans billed in that country include Claude Duet, 'excluded' when Anthropic has not yet made it available (the UK, Switzerland and EEA countries), and 'other' when the country is not on Anthropic's official 153-country list. Countries that have a dedicated DuetKit guide include an absolute page URL.",
+        "description": "Returns every country and region with an ISO 3166-1 alpha-2 code, display name, availability status and an explanatory note. Status is 'available' when paid Claude plans billed in that country include Claude Duet, 'excluded' when Anthropic has not yet made it available (the UK, Switzerland and EEA countries), and 'other' when the country is not on Anthropic's official 153-country list. Read claude_region separately for the general Claude policy and personal_wallets for approved in-app purchases on Pro, Max and Ultra. Countries that have a dedicated DuetKit guide include an absolute page URL.",
         "tags": [
           "Countries"
         ],
@@ -190,12 +207,22 @@
                   "name": "DuetKit — Claude Duet country availability",
                   "source": "https://duetkit.is-an.ai/countries.html",
                   "officialSource": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-                  "checked": "2026-12-29",
+                  "regionSource": "https://www.anthropic.com/legal/supported-regions",
+                  "walletSources": [
+                    "https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet",
+                    "https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet"
+                  ],
+                  "checked": "2026-12-31",
+                  "generated": "2026-12-31",
+                  "note": "Unofficial. Status describes Duet billing only. The general region policy covers physical location and organization eligibility separately. Territories may be covered even without their own entry. Listed wallets are for purchases in Duet on Pro, Max and Ultra only.",
                   "summary": {
                     "total": 249,
                     "available": 153,
                     "excluded": 32,
-                    "other": 64
+                    "other": 64,
+                    "available_country_list_size": 153,
+                    "excluded_list_size": 32,
+                    "eea_members_in_excluded": 30
                   },
                   "countries": [
                     {
@@ -203,14 +230,21 @@
                       "name": "United Kingdom",
                       "status": "excluded",
                       "note": "Not yet available — Anthropic is working on the UK region. No date announced; a regional waitlist is open at claude.com/product/claude-duet.",
-                      "page": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html"
+                      "page": "https://duetkit.is-an.ai/claude-duet-united-kingdom.html",
+                      "claude_region": "named",
+                      "personal_wallets": []
                     },
                     {
                       "code": "US",
                       "name": "United States",
                       "status": "available",
                       "note": "Included with paid Claude Pro, Max, Ultra and Team plans billed in this country. No waitlist since Dec 10, 2026.",
-                      "page": "https://duetkit.is-an.ai/claude-duet-united-states.html"
+                      "page": "https://duetkit.is-an.ai/claude-duet-united-states.html",
+                      "claude_region": "named",
+                      "personal_wallets": [
+                        "Link",
+                        "Shop Pay"
+                      ]
                     }
                   ]
                 }
@@ -240,7 +274,7 @@
                   "name": "DuetKit — Claude Duet cost reference",
                   "source": "https://duetkit.is-an.ai/pricing.html",
                   "officialSource": "https://claude.com/pricing",
-                  "checked": "2026-12-29",
+                  "checked": "2026-12-31",
                   "currency": "USD",
                   "excludes": "tax",
                   "note": "Claude Duet has no separate fee. It is included with paid Claude plans billed in a supported country; it is not included on the Free plan.",
@@ -344,6 +378,28 @@
             "type": "string",
             "description": "Plain-English explanation of the status and any regional exceptions."
           },
+          "claude_region": {
+            "type": "string",
+            "enum": [
+              "named",
+              "partial",
+              "territory_example",
+              "not_separately_named"
+            ],
+            "description": "Entry in the general Claude regional policy, distinct from Duet billing. Territory coverage may extend beyond individually named locations. Read note for regional limits."
+          },
+          "personal_wallets": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "Link",
+                "Shop Pay"
+              ]
+            },
+            "description": "Wallets listed for purchases inside Duet on personal Pro, Max and Ultra plans. An empty list indicates neither wallet is listed. This does not describe ways to pay for a subscription."
+          },
           "page": {
             "type": [
               "string",
@@ -420,7 +476,20 @@
           "officialSource": {
             "type": "string",
             "format": "uri",
-            "description": "Anthropic Help Center article used as the source of truth."
+            "description": "Anthropic’s Duet billing country list."
+          },
+          "regionSource": {
+            "type": "string",
+            "format": "uri",
+            "description": "Anthropic’s general regional policy."
+          },
+          "walletSources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            },
+            "description": "Official guides for Link and Shop Pay in Duet."
           },
           "checked": {
             "type": "string",

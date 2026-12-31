@@ -1,6 +1,6 @@
 # Is Claude Duet available in Turkey?
 
-> Source: https://duetkit.is-an.ai/claude-duet-turkey.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-turkey.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / Turkey
 
@@ -10,7 +10,8 @@ Yes. Turkey is on Anthropic's official list of 153 countries where Claude Duet i
 
 Available
 153-country official list
-Official list checked December 29, 2026
+Official list checked December 31, 2026
+[Compare Turkey and Germany →](https://duetkit.is-an.ai/countries.html#compare=TR,DE)
 
 ### Short answer: yes
 
@@ -28,11 +29,11 @@ Claude Duet is included with Pro, Max, Ultra and Team. It is **not included on C
 
 ### A plan billed in Turkey
 
-Eligibility follows the country your paid plan is billed in, not where you happen to be. If your plan is billed in Turkey, you do not need a VPN.
+Check the billing country on your subscription. If you travel, also check [Anthropic’s regional policy](https://www.anthropic.com/legal/supported-regions) for your location and organization.
 
 ### An iPhone, Android, Mac or browser
 
-Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 29, 2026.
+Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 31, 2026.
 
 Step by step
 
@@ -56,7 +57,7 @@ Cost check
 
 ## What Claude Duet costs in Turkey
 
-Duet has no separate subscription fee. On Team an owner must enable it.
+Duet has no separate subscription fee. Most eligible Team workspaces have it on by default. An owner can turn it off.
 
 | Plan | Monthly billing | Annual billing | Includes Claude Duet? |
 | --- | --- | --- | --- |
@@ -73,7 +74,7 @@ FAQ
 
 ## Claude Duet in Turkey: common questions
 
-Short answers checked against Anthropic's official help center on December 29, 2026.
+Short answers checked against Anthropic's official help center on December 31, 2026.
 
 Is Claude Duet available in Turkey?
 Yes. Turkey is on Anthropic's official 153-country list, so Claude Duet is available to paid Claude Pro, Max, Ultra and Team plans billed in Turkey. There is no waitlist or invite code as of December 10, 2026.
@@ -81,8 +82,8 @@ Yes. Turkey is on Anthropic's official 153-country list, so Claude Duet is avail
 How much does Claude Duet cost in Turkey?
 Claude Duet has no separate fee — it is included with a paid plan. Claude Pro is $20 per month, or $17 per month billed annually ($200 upfront); Max is $100 per month; Ultra is $200 per month; Team starts at $25 per seat per month ($20 billed annually). Prices are quoted in US dollars and local tax may apply.
 
-Do I need a VPN to use Claude Duet in Turkey?
-No. Anthropic decides eligibility by the country your paid Claude plan is billed in, not where you are standing. If your plan is billed in Turkey, Duet is available without a VPN — and DuetKit does not advise using one to change availability.
+Does travelling change whether I can use Duet in Turkey?
+A trip does not change your plan’s billing country. If you travel with a plan billed in Turkey, check that Anthropic supports Claude where you will use it. Your organization must also meet the regional requirements.
 
 Can I use Claude Duet in Turkey on the Claude Free plan?
 No. Claude Duet is not included on Claude Free. You need Claude Pro, Max, Ultra or Team. Enterprise organizations can request private beta access through Anthropic.
@@ -95,12 +96,9 @@ Keep checking
 
 Same question, different billing country — or [search all 249 countries](https://duetkit.is-an.ai/countries.html).
 
+[Claude Duet in Germany](https://duetkit.is-an.ai/claude-duet-germany.html)
 [Claude Duet in Israel](https://duetkit.is-an.ai/claude-duet-israel.html)
-[Claude Duet in Malaysia](https://duetkit.is-an.ai/claude-duet-malaysia.html)
-[Claude Duet in Kenya](https://duetkit.is-an.ai/claude-duet-kenya.html)
-[Claude Duet in Indonesia](https://duetkit.is-an.ai/claude-duet-indonesia.html)
-[Claude Duet in Argentina](https://duetkit.is-an.ai/claude-duet-argentina.html)
-[Claude Duet in South Africa](https://duetkit.is-an.ai/claude-duet-south-africa.html)
+[Claude Duet in the United Arab Emirates](https://duetkit.is-an.ai/claude-duet-united-arab-emirates.html)
 
 ## Planning a Claude Duet subscription in Turkey?
 

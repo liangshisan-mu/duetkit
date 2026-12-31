@@ -9,7 +9,8 @@ Free, independent tools and guides for **Claude Duet** — Anthropic's always-on
 ## What's on the site
 
 - **[Billing country and plan checker](https://duetkit.is-an.ai/countries.html?utm_source=github&utm_medium=referral&utm_campaign=readme)** — search 249 countries and regions against Anthropic's official list: 153 supported, 32 not yet available (the 30 EEA countries, the UK and Switzerland).
-- **[Download the country list as CSV](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv)** — filter 249 billing locations in a spreadsheet, including exceptions and a link to check each row. [Try a Malaysia Team check](https://duetkit.is-an.ai/countries.html?utm_source=github&utm_medium=referral&utm_campaign=readme#country=MY&plan=team).
+- **[Compare Malaysia and Singapore](https://duetkit.is-an.ai/countries.html?utm_source=github&utm_medium=referral&utm_campaign=readme#compare=MY,SG)** — both are listed for Duet billing. Only Singapore is listed for Link inside Duet. Choose any two locations to compare the general Claude policy, Duet billing and personal shopping wallets.
+- **[Download the country list as CSV](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv)** — filter 249 billing locations in a spreadsheet, including exceptions, in-app shopping wallets, regional policy entries, official sources and a link to check each row. [Try a Malaysia Team check](https://duetkit.is-an.ai/countries.html?utm_source=github&utm_medium=referral&utm_campaign=readme#country=MY&plan=team).
 - **[Weekly usage calculator](https://duetkit.is-an.ai/limits.html?utm_source=github&utm_medium=referral&utm_campaign=readme#weekly-pace)** — check the allowance left until reset and compare your pace across two readings of the same weekly bar. No account connection needed.
 - **[December 2026 Duet credit](https://duetkit.is-an.ai/limits.html?utm_source=github&utm_medium=referral&utm_campaign=readme#duet-credit)** — estimate whether a $75 cap per 24 hours could leave some of a $500 weekly credit unused. The [offer terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer) include a final cutoff.
 - **[Cost calculator](https://duetkit.is-an.ai/pricing.html?utm_source=github&utm_medium=referral&utm_campaign=readme)** — compare Pro, Max, Ultra and Team plans, monthly vs annual billing, 2–150 seats, Standard vs Premium. No invented fees.
@@ -53,7 +54,7 @@ The site is built to be read by agents as well as people:
 
 Prices, country counts and dates are checked only against Anthropic's official pages
 ([support.claude.com](https://support.claude.com/) and [claude.com/pricing](https://claude.com/pricing)).
-Figures on the site are labelled with their check date (as of Dec 29, 2026).
+Figures on the site are labelled with their check date (as of Dec 31, 2026).
 
 ## Tech
 

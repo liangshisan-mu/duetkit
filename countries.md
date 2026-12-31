@@ -1,17 +1,18 @@
 # Where is Claude Duet available?
 
-> Source: https://duetkit.is-an.ai/countries.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/countries.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Countries
 
 Claude Duet is available in **153 billing countries**. Plans billed in the UK, Switzerland or the EEA don’t have access yet.
 
-[Download all 249 entries (CSV) ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv)
-Checked December 29, 2026
+[Compare two countries ↓](https://duetkit.is-an.ai/countries.html#country-compare)
+[All 249 entries (CSV) ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv)
+Checked December 31, 2026
 
 ## Check your billing country
 
-Use the country on your Claude invoice. For a work account, use the workspace’s bill.
+Use your paid plan’s billing country. On Team, use the workspace’s bill. Check the separate rules for [where you use Claude](https://duetkit.is-an.ai/countries.html#country-compare).
 
 Search countries
 
@@ -29,18 +30,36 @@ Anthropic is working on access for the UK, Switzerland and the EEA. No launch da
 
 Austria (AT) · Belgium (BE) · Bulgaria (BG) · Croatia (HR) · Cyprus (CY) · Czechia (CZ) · Denmark (DK) · Estonia (EE) · Finland (FI) · France (FR) · Germany (DE) · Greece (GR) · Hungary (HU) · Iceland (IS) · Ireland (IE) · Italy (IT) · Latvia (LV) · Liechtenstein (LI) · Lithuania (LT) · Luxembourg (LU) · Malta (MT) · Netherlands (NL) · Norway (NO) · Poland (PL) · Portugal (PT) · Romania (RO) · Slovakia (SK) · Slovenia (SI) · Spain (ES) · Sweden (SE) · Switzerland (CH) · United Kingdom (GB)
 
-Not listed by Anthropic, 64 countries and regions, A–Z
-Anthropic’s Duet list does not mention these locations. Check eligibility with Anthropic before subscribing.
+No separate Duet entry for 64 countries and regions, A–Z
+These locations have no separate Duet listing. Territories may still be covered by Claude’s general policy. Verify your billing eligibility with Anthropic.
 
 Afghanistan (AF) · Åland Islands (AX) · American Samoa (AS) · Anguilla (AI) · Antarctica (AQ) · Aruba (AW) · Belarus (BY) · Bermuda (BM) · Bouvet Island (BV) · British Indian Ocean Territory (IO) · British Virgin Islands (VG) · Caribbean Netherlands (BQ) · Cayman Islands (KY) · China (CN) · Christmas Island (CX) · Cocos (Keeling) Islands (CC) · Cook Islands (CK) · Cuba (CU) · Curaçao (CW) · Falkland Islands (FK) · Faroe Islands (FO) · French Guiana (GF) · French Polynesia (PF) · French Southern Territories (TF) · Gibraltar (GI) · Greenland (GL) · Guadeloupe (GP) · Guam (GU) · Guernsey (GG) · Heard & McDonald Islands (HM) · Hong Kong (HK) · Iran (IR) · Isle of Man (IM) · Jersey (JE) · Macao (MO) · Martinique (MQ) · Mayotte (YT) · Montserrat (MS) · Myanmar (Burma) (MM) · New Caledonia (NC) · Niue (NU) · Norfolk Island (NF) · North Korea (KP) · Northern Mariana Islands (MP) · Pitcairn Islands (PN) · Puerto Rico (PR) · Réunion (RE) · Russia (RU) · Sint Maarten (SX) · South Georgia & South Sandwich Islands (GS) · St. Barthélemy (BL) · St. Helena (SH) · St. Martin (MF) · St. Pierre & Miquelon (PM) · Svalbard & Jan Mayen (SJ) · Syria (SY) · Tokelau (TK) · Turks & Caicos Islands (TC) · U.S. Outlying Islands (UM) · U.S. Virgin Islands (VI) · Venezuela (VE) · Wallis & Futuna (WF) · Western Sahara (EH) · Yemen (YE)
 
-**Using the list for work?** The spreadsheet separates 153 supported billing countries, 32 awaiting access and 64 places Anthropic doesn’t list. Each row includes an ISO code, a source and a link to recheck that country. [CSV download ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv) · [JSON data →](https://duetkit.is-an.ai/api/countries.json)
+**Using the list for work?** The spreadsheet compares 249 locations. Filter by Duet billing status, the general Claude region list or personal shopping wallets. Each row links to its sources. [CSV download ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv) · [JSON data →](https://duetkit.is-an.ai/api/countries.json)
 
 ** Available — on the official 153-country list
 ** Not yet — UK, Switzerland or EEA
 ** Not listed — not on the official list
 
-Note: Ukraine is supported except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions, per Anthropic. Territories that are not separately listed are shown as "Not listed" — check Anthropic's help center for your situation. Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (accessed Dec 29, 2026).
+Note: Ukraine is supported except Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions, per Anthropic. Territories that are not separately listed are shown as "Not listed" — check Anthropic's help center for your situation. Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (accessed Dec 31, 2026).
+
+Country comparison
+
+## Compare Claude and Duet access
+
+Claude lists both locations. For Duet, only plans billed in the United States qualify.
+
+| Feature | United States | United Kingdom |
+| --- | --- | --- |
+| Claude region | Listed | Listed |
+| Duet billing | Supported | Not yet |
+| Personal wallets | Link + Shop Pay | None listed |
+
+Link and Shop Pay are for purchases you approve inside Duet on Pro, Max or Ultra. Team seats don’t include these wallets.
+
+Claude’s regional policy covers your location and organization. Duet also depends on your paid plan’s billing country. On Team, check that the workspace has Duet enabled.
+
+Official sources · [Regions policy](https://www.anthropic.com/legal/supported-regions) · [Duet billing countries](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · [Link](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet) · [Shop Pay](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet)
 
 Why not me?
 
@@ -79,14 +98,14 @@ Not yet. Anthropic says Claude Duet is unavailable for paid plans billed in the 
 What about Switzerland, Norway or Iceland?
 All three are currently outside Anthropic's supported list: Iceland, Liechtenstein and Norway are in the EEA; Switzerland is named separately by Anthropic. Andorra, Monaco, San Marino and Vatican City are not in the EEA and *are* on the supported list.
 
-Does a VPN or a different app store make Claude Duet available?
-No. Anthropic says access depends on the country your **paid plan is billed in**. Using a VPN doesn't change billing country, and DuetKit does not provide advice on circumventing regional availability.
+Why can I use Claude but not Claude Duet?
+Claude’s regional policy and the Duet billing list differ. For example, the UK is listed for Claude but a UK-billed plan still lacks Duet. A VPN does not change billing eligibility. Physical location and organization rules also apply. [Compare the rules](https://duetkit.is-an.ai/countries.html#country-compare).
 
 What happens if I change country or move?
-Your eligibility follows the billing country of your paid plan. If you move, you may need to update your billing details and plan region. Anthropic's support team is the authoritative place to confirm your case.
+Check the [regions policy](https://www.anthropic.com/legal/supported-regions) before using Claude while travelling. A supported billing country does not give access from an unsupported location. If you move, ask Anthropic how your existing subscription is affected.
 
 Is there still a waitlist or invite code?
-No. Anthropic lifted the waitlist on December 10, 2026. There is no invite code anymore. Ignore any "Claude Duet invite" emails unless they come from an official claude.ai address — they may be phishing.
+For supported plans, the general waitlist ended on December 10, 2026. The [regional waitlist](https://claude.com/product/claude-duet) for the UK, Switzerland and the EEA is separate. Joining it does not enable Duet.
 
 Country guides
 

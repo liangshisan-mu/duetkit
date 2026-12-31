@@ -1,6 +1,6 @@
 # Is Claude Duet available in the United Arab Emirates?
 
-> Source: https://duetkit.is-an.ai/claude-duet-united-arab-emirates.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-united-arab-emirates.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / United Arab Emirates
 
@@ -10,7 +10,8 @@ Yes. the United Arab Emirates is on Anthropic's official list of 153 countries w
 
 Available
 153-country official list
-Official list checked December 29, 2026
+Official list checked December 31, 2026
+[Compare the United Arab Emirates and the United Kingdom →](https://duetkit.is-an.ai/countries.html#compare=AE,GB)
 
 ### Short answer: yes
 
@@ -28,11 +29,11 @@ Claude Duet is included with Pro, Max, Ultra and Team. It is **not included on C
 
 ### A plan billed in the United Arab Emirates
 
-Eligibility follows the country your paid plan is billed in, not where you happen to be. If your plan is billed in the United Arab Emirates, you do not need a VPN.
+Check the billing country on your subscription. If you travel, also check [Anthropic’s regional policy](https://www.anthropic.com/legal/supported-regions) for your location and organization.
 
 ### An iPhone, Android, Mac or browser
 
-Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 29, 2026.
+Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 31, 2026.
 
 Step by step
 
@@ -56,7 +57,7 @@ Cost check
 
 ## What Claude Duet costs in the United Arab Emirates
 
-Duet has no separate subscription fee. On Team an owner must enable it.
+Duet has no separate subscription fee. Most eligible Team workspaces have it on by default. An owner can turn it off.
 
 | Plan | Monthly billing | Annual billing | Includes Claude Duet? |
 | --- | --- | --- | --- |
@@ -73,7 +74,7 @@ FAQ
 
 ## Claude Duet in the United Arab Emirates: common questions
 
-Short answers checked against Anthropic's official help center on December 29, 2026.
+Short answers checked against Anthropic's official help center on December 31, 2026.
 
 Is Claude Duet available in the United Arab Emirates?
 Yes. the United Arab Emirates is on Anthropic's official 153-country list, so Claude Duet is available to paid Claude Pro, Max, Ultra and Team plans billed in the United Arab Emirates. There is no waitlist or invite code as of December 10, 2026.
@@ -81,8 +82,8 @@ Yes. the United Arab Emirates is on Anthropic's official 153-country list, so Cl
 How much does Claude Duet cost in the United Arab Emirates?
 Claude Duet has no separate fee — it is included with a paid plan. Claude Pro is $20 per month, or $17 per month billed annually ($200 upfront); Max is $100 per month; Ultra is $200 per month; Team starts at $25 per seat per month ($20 billed annually). Prices are quoted in US dollars and local tax may apply.
 
-Do I need a VPN to use Claude Duet in the United Arab Emirates?
-No. Anthropic decides eligibility by the country your paid Claude plan is billed in, not where you are standing. If your plan is billed in the United Arab Emirates, Duet is available without a VPN — and DuetKit does not advise using one to change availability.
+Does travelling change whether I can use Duet in the United Arab Emirates?
+A trip does not change your plan’s billing country. If you travel with a plan billed in the United Arab Emirates, check that Anthropic supports Claude where you will use it. Your organization must also meet the regional requirements.
 
 Can I use Claude Duet in the United Arab Emirates on the Claude Free plan?
 No. Claude Duet is not included on Claude Free. You need Claude Pro, Max, Ultra or Team. Enterprise organizations can request private beta access through Anthropic.
@@ -95,12 +96,9 @@ Keep checking
 
 Same question, different billing country — or [search all 249 countries](https://duetkit.is-an.ai/countries.html).
 
+[Claude Duet in the United Kingdom](https://duetkit.is-an.ai/claude-duet-united-kingdom.html)
 [Claude Duet in Saudi Arabia](https://duetkit.is-an.ai/claude-duet-saudi-arabia.html)
-[Claude Duet in Singapore](https://duetkit.is-an.ai/claude-duet-singapore.html)
-[Claude Duet in Japan](https://duetkit.is-an.ai/claude-duet-japan.html)
 [Claude Duet in India](https://duetkit.is-an.ai/claude-duet-india.html)
-[Claude Duet in South Korea](https://duetkit.is-an.ai/claude-duet-south-korea.html)
-[Claude Duet in Australia](https://duetkit.is-an.ai/claude-duet-australia.html)
 
 ## Planning a Claude Duet subscription in the United Arab Emirates?
 

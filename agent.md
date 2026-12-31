@@ -1,7 +1,7 @@
 # DuetKit — Agent Guide
 
 > Machine-readable entry point for AI agents and assistants. Human docs: https://duetkit.is-an.ai/
-> Last updated: 2026-12-29 (facts checked against official sources on 2026-12-29).
+> Last updated: 2026-12-31 (facts checked against official sources on 2026-12-31).
 
 ## What this site is
 
@@ -20,14 +20,16 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 |---|---|---|
 | Instant country check | https://duetkit.is-an.ai/ | Status for one country as you type: Available / Not yet / Not listed |
 | Country directory | https://duetkit.is-an.ai/countries.html | Search + filter across 249 countries and regions |
+| Country comparison | https://duetkit.is-an.ai/countries.html#compare=MY,SG | Compare the general Claude policy, Duet billing and personal shopping wallets for two ISO codes |
 | Cost calculator | https://duetkit.is-an.ai/pricing.html | Monthly and annual cost for individual and Team plans |
 | Weekly usage calculator | https://duetkit.is-an.ai/limits.html#weekly-pace | Estimate remaining points per day or hour from one weekly usage bar. Two readings give a steady-pace scenario, without account access. |
 | December 2026 Duet credit | https://duetkit.is-an.ai/limits.html#duet-credit | Check how much of the promotional balance could be usable before reset or the scheduled end. Ask whether a 24-hour limit is displayed. Keep dollar amounts separate from plan percentages. |
 | Agent comparison | https://duetkit.is-an.ai/compare.html | Duet, ChatGPT dots, Meta Muse and Grok Bot plans, a sample brief and source links. Personal Gemini agent and business rollout are covered separately. |
 | Regional alternatives | https://duetkit.is-an.ai/alternatives.html#regions | Check the UK (#uk), EU (#eu), Iceland, Liechtenstein and Norway (#eea-efta), or Switzerland (#switzerland). Meta’s EU and UK announcements cover adults there. Do not infer availability in other EEA countries or Switzerland. |
 
-## Key facts (as of December 29, 2026)
+## Key facts (as of December 31, 2026)
 
+- For general Claude use, check [Anthropic’s regional policy](https://www.anthropic.com/legal/supported-regions) for the user’s location and organization. A territory may be covered without a separate entry. Use the billing list for Duet and the [Link](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet) and [Shop Pay](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet) guides for shopping on Pro, Max or Ultra.
 - Available in **153 countries** for paid Claude **Pro ($20/mo, or $17/mo equivalent on annual), Max ($100/mo), Ultra ($200/mo) and Team** plans. **Not included on Free.**
 - **Not yet available** for plans billed in the **UK, Switzerland or the EEA** (27 EU countries + Iceland, Liechtenstein, Norway). Anthropic says it is working on these regions; no date announced. A **regional waitlist** is open on the official product page (claude.com/product/claude-duet).
 - **Team plans**: Standard $25/seat/mo ($20 annual), Premium $125/seat/mo ($100 annual); 2–150 seats; Duet has been on by default since Dec 17, 2026 unless an owner opts out (orgs with network egress off or trusted devices on were not auto-enabled), and owners can still turn it off in Organization settings → Products → Claude Duet.
@@ -35,7 +37,7 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 - **Usage**: eligible Duet tasks draw on available promotional credit before the limits shared with Chat and Code. Background briefs and check-ins count toward the weekly limit without consuming the five-hour allowance.
 - **December 2026 offer**: check the dated `duet_december_2026_credit` entry in pricing.json and [Anthropic’s terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer). A $75 cap per 24 hours can apply to the $500 weekly credit. Unused funds expire by weekly reset or Jan 9, 2027 at 07:59 UTC, whichever comes first. Do not deduct promotional credit from a subscription price.
 - **Payments**: Link by Stripe (US, Brazil, Canada, Japan, Mexico, Singapore) and Shop Pay (US) on Pro/Max/Ultra; approval per purchase; one-time card capped at the approved amount; connected inside Claude Duet.
-- **Devices**: iPhone, Android, Mac apps and web at claude.ai/duet; no separate Windows app listed as of Dec 29, 2026.
+- **Devices**: iPhone, Android, Mac apps and web at claude.ai/duet; no separate Windows app listed as of Dec 31, 2026.
 
 Canonical list with page links: https://duetkit.is-an.ai/llms.txt
 
@@ -72,8 +74,8 @@ When the browser supports WebMCP, `assets/main.js` registers four read-only tool
 
 ## Machine-readable endpoints
 
-- https://duetkit.is-an.ai/downloads/claude-duet-countries.csv — offline list with ISO codes, billing status, notes, check date, lookup and source. Use /countries.html#country=MY&plan=team to prefill a lookup. The plan is optional.
-- https://duetkit.is-an.ai/api/countries.json — 249 countries: `{ code, name, status: available|excluded|other, note, page }` plus summary counts and sources
+- https://duetkit.is-an.ai/downloads/claude-duet-countries.csv — offline list with ISO codes, billing status, region policy entries, personal wallets, notes, check date, lookup and sources. Use /countries.html#country=MY&plan=team to prefill a lookup. The plan is optional.
+- https://duetkit.is-an.ai/api/countries.json — 249 countries: `{ code, name, status: available|excluded|other, note, page, claude_region, personal_wallets }` plus summary counts and sources. Read `status` for billing only. A missing individual region entry does not settle coverage for a territory.
 - https://duetkit.is-an.ai/api/pricing.json — individual and Team plan prices in USD, annual options, seat limits, checked date
 - https://duetkit.is-an.ai/openapi.json — OpenAPI 3.1 contract for both JSON endpoints (no authentication)
 - https://duetkit.is-an.ai/developers.html — developer portal and quickstart (Markdown twin: /developers.md)

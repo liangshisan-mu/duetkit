@@ -1,6 +1,6 @@
 # Will your Claude weekly limit last?
 
-> Source: https://duetkit.is-an.ai/limits.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/limits.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Usage limits
 
@@ -98,7 +98,7 @@ Both limits come from your Claude plan. Only the weekly one is affected by Duet'
 | Big jobs — financial models, slide decks, higher effort levels | Can count | Uses more of the shared pool |
 | Claude Chat and Claude Code | Where a session limit applies | Yes |
 
-Source: [Anthropic’s Duet usage rules](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) and DuetKit's [setup guide](https://duetkit.is-an.ai/guide.html#limits) (checked December 29, 2026).
+Source: [Anthropic’s Duet usage rules](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) and DuetKit's [setup guide](https://duetkit.is-an.ai/guide.html#limits) (checked December 31, 2026).
 
 At the cap
 

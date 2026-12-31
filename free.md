@@ -1,6 +1,6 @@
 # Is Claude Duet free? No — here is the cheapest way in
 
-> Source: https://duetkit.is-an.ai/free.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/free.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Is it free?
 
@@ -10,7 +10,7 @@ Claude Duet is not included with Claude Free. It requires a paid Claude Pro, Max
 
 Not on Free
 Cheapest individual plan: Pro, $20/month
-Checked December 29, 2026
+Checked December 31, 2026
 
 ## Claude Free ($0)
 
@@ -42,7 +42,7 @@ Official list prices, before tax. Effective monthly figures for annual billing a
 | **Claude Ultra** | $200/month | Monthly only | Yes — 10× Pro weekly usage | Power users who hit weekly limits |
 | **Claude Team** | Standard $25/seat; Premium $125/seat | Standard $20/seat; Premium $100/seat (billed annually) | Yes — 2–150 seats; both seat types | Two or more people sharing a workspace |
 
-Source: [claude.com/pricing](https://claude.com/pricing), checked December 29, 2026. Enterprise pricing is custom and Duet is available to Enterprise customers through Anthropic's private beta.
+Source: [claude.com/pricing](https://claude.com/pricing), checked December 31, 2026. Enterprise pricing is custom and Duet is available to Enterprise customers through Anthropic's private beta.
 
 Before you pay
 
@@ -50,7 +50,7 @@ Before you pay
 
 Paying for Claude Pro does not guarantee Claude Duet. Your plan also has to be **billed in one of the 153 supported countries**. The UK, Switzerland and the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway) are not supported yet.
 
-Eligibility follows the **billing country on your paid plan**, not where you happen to be sitting. Anthropic says a VPN does not change billing-country eligibility, and DuetKit does not advise on circumventing regional availability.
+Check the **billing country on your paid plan** and the general Claude rules for your location. [Compare the two lists](https://duetkit.is-an.ai/countries.html#country-compare) before paying for access.
 
 [Check your country](https://duetkit.is-an.ai/countries.html)
 [Calculate your cost](https://duetkit.is-an.ai/pricing.html)

@@ -1,6 +1,6 @@
 # What would a one-month pilot cost?
 
-> Source: https://duetkit.is-an.ai/team-budget.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/team-budget.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Team budget
 
@@ -19,7 +19,7 @@ Value of one hour of work (USD)
 
 Use a planning estimate for the average team member. No salary or personal information is needed.
 
-USD before tax. Base subscriptions only, with a constant headcount of 2–150. [Official pricing](https://claude.com/pricing) checked December 29, 2026.
+USD before tax. Base subscriptions only, with a constant headcount of 2–150. [Official pricing](https://claude.com/pricing) checked December 31, 2026.
 
 10 seats · one month
 

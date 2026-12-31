@@ -1,6 +1,6 @@
 # What is Claude Duet? Anthropic's always-on work agent explained
 
-> Source: https://duetkit.is-an.ai/what-is-claude-duet.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/what-is-claude-duet.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / What is Claude Duet?
 
@@ -9,7 +9,7 @@ Claude Duet explained
 Claude Duet is Anthropic's proactive work agent: it messages you first, works in its own cloud computer, and checks in while you get on with your day. Here is what it actually does — and what it costs.
 
 Plain-English guide
-Checked against Anthropic's help center, December 29, 2026
+Checked against Anthropic's help center, December 31, 2026
 
 **In one sentence:** Claude Duet is an always-on agent inside Anthropic's Claude ecosystem. It runs scheduled briefs and background check-ins against the apps you connect, prepares work in a cloud computer, and asks before sending, paying, signing or deleting anything.
 
@@ -75,7 +75,7 @@ Claude Pro monthly is the cheapest individual route. Annual billing is $200 up f
 
 153
 
-Countries where Claude Duet is available as of December 29, 2026. It is not yet available for plans billed in the UK, Switzerland or the EEA.
+Countries where Claude Duet is available as of December 31, 2026. It is not yet available for plans billed in the UK, Switzerland or the EEA.
 
 $0
 
@@ -93,7 +93,7 @@ Eligibility follows the billing country of your paid Claude plan. Duet is availa
 
 ### Apps and devices
 
-Anthropic lists apps for iPhone, Android and Mac, plus the web at **claude.ai/duet**. As of December 29, 2026, there is no separate Windows Duet app; Windows users open the web app in a browser. [Claude Duet app guide →](https://duetkit.is-an.ai/app.html) [Download & login →](https://duetkit.is-an.ai/download.html)
+Anthropic lists apps for iPhone, Android and Mac, plus the web at **claude.ai/duet**. As of December 31, 2026, there is no separate Windows Duet app; Windows users open the web app in a browser. [Claude Duet app guide →](https://duetkit.is-an.ai/app.html) [Download & login →](https://duetkit.is-an.ai/download.html)
 
 Quick answers
 
@@ -109,7 +109,7 @@ How much does Claude Duet cost?
 There is no separate Duet fee. It requires Claude Pro ($20/month or about $17/month billed annually), Max ($100/month), Ultra ($200/month) or Team. Duet uses the plan's shared usage limits. [Use the cost calculator →](https://duetkit.is-an.ai/pricing.html)
 
 Does Claude Duet work in the UK, Switzerland or the EEA?
-Not yet for plans billed there, as of December 29, 2026. Eligibility is based on your paid plan's billing country, so a VPN does not change it. A regional waitlist is open on the official product page. [Waitlist details →](https://duetkit.is-an.ai/waitlist.html) [Troubleshooting →](https://duetkit.is-an.ai/troubleshoot.html)
+Not yet for plans billed there, as of December 31, 2026. Eligibility is based on your paid plan's billing country, so a VPN does not change it. A regional waitlist is open on the official product page. [Waitlist details →](https://duetkit.is-an.ai/waitlist.html) [Troubleshooting →](https://duetkit.is-an.ai/troubleshoot.html)
 
 ## Now check if Claude Duet works where you are.
 

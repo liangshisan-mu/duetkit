@@ -1,6 +1,6 @@
 # Claude Duet API and Agent Skills
 
-> Source: https://duetkit.is-an.ai/developers.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/developers.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Developers
 
@@ -92,11 +92,11 @@ Endpoints
 
 ## What you can call
 
-Checked December 29, 2026 against Anthropic's Help Center and Claude pricing page.
+Checked December 31, 2026 against Anthropic's Help Center and Claude pricing page.
 
 | Method | Path | Returns |
 | --- | --- | --- |
-| `GET` | `/api/countries.json` | 249 countries and regions with `code`, `name`, `status` (`available` 153 · `excluded` 32 · `other` 64), `note` and an optional guide `page`. |
+| `GET` | `/api/countries.json` | 249 countries and regions with `code`, `name`, `status` (`available` 153 · `excluded` 32 · `other` 64), `note` and an optional guide `page`. Use `status` for Duet billing, `claude_region` for the general regional policy and `personal_wallets` for shopping on Pro, Max or Ultra. [See an example](https://duetkit.is-an.ai/countries.html#compare=MY,SG) or [download the CSV](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv). |
 | `GET` | `/api/pricing.json` | Individual and Team seat prices in USD before tax. These plans have an `includes_duet` flag. Enterprise has a separate pricing note and requires a private beta check. |
 | `GET` | `/v1/countries.json` | Versioned alias of `/api/countries.json` — same payload, stable major-version path. |
 | `GET` | `/v1/pricing.json` | Versioned alias of `/api/pricing.json`. |
@@ -162,6 +162,6 @@ DuetKit is independent and not affiliated with Anthropic. If an official page di
 
 ## Citation
 
-Cite the dataset and the checked date: "DuetKit, Claude Duet country availability (checked December 29, 2026), https://duetkit.is-an.ai/api/countries.json". For prices use "DuetKit, Claude Duet pricing reference (checked December 29, 2026)".
+Cite the dataset and the checked date: "DuetKit, Claude Duet country availability (checked December 31, 2026), https://duetkit.is-an.ai/api/countries.json". For prices use "DuetKit, Claude Duet pricing reference (checked December 31, 2026)".
 
 [Report a wrong price or missing country →](https://duetkit.is-an.ai/contact.html)

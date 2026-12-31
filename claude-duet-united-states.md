@@ -1,6 +1,6 @@
 # Is Claude Duet available in the United States?
 
-> Source: https://duetkit.is-an.ai/claude-duet-united-states.html · Unofficial Claude Duet reference · Last updated December 29, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-united-states.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / United States
 
@@ -10,7 +10,8 @@ Yes. the United States is on Anthropic's official list of 153 countries where Cl
 
 Available
 153-country official list
-Official list checked December 29, 2026
+Official list checked December 31, 2026
+[Compare the United States and the United Kingdom →](https://duetkit.is-an.ai/countries.html#compare=US,GB)
 
 ### Short answer: yes
 
@@ -18,7 +19,7 @@ Claude Duet works in the United States with a paid Claude Pro, Max, Ultra or Tea
 
 ## A US Team seat and a personal Pro account work differently
 
-A US-billed Standard seat includes Duet if the owner enables it. Buying Premium just for Duet would add $100 per seat on monthly billing without unlocking a personal shopping wallet. Anthropic lists Link and Shop Pay for US users on Pro, Max and Ultra. Connect them inside Duet and review each purchase.
+A US-billed Standard seat includes Duet when the workspace has it on. Buying Premium just for Duet would add $100 per seat on monthly billing without unlocking a personal shopping wallet. Anthropic lists Link and Shop Pay for US users on Pro, Max and Ultra. Connect them inside Duet and review each purchase.
 
 [Compare a team pilot](https://duetkit.is-an.ai/team-budget.html) · [Check purchase controls](https://duetkit.is-an.ai/safety.html) · [Verify with Anthropic](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 
@@ -34,11 +35,11 @@ Claude Duet is included with Pro, Max, Ultra and Team. It is **not included on C
 
 ### A plan billed in the United States
 
-Eligibility follows the country your paid plan is billed in, not where you happen to be. If your plan is billed in the United States, you do not need a VPN.
+Check the billing country on your subscription. If you travel, also check [Anthropic’s regional policy](https://www.anthropic.com/legal/supported-regions) for your location and organization.
 
 ### An iPhone, Android, Mac or browser
 
-Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 29, 2026.
+Use the official iPhone, Android or Mac app, or open **claude.ai/duet** in a browser. There is no separate Windows app as of December 31, 2026.
 
 Step by step
 
@@ -62,7 +63,7 @@ Cost check
 
 ## What Claude Duet costs in the United States
 
-Duet has no separate subscription fee. On Team an owner must enable it.
+Duet has no separate subscription fee. Most eligible Team workspaces have it on by default. An owner can turn it off.
 
 | Plan | Monthly billing | Annual billing | Includes Claude Duet? |
 | --- | --- | --- | --- |
@@ -79,7 +80,7 @@ FAQ
 
 ## Claude Duet in the United States: common questions
 
-Short answers checked against Anthropic's official help center on December 29, 2026.
+Short answers checked against Anthropic's official help center on December 31, 2026.
 
 Is Claude Duet available in the United States?
 Yes. the United States is on Anthropic's official 153-country list, so Claude Duet is available to paid Claude Pro, Max, Ultra and Team plans billed in the United States. There is no waitlist or invite code as of December 10, 2026.
@@ -87,8 +88,8 @@ Yes. the United States is on Anthropic's official 153-country list, so Claude Du
 How much does Claude Duet cost in the United States?
 Claude Duet has no separate fee — it is included with a paid plan. Claude Pro is $20 per month, or $17 per month billed annually ($200 upfront); Max is $100 per month; Ultra is $200 per month; Team starts at $25 per seat per month ($20 billed annually). Prices are quoted in US dollars and local tax may apply.
 
-Do I need a VPN to use Claude Duet in the United States?
-No. Anthropic decides eligibility by the country your paid Claude plan is billed in, not where you are standing. If your plan is billed in the United States, Duet is available without a VPN — and DuetKit does not advise using one to change availability.
+Does travelling change whether I can use Duet in the United States?
+A trip does not change your plan’s billing country. If you travel with a plan billed in the United States, check that Anthropic supports Claude where you will use it. Your organization must also meet the regional requirements.
 
 Can I use Claude Duet in the United States on the Claude Free plan?
 No. Claude Duet is not included on Claude Free. You need Claude Pro, Max, Ultra or Team. Enterprise organizations can request private beta access through Anthropic.
@@ -101,12 +102,9 @@ Keep checking
 
 Same question, different billing country — or [search all 249 countries](https://duetkit.is-an.ai/countries.html).
 
+[Claude Duet in the United Kingdom](https://duetkit.is-an.ai/claude-duet-united-kingdom.html)
 [Claude Duet in Canada](https://duetkit.is-an.ai/claude-duet-canada.html)
-[Claude Duet in Australia](https://duetkit.is-an.ai/claude-duet-australia.html)
-[Claude Duet in India](https://duetkit.is-an.ai/claude-duet-india.html)
-[Claude Duet in Singapore](https://duetkit.is-an.ai/claude-duet-singapore.html)
-[Claude Duet in the United Arab Emirates](https://duetkit.is-an.ai/claude-duet-united-arab-emirates.html)
-[Claude Duet in Saudi Arabia](https://duetkit.is-an.ai/claude-duet-saudi-arabia.html)
+[Claude Duet in Mexico](https://duetkit.is-an.ai/claude-duet-mexico.html)
 
 ## Planning a Claude Duet subscription in the United States?
 
