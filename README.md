@@ -49,7 +49,7 @@ npx skills add liangshisan-mu/duetkit --skill duetkit-pricing-calculator
 The site is built to be read by agents as well as people:
 
 - [`llms.txt`](https://duetkit.is-an.ai/llms.txt) and [`agent.md`](https://duetkit.is-an.ai/agent.md) — entry points for LLMs.
-- [`api/countries.json`](https://duetkit.is-an.ai/api/countries.json) and [`api/pricing.json`](https://duetkit.is-an.ai/api/pricing.json) — machine-readable data, described by [`openapi.json`](https://duetkit.is-an.ai/openapi.json) (OpenAPI 3.1).
+- [`api/countries.json`](https://duetkit.is-an.ai/api/countries.json) and [`api/pricing.json`](https://duetkit.is-an.ai/api/pricing.json) — machine-readable data, described by [`openapi.json`](https://duetkit.is-an.ai/openapi.json) (OpenAPI 3.1). In the country file, `search_names` groups additional lookup spellings by code. For example, ไทย and ประเทศไทย both match `TH`. The lookup accepts English names and two-letter codes even without this field.
 - `.well-known/ai-catalog.json` and `.well-known/ard.json` for discovery; every HTML page has a Markdown twin.
 
 ## Data accuracy

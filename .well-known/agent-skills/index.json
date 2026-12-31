@@ -13,7 +13,7 @@
       "type": "skill-md",
       "description": "Check whether Claude Duet is available in a specific country or region using DuetKit's 249-country dataset (153 available, 32 not yet available, 64 not listed; checked December 31, 2026).",
       "url": "/.well-known/agent-skills/duetkit-country-availability/SKILL.md",
-      "digest": "sha256:6c40ddb9c557c7951e6ceedbc9b138feaa861474de38d8d62ee06efe8450a806"
+      "digest": "sha256:0e5997256d36ae9a344819150c90aee12c6220452f0fe00b264b3202b3ab0b1b"
     },
     {
       "name": "duetkit-pricing-calculator",

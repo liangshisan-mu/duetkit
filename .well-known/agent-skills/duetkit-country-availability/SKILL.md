@@ -10,7 +10,7 @@ Use this when someone asks whether they can use Claude Duet, or why it is missin
 ## Answer the access question
 
 1. Use the **country on the paid Claude invoice**. If you only know where the person is travelling or what language they use, ask for the billing country. Never ask for a complete invoice, login or card details.
-2. Read [the public country file](https://duetkit.is-an.ai/api/countries.json) once. It takes no query parameters or credentials. Match an exact `code` or unambiguous `name`. Common aliases include UK → GB, USA → US and UAE → AE. If “Congo” or another name is ambiguous, ask which country the user means.
+2. Read [the public country file](https://duetkit.is-an.ai/api/countries.json) once. It takes no query parameters or credentials. Match an exact `code` or unambiguous `name`. For a local spelling, look for an exact match in the optional `search_names` map keyed by country code (for example, ไทย → TH). Common aliases include UK → GB, USA → US and UAE → AE. If “Congo” or another name is ambiguous, ask which country the user means.
 3. Read the row’s `note` before returning a result. Include any regional exceptions. Use `checked` from the downloaded file for the date. If the file fails, use the [official access guide](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) and explain any uncertainty.
    - `available` means the billing location is supported. Check the plan separately.
    - `excluded` means Duet is not yet available there. Do not promise an opening date.

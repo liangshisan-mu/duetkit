@@ -4,7 +4,7 @@
 
 Free Claude Duet tools
 
-Check the country on your Claude bill and the plan you use. See whether you already have access, need an owner to enable it or should wait before paying.
+Check the country on your Claude bill and see if your plan includes Duet. Seeing two prices for Pro? [Compare web and app prices in your currency](https://duetkit.is-an.ai/pricing.html#checkout).
 
 [Check your country](https://duetkit.is-an.ai/#quick-check)
 [Compare plan costs →](https://duetkit.is-an.ai/pricing.html)
@@ -19,7 +19,7 @@ Instant country check
 
 ## Check your access
 
-Enter the billing country from your invoice. Choose the plan you have or want to compare.
+Enter a country name like Thailand or ไทย, or its two-letter code. Then choose your plan.
 
 Billing country
 

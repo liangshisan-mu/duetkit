@@ -508,6 +508,17 @@
           "summary": {
             "$ref": "#/components/schemas/CountrySummary"
           },
+          "search_names": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "description": "Optional lookup spellings keyed by two-letter country code. These are search aids, independent of billing and regional policy."
+          },
           "countries": {
             "type": "array",
             "description": "All 249 countries and regions, sorted by English name.",

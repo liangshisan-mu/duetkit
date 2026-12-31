@@ -290,14 +290,14 @@
   <div class="container">
 
     <h2 class="dir-heading">Check your billing country</h2>
-    <p class="tiny">Use your paid plan’s billing country. On Team, use the workspace’s bill. Check the separate rules for <a href="#country-compare">where you use Claude</a>.</p>
+    <p class="tiny">Use the country on your invoice or Team bill. Try India, भारत or IN. <a href="#country-compare">Check location rules separately</a>.</p>
     <div id="country-tools" hidden>
       <div class="dir-toolbar">
         <div class="dir-controls">
           <div class="search-wrap">
             <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
             <label for="country-search" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Search countries</label>
-            <input id="country-search" type="search" autocomplete="off" placeholder="Country name or code, e.g. US">
+            <input id="country-search" type="search" dir="auto" autocomplete="off" placeholder="Country name or code, e.g. US">
           </div>
           <!-- access-fields -->
 <div class="access-picks">
@@ -601,8 +601,8 @@
   </div>
 </footer>
 
-<script src="_v/77c17c2a/assets/countries.js?v=77c17c2a"></script>
-<script src="_v/a67419ef/assets/main.js?v=a67419ef"></script>
+<script src="_v/4220c73e/assets/countries.js?v=4220c73e"></script>
+<script src="_v/9785e59a/assets/main.js?v=9785e59a"></script>
 <script>
 (function () {
   var K = window.DuetKit;
@@ -710,7 +710,11 @@
     clearTimeout(searchTimer);
   }
   search.addEventListener("country:prefill", updateDirectory);
-  search.addEventListener("input", function () {
+  function onSearch(event) {
+    if (event.isComposing || event.type === "compositionstart") {
+      clearTimeout(searchTimer);
+      return;
+    }
     updateDirectory();
     var q = search.value.trim();
     if (!q) return;
@@ -719,7 +723,10 @@
       var matches = exact ? [exact] : K.matchCountries(q);
       if (K.track) K.track("country_search", { query_length: q.length, matches: matches.length, first_status: exact ? exact.status : (matches.length ? "suggestions" : "none"), page_path: location.pathname });
     }, 700);
-  });
+  }
+  search.addEventListener("compositionstart", onSearch);
+  search.addEventListener("compositionend", onSearch);
+  search.addEventListener("input", onSearch);
   render();
   tools.hidden = false;
 })();
@@ -962,7 +969,7 @@
       var title = !q ? "Which country is on your bill?" : options.length ? "Select a billing country" : "No match found";
       result.append(element("div", "qr-title", title));
       if (!options.length) {
-        result.append(element("div", "qr-note", q ? "Try an English country name or a two-letter code." : "Check your Claude invoice or ask your workspace owner."));
+        result.append(element("div", "qr-note", q ? "Try the full name in English, a local spelling or a two-letter code." : "Check your Claude invoice or ask your workspace owner."));
         return;
       }
       var list = element("div", "chips candidates", "");
@@ -996,7 +1003,7 @@
     } else if (tier === "free") {
       state = "free";
       heading = "Free doesn’t include Duet";
-      detail = c.name + " is supported. For one person, Pro starts at $20 monthly or $200 paid annually, before tax.";
+      detail = c.name + " is supported. US Pro pricing is $20 per month or $200 up front per year before tax. Your checkout price can differ.";
       url = "pricing.html#calculator";
       label = "Compare individual costs";
     } else if (tier === "enterprise") {
@@ -1033,6 +1040,12 @@
       optionsLink.dataset.source = source;
       result.append(optionsLink);
     }
+    if (c.status === "available" && c.code !== "UA" && (tier === "free" || tier === "pro")) {
+      var quotes = link("pricing.html#checkout","Compare web and app prices →");
+      quotes.dataset.dkEvent = "checkout_open";
+      quotes.dataset.source = source;
+      result.append(quotes);
+    }
     if (team && state === "available") {
       var compare = link("team-budget.html#seats=2,0","Compare two Team seats with two Pro accounts →");
       compare.dataset.dkEvent = "budget_open";
@@ -1048,11 +1061,14 @@
       K.track("eligibility_result",{country_code:c.code,plan:tier,result:state,source:source});
     }
   }
-  input.addEventListener("input",function () {
+  function queueCheck(event) {
     clearTimeout(timer);
     result.hidden = true;
-    timer = setTimeout(render,400);
-  });
+    if (!event.isComposing && event.type !== "compositionstart") timer = setTimeout(render,400);
+  }
+  input.addEventListener("compositionstart",queueCheck);
+  input.addEventListener("compositionend",queueCheck);
+  input.addEventListener("input",queueCheck);
   [plan,org].forEach(function (el) { el.addEventListener("change",function () { clearTimeout(timer); render(); }); });
   document.querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click",function () { choose(b.dataset.country); });

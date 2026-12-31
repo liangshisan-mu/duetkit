@@ -136,7 +136,7 @@ A browser with WebMCP can call these four read-only tools. The two country tools
 
 ### check_duet_country_availability
 
-Pass a country name or two-letter code. Read `status` first. The `available` field is `true` for listed billing countries, `false` for explicit exclusions and `null` for `other`. A missing entry needs confirmation.
+Match the two-letter code or full name. The optional `search_names` map groups extra spellings by code, so ไทย and Thailand both lead to `TH`. If a name is ambiguous, ask for the code. Read `status` first. The `available` field is `true` for listed billing countries, `false` for explicit exclusions and `null` for `other`. A missing entry needs confirmation.
 
 For example, [Puerto Rico](https://duetkit.is-an.ai/countries.html#country=PR) is covered by the general Claude policy but has no separate Duet billing entry. Use `check_url` to open the matching result. If `found` is false, ask for a precise country or code.
 

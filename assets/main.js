@@ -101,7 +101,6 @@
     var OFFICIAL_COUNTRIES = "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet";
     var OFFICIAL_PRICING = "https://claude.com/pricing";
     var SITE = "https://duetkit.is-an.ai";
-    // Share one lazy GET. Keep searches local.
     var loading;
     function withCountryIndex(lookup) {
       return function (args) {
@@ -118,7 +117,7 @@
                     return c && /^[A-Z]{2}$/.test(c.code) && typeof c.name === "string" &&
                       ["available", "excluded", "other"].includes(c.status);
                   })) throw new Error("Country data error");
-              setCountryIndex(data.countries, data.checked);
+              setCountryIndex(data.countries, data.checked, data.search_names);
             })
             .catch(function () {
               loading = null;
@@ -129,7 +128,6 @@
       };
     }
 
-    // Only the billing list is being checked. An omitted location is not a rejection.
     function billingNote(c) {
       if (c.status === "other") {
         var raw = window.DUET_COUNTRIES;
@@ -146,12 +144,12 @@
     var jobs = [
       {
         name: "check_duet_country_availability",
-        description: "Check Duet billing by country name or ISO code. A missing listing returns null, not a denial.",
+        description: "Check Duet billing. Unlisted countries return null.",
         inputSchema: {
           type: "object",
           additionalProperties: false,
           properties: {
-            country: { type: "string", minLength: 1, description: "Country name or two-letter code." }
+            country: { type: "string", minLength: 1, description: "Country name, local name or ISO code." }
           },
           required: ["country"]
         },
@@ -188,9 +186,9 @@
           type: "object",
           additionalProperties: false,
           properties: {
-            query: { type: "string", description: "Country, alias or ISO code fragment." },
+            query: { type: "string", description: "Country name, alias or ISO code." },
             status: { type: "string", enum: ["all", "available", "excluded", "other"], description: "Excluded covers the UK, Switzerland and EEA. Other means no separate Duet billing entry.", default: "all" },
-            limit: { type: "integer", minimum: 1, maximum: 50, description: "Result limit.", default: 10 }
+            limit: { type: "integer", minimum: 1, maximum: 50, default: 10 }
           }
         },
         annotations: ANN,
@@ -268,7 +266,7 @@
           type: "object",
           additionalProperties: false,
           properties: {
-            section: { type: "string", enum: ["overview", "availability", "pricing", "sources"], description: "Quick-reference section to return.", default: "overview" }
+            section: { type: "string", enum: ["overview", "availability", "pricing", "sources"], default: "overview" }
           }
         },
         annotations: ANN,
@@ -312,7 +310,7 @@
     });
   }
 
-  function setCountryIndex(countries, checked) {
+  function setCountryIndex(countries, checked, names) {
     countries.sort(function (a, b) { return a.name.localeCompare(b.name, "en"); });
     var aliases = {
       "uk": "GB", "u k": "GB", "britain": "GB", "great britain": "GB", "england": "GB", "scotland": "GB", "wales": "GB",
@@ -328,13 +326,17 @@
     };
 
     function normalize(s) {
-      return (s || "").toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+      return String(s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f\u064b-\u065f]/g, "").replace(/&/g, " and ").replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
     }
+
+    for (var code in names) for (var name of names[code]) aliases[normalize(name)] = code;
 
     function matchCountries(query) {
       var q = normalize(query);
       if (!q) return [];
       var aliasCode = aliases[q];
+      var prefix = new Set();
+      for (var a in aliases) if (a.startsWith(q)) prefix.add(aliases[a]);
       var out = [];
       countries.forEach(function (c) {
         var n = normalize(c.name);
@@ -344,6 +346,7 @@
         else if (code === q) score = 95;
         else if (n === q) score = 90;
         else if (n.indexOf(q) === 0) score = 80;
+        else if (prefix.has(c.code)) score = 70;
         else if (n.indexOf(q) > -1) score = 60;
         else if (code.indexOf(q) === 0) score = 40;
         if (score >= 0) out.push({ c: c, score: score });
@@ -371,7 +374,7 @@
       resolveCountry: function (query) {
         var q = normalize(query);
         if (!q) return;
-        return byCode(aliases[q] || q.toUpperCase()) || countries.find(function (c) { return normalize(c.name) === q; });
+        return byCode(aliases[q] || (/^[a-z]{2}$/.test(q) && q.toUpperCase())) || countries.find(function (c) { return normalize(c.name) === q; });
       },
       byCode: byCode,
       normalize: normalize,
@@ -382,6 +385,6 @@
     });
   }
 
-  if (window.DUET_COUNTRIES) setCountryIndex(pageCountries(window.DUET_COUNTRIES));
+  if (window.DUET_COUNTRIES) setCountryIndex(pageCountries(window.DUET_COUNTRIES), null, window.DUET_COUNTRIES.search_names);
   registerWebMcpTools();
 })();

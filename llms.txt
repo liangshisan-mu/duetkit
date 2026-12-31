@@ -4,7 +4,7 @@
 
 > Agent quick-reference (tools, key facts, citation rules): https://duetkit.is-an.ai/agent.md
 > Sitemap: https://duetkit.is-an.ai/sitemap.xml · Site language: English · No login, all tools run in the browser.
-> Machine-readable data: https://duetkit.is-an.ai/api/countries.json (249 locations with Duet billing, Claude regional policy entries, personal wallets and guide links) · https://duetkit.is-an.ai/api/pricing.json (plan prices, checked Dec 31, 2026) · https://duetkit.is-an.ai/openapi.json (OpenAPI 3.1 contract)
+> Machine-readable data: https://duetkit.is-an.ai/api/countries.json (249 locations with Duet billing, Claude regional policy entries, personal wallets, guide links and an optional search_names map of local spellings by code) · https://duetkit.is-an.ai/api/pricing.json (plan prices, checked Dec 31, 2026) · https://duetkit.is-an.ai/openapi.json (OpenAPI 3.1 contract)
 > [WebMCP country lookup](https://duetkit.is-an.ai/developers.html): for matched locations, `available` is true if listed, false for explicit exclusions and null for unlisted billing locations. Confirm unlisted locations with Anthropic.
 > Agent discovery: https://duetkit.is-an.ai/.well-known/ai-catalog.json (AI Catalog / ARD manifest) · https://duetkit.is-an.ai/.well-known/agent-skills/index.json (Agent Skills) · every content page has a Markdown twin by replacing .html with .md (for example https://duetkit.is-an.ai/index.md)
 

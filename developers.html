@@ -331,7 +331,7 @@ console.log(uk.status, uk.note);</code></pre>
     <div class="grid grid-2">
       <div class="card">
         <h3><code>check_duet_country_availability</code></h3>
-        <p>Pass a country name or two-letter code. Read <code>status</code> first. The <code>available</code> field is <code>true</code> for listed billing countries, <code>false</code> for explicit exclusions and <code>null</code> for <code>other</code>. A missing entry needs confirmation.</p>
+        <p>Match the two-letter code or full name. The optional <code>search_names</code> map groups extra spellings by code, so <bdi>ไทย</bdi> and Thailand both lead to <code>TH</code>. If a name is ambiguous, ask for the code. Read <code>status</code> first. The <code>available</code> field is <code>true</code> for listed billing countries, <code>false</code> for explicit exclusions and <code>null</code> for <code>other</code>. A missing entry needs confirmation.</p>
         <p>For example, <a href="countries.html#country=PR">Puerto Rico</a> is covered by the general Claude policy but has no separate Duet billing entry. Use <code>check_url</code> to open the matching result. If <code>found</code> is false, ask for a precise country or code.</p>
         <h3><code>search_duet_countries</code></h3>
         <p>Searches the 249-country dataset with an optional status filter and result limit.</p>
@@ -417,7 +417,7 @@ console.log(uk.status, uk.note);</code></pre>
   </div>
 </footer>
 
-<script src="_v/a67419ef/assets/main.js?v=a67419ef"></script>
+<script src="_v/9785e59a/assets/main.js?v=9785e59a"></script>
 <script>
 (function () {
   var button = document.getElementById("skill-copy");

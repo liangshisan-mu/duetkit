@@ -80,7 +80,7 @@ When `found` is true, use `status`. The WebMCP field `available` means listed fo
 ## Machine-readable endpoints
 
 - https://duetkit.is-an.ai/downloads/claude-duet-countries.csv — offline list with ISO codes, billing status, region policy entries, personal wallets, notes, check date, lookup and sources. Use /countries.html#country=MY&plan=team to prefill a lookup. The plan is optional.
-- https://duetkit.is-an.ai/api/countries.json — 249 countries: `{ code, name, status: available|excluded|other, note, page, claude_region, personal_wallets }` plus summary counts and sources. Read `status` for billing only. A missing individual region entry does not settle coverage for a territory.
+- https://duetkit.is-an.ai/api/countries.json — 249 countries: `{ code, name, status: available|excluded|other, note, page, claude_region, personal_wallets }` plus summary counts and sources. The optional `search_names` map lists additional spellings by code (ไทย → TH). Ask for a code if the name is ambiguous. Read `status` for billing only. A missing individual region entry does not settle coverage for a territory.
 - https://duetkit.is-an.ai/api/pricing.json — individual and Team plan prices in USD, annual options, seat limits, checked date
 - https://duetkit.is-an.ai/openapi.json — OpenAPI 3.1 contract for both JSON endpoints (no authentication)
 - https://duetkit.is-an.ai/developers.html — developer portal and quickstart (Markdown twin: /developers.md)

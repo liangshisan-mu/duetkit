@@ -214,7 +214,7 @@
     <div>
       <div class="eyebrow">Free Claude Duet tools</div>
       <h1>Can you use Claude Duet on your plan?</h1>
-      <p class="lead">Check the country on your Claude bill and the plan you use. See whether you already have access, need an owner to enable it or should wait before paying.</p>
+      <p class="lead">Check the country on your Claude bill and see if your plan includes Duet. Seeing two prices for Pro? <a href="pricing.html#checkout" data-dk-event="checkout_open" data-source="home_intro">Compare web and app prices in your currency</a>.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="#quick-check">Check your country</a>
         <a class="btn btn-secondary" href="pricing.html">Compare plan costs →</a>
@@ -229,10 +229,10 @@
     <aside class="hero-panel" id="quick-check" aria-labelledby="quick-title">
       <div class="pill pill-blue pill-dot" style="margin-bottom:10px;">Instant country check</div>
       <h2 id="quick-title">Check your access</h2>
-      <p class="small muted" style="margin-bottom:10px;">Enter the billing country from your invoice. Choose the plan you have or want to compare.</p>
+      <p class="small muted" style="margin-bottom:10px;">Enter a country name like Thailand or ไทย, or its two-letter code. Then choose your plan.</p>
       <div class="quick-search">
         <label class="sr-only" for="hero-country" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Billing country</label>
-        <input id="hero-country" type="search" autocomplete="off" placeholder="Billing country or code, e.g. US">
+        <input id="hero-country" type="search" dir="auto" autocomplete="off" placeholder="Billing country or code, e.g. US">
       </div>
       <div class="chips" aria-label="Quick picks">
         <button class="chip" type="button" data-country="US">United States</button>
@@ -559,8 +559,8 @@
   </div>
 </footer>
 
-<script src="_v/77c17c2a/assets/countries.js?v=77c17c2a"></script>
-<script src="_v/a67419ef/assets/main.js?v=a67419ef"></script>
+<script src="_v/4220c73e/assets/countries.js?v=4220c73e"></script>
+<script src="_v/9785e59a/assets/main.js?v=9785e59a"></script>
 <script data-billing-check>
 // Shared by the home page and the country directory. Inlined by enhance-site.
 (function () {
@@ -667,7 +667,7 @@
       var title = !q ? "Which country is on your bill?" : options.length ? "Select a billing country" : "No match found";
       result.append(element("div", "qr-title", title));
       if (!options.length) {
-        result.append(element("div", "qr-note", q ? "Try an English country name or a two-letter code." : "Check your Claude invoice or ask your workspace owner."));
+        result.append(element("div", "qr-note", q ? "Try the full name in English, a local spelling or a two-letter code." : "Check your Claude invoice or ask your workspace owner."));
         return;
       }
       var list = element("div", "chips candidates", "");
@@ -701,7 +701,7 @@
     } else if (tier === "free") {
       state = "free";
       heading = "Free doesn’t include Duet";
-      detail = c.name + " is supported. For one person, Pro starts at $20 monthly or $200 paid annually, before tax.";
+      detail = c.name + " is supported. US Pro pricing is $20 per month or $200 up front per year before tax. Your checkout price can differ.";
       url = "pricing.html#calculator";
       label = "Compare individual costs";
     } else if (tier === "enterprise") {
@@ -738,6 +738,12 @@
       optionsLink.dataset.source = source;
       result.append(optionsLink);
     }
+    if (c.status === "available" && c.code !== "UA" && (tier === "free" || tier === "pro")) {
+      var quotes = link("pricing.html#checkout","Compare web and app prices →");
+      quotes.dataset.dkEvent = "checkout_open";
+      quotes.dataset.source = source;
+      result.append(quotes);
+    }
     if (team && state === "available") {
       var compare = link("team-budget.html#seats=2,0","Compare two Team seats with two Pro accounts →");
       compare.dataset.dkEvent = "budget_open";
@@ -753,11 +759,14 @@
       K.track("eligibility_result",{country_code:c.code,plan:tier,result:state,source:source});
     }
   }
-  input.addEventListener("input",function () {
+  function queueCheck(event) {
     clearTimeout(timer);
     result.hidden = true;
-    timer = setTimeout(render,400);
-  });
+    if (!event.isComposing && event.type !== "compositionstart") timer = setTimeout(render,400);
+  }
+  input.addEventListener("compositionstart",queueCheck);
+  input.addEventListener("compositionend",queueCheck);
+  input.addEventListener("input",queueCheck);
   [plan,org].forEach(function (el) { el.addEventListener("change",function () { clearTimeout(timer); render(); }); });
   document.querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click",function () { choose(b.dataset.country); });

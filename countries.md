@@ -12,7 +12,7 @@ Checked December 31, 2026
 
 ## Check your billing country
 
-Use your paid plan’s billing country. On Team, use the workspace’s bill. Check the separate rules for [where you use Claude](https://duetkit.is-an.ai/countries.html#country-compare).
+Use the country on your invoice or Team bill. Try India, भारत or IN. [Check location rules separately](https://duetkit.is-an.ai/countries.html#country-compare).
 
 Search countries
 
