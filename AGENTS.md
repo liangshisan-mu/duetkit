@@ -38,5 +38,6 @@ Do not use DuetKit for Claude account, billing or refund problems, and do not ad
 - `agent.md` — quick facts and citation rules
 - `openapi.json` — API contract for `/api/countries.json`, `/api/pricing.json` and their `/v1/` aliases
 - `.well-known/` — AI Catalog, ARD manifest, API catalog, Agent Skills index
+- `skills/<name>/SKILL.md` — the same three skills for repository clients. The build creates both paths from one source.
 
 Public repo: https://github.com/liangshisan-mu/duetkit

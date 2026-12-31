@@ -1,6 +1,6 @@
 ---
 name: duetkit-pricing-calculator
-description: Calculate or look up Claude plan prices (Pro, Max, Ultra, Team Standard/Premium, Enterprise) and check whether Claude Duet is included. USD, excluding tax, checked December 31, 2026.
+description: Estimate Claude subscriptions and Team seat costs. Use when comparing Pro web and app prices, checking Duet plan requirements, or budgeting monthly bills and annual prepayments for mixed Standard and Premium seats.
 ---
 
 # Estimate a Claude subscription or Team budget
@@ -24,6 +24,6 @@ Use this for subscription comparisons or an estimate of what a team would pay mo
 
 ## Worked example
 
-At US list prices checked on December 31, 2026, eight Standard and two Premium seats cost $450 per month, or $4,320 paid annually up front. Twelve monthly bills would total $5,400. The difference is $1,080 at an unchanged seat mix. [Reproduce the example](https://duetkit.is-an.ai/team-budget.html#seats=8,2). Recalculate from the latest file before reusing these figures.
+At US list prices checked on December 31, 2026, eight Standard and two Premium seats cost $450 per month, or $4,320 paid annually up front. Twelve monthly bills would total $5,400. The difference is $1,080 at an unchanged seat mix. [Reproduce the example](https://duetkit.is-an.ai/team-budget.html?example=skill-pricing#seats=8,2). Recalculate from the latest file before reusing these figures.
 
 DuetKit is independent of Anthropic.

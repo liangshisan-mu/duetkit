@@ -85,6 +85,7 @@ Allow: /
 # OpenAPI:      https://duetkit.is-an.ai/openapi.json
 # AI Catalog:   https://duetkit.is-an.ai/.well-known/ai-catalog.json
 # Agent Skills: https://duetkit.is-an.ai/.well-known/agent-skills/index.json
+# Same three skills in the repository: https://github.com/liangshisan-mu/duetkit/tree/main/skills
 # data:         https://duetkit.is-an.ai/api/countries.json · /api/pricing.json
 # country CSV:  https://duetkit.is-an.ai/downloads/claude-duet-countries.csv
 # statistics:   https://duetkit.is-an.ai/claude-duet-statistics.html

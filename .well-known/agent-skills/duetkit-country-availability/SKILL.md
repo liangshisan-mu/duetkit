@@ -1,6 +1,6 @@
 ---
 name: duetkit-country-availability
-description: Check whether Claude Duet is available in a specific country or region using DuetKit's 249-country dataset (153 available, 32 not yet available, 64 not listed; checked December 31, 2026).
+description: Check a Claude Duet billing country and plan. Use when Duet is missing, a Team workspace has a different billing address, or someone needs to compare regional access and shopping wallets.
 ---
 
 # Check a Claude Duet billing country
@@ -26,6 +26,6 @@ For in-app shopping on Pro, Max or Ultra, read `personal_wallets` and verify [Li
 
 ## Example
 
-A Team customer billed in Malaysia with unknown admin settings has a supported billing country. Ask the owner to check whether Duet is enabled before recommending any purchase. [Inspect that example](https://duetkit.is-an.ai/countries.html#country=MY&plan=team).
+A Team customer billed in Malaysia with unknown admin settings has a supported billing country. Ask the owner to check whether Duet is enabled before recommending any purchase. [Inspect that example](https://duetkit.is-an.ai/countries.html?example=skill-country#country=MY&plan=team).
 
 DuetKit is independent of Anthropic. The official guide takes precedence if the two sources disagree.

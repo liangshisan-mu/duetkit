@@ -4,23 +4,23 @@
     {
       "name": "duetkit-claude-duet-guide",
       "type": "skill-md",
-      "description": "Answer questions about what Claude Duet is, how to set it up, its usage limits, safety model, supported platforms and how it compares with OpenAI Dots, Meta Muse and Grok Bot.",
+      "description": "Find Claude Duet setup steps, device requirements, safety controls and weekly limits. Use when Duet is missing on mobile, an owner needs to check access, or someone wants to estimate usage until reset.",
       "url": "/.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md",
-      "digest": "sha256:4c154850a7a5ab94883db628fd91fc1e83c1ee9b3778d106ce3a846a10e93652"
+      "digest": "sha256:b6aae938c7aba0432c4745e9654ec036addeae2bc9037bf9e857a330581c3140"
     },
     {
       "name": "duetkit-country-availability",
       "type": "skill-md",
-      "description": "Check whether Claude Duet is available in a specific country or region using DuetKit's 249-country dataset (153 available, 32 not yet available, 64 not listed; checked December 31, 2026).",
+      "description": "Check a Claude Duet billing country and plan. Use when Duet is missing, a Team workspace has a different billing address, or someone needs to compare regional access and shopping wallets.",
       "url": "/.well-known/agent-skills/duetkit-country-availability/SKILL.md",
-      "digest": "sha256:0e5997256d36ae9a344819150c90aee12c6220452f0fe00b264b3202b3ab0b1b"
+      "digest": "sha256:19106f8f6d795db5ae4ca8b2a3638b784a6dcbac78dca1eb4255f509d59e718b"
     },
     {
       "name": "duetkit-pricing-calculator",
       "type": "skill-md",
-      "description": "Calculate or look up Claude plan prices (Pro, Max, Ultra, Team Standard/Premium, Enterprise) and check whether Claude Duet is included. USD, excluding tax, checked December 31, 2026.",
+      "description": "Estimate Claude subscriptions and Team seat costs. Use when comparing Pro web and app prices, checking Duet plan requirements, or budgeting monthly bills and annual prepayments for mixed Standard and Premium seats.",
       "url": "/.well-known/agent-skills/duetkit-pricing-calculator/SKILL.md",
-      "digest": "sha256:f71225633ffba0681b0c8b1f01415ac54493219b852a537e3b4b50dfe1d7ffe9"
+      "digest": "sha256:48f791b7d6b2f6b2c871cca54bb7e51b6f52157b0a9c4116aa765f6263e78205"
     }
   ]
 }

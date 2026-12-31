@@ -26,11 +26,11 @@ The checks and cost calculations run in your browser. No sign-up, no email wall,
 
 ## Preview three Agent Skills
 
-[Read the skills and check the examples](https://duetkit.is-an.ai/developers.html?utm_source=github&utm_medium=referral&utm_campaign=readme#skills). Each skill is a Markdown file with public sources and steps for a specific question.
+[Read the skills and check the examples](https://duetkit.is-an.ai/developers.html?utm_source=github&utm_medium=referral&utm_campaign=readme#skills). Each folder under `skills/` contains a single Markdown file with public sources and steps for a specific question. The [website discovery index](https://duetkit.is-an.ai/.well-known/agent-skills/index.json) provides the same three files.
 
-- [Billing country](.well-known/agent-skills/duetkit-country-availability/SKILL.md) — “Our Team plan is billed in Malaysia. What should I confirm with the owner?”
-- [Pricing](.well-known/agent-skills/duetkit-pricing-calculator/SKILL.md) — “What is the annual prepayment for eight Standard and two Premium seats?” [Check the $4,320 example](https://duetkit.is-an.ai/team-budget.html?utm_source=github&utm_medium=referral&utm_campaign=readme#seats=8,2).
-- [Setup and usage](.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md) — “Will my weekly allowance last until reset?”
+- [Billing country](skills/duetkit-country-availability/SKILL.md) — “Our Team plan is billed in Malaysia. What should I confirm with the owner?”
+- [Pricing](skills/duetkit-pricing-calculator/SKILL.md) — “What is the annual prepayment for eight Standard and two Premium seats?” [Check the $4,320 example](https://duetkit.is-an.ai/team-budget.html?utm_source=github&utm_medium=referral&utm_campaign=readme#seats=8,2).
+- [Setup and usage](skills/duetkit-claude-duet-guide/SKILL.md) — “Will my weekly allowance last until reset?”
 
 With Node.js and npm, list all three before selecting one. npm may download the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md). The list command does not install skills.
 
