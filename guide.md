@@ -15,7 +15,7 @@ Based on Anthropic's official help center and December 10 launch notes
 
 Two things must both be true: you have a **paid Claude plan** (Pro, Max, Ultra or Team — never Free), and your plan is **billed in one of the 153 supported countries**. The UK, Switzerland and the EEA are not supported yet.
 
-If you're on a Team plan, an owner also has to switch Duet on (or wait for December 17). Enterprise customers need private beta access via Anthropic.
+Most eligible Team workspaces have Duet on by default. Ask the owner to check the [workspace setting](https://duetkit.is-an.ai/team.html#owner-check) if it is missing. Enterprise access is in private beta.
 
 [Check your country](https://duetkit.is-an.ai/countries.html)
 [See what each plan costs](https://duetkit.is-an.ai/pricing.html)
@@ -32,9 +32,9 @@ Claude Duet is a standalone app. Sign in with the same Claude account that holds
 
 - **Web:** go to `claude.ai/duet` in any desktop browser, including Windows.
 
-- **iPhone / iPad:** App Store, requires iOS 26 or iPadOS 26 or later.
+- **iPhone / iPad:** [Claude Duet by Anthropic](https://duetkit.is-an.ai/download.html#official-apps) requires iOS 26 or iPadOS 26 or later.
 
-- **Android:** Google Play.
+- **Android:** find the [Google Play listing](https://duetkit.is-an.ai/download.html#official-apps) from Anthropic PBC. For a missing app, [check the phone and store](https://duetkit.is-an.ai/app.html#mobile-check).
 
 - **Mac app:** requires a Mac with **Apple silicon** (M1 or later) and **macOS 26.5 or newer**. Older or Intel Macs use the web version. Sign in with Google, email or SSO — Sign in with Apple isn't supported in the Mac app, and plans are purchased on the web, not in the app.
 
@@ -72,7 +72,7 @@ Anthropic switched Claude Duet on for eligible Team organizations by default on 
 
 - Go to **Organization settings** and select **Products**.
 
-- Find **Claude Duet** and choose **Enable now** or **Keep disabled**.
+- Open **Claude Duet**. Switch **Enable for your organization** on or off.
 
 - Decide whether Duet may access members' own chats, projects, Claude Code sessions and Cowork tasks.
 
@@ -142,7 +142,7 @@ Troubleshooting
 
 | Problem | Try this |
 | --- | --- |
-| Duet doesn't appear after signing in | Confirm you're on a paid plan billed in a supported country (not Free). Team members should ask an owner to enable it under Organization settings → Products. Update the app, or open claude.ai/duet on the web. |
+| Duet doesn't appear after signing in | Confirm you're on a paid plan billed in a supported country (not Free). Ask a Team owner to check Products → Claude Duet. If only your phone is blocked, check the [mobile policy](https://duetkit.is-an.ai/team.html#mobile-policy). |
 | The morning brief or check-ins stopped | You may have hit your weekly limit. They resume when it resets. Routines keep running only if usage credits are on. You can turn proactive work off or on in Duet settings. |
 | Mac app won't install or sign in | It needs Apple silicon and macOS 26.5+. Use the web on Intel or older Macs. Sign in with Google, email or SSO — if your account uses Sign in with Apple, use the email shown in Claude account settings. |
 | A website isn't in the connector list | Ask Duet to use its cloud browser for that site. You may need to take over to complete login or checkout. |

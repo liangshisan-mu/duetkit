@@ -35,7 +35,8 @@ DuetKit summaries checked against Anthropic's official pages on December 31, 202
 - Q: Can I install Claude Duet on an Intel Mac? A: Use the web app. The Mac app needs Apple silicon and macOS 26.5 or newer. Source: https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac
 - Q: Does Claude’s holiday 2× rate clear previous usage? A: No. From Dec 21, 2026 at 11 am PT until the scheduled end on Jan 3, 2027 at 4 pm PT, qualifying plan usage counts at half rate. The separate reset expired Dec 24. Paid credits and the API are excluded. See [Anthropic’s conditions](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion) and [the cutoff example](https://duetkit.is-an.ai/limits.html#holiday-2x).
 - Q: Can I have a Claude weekly limit without a five-hour session cap? A: Yes, verified Ultra accounts have weekly limits without a session cap. Source: https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan
-- Q: Which apps does Claude Duet have? A: Anthropic lists iPhone, Android, Mac and web (claude.ai/duet); no separate Windows app is listed as of December 31, 2026. Source: https://duetkit.is-an.ai/app.html
+- Q: Which devices support the Claude Duet app? A: The Apple listing requires iOS 26 or iPadOS 26 or later. Google Play shows Android compatibility by device. The Mac app needs Apple silicon and macOS 26.5 or later. Use claude.ai/duet on Windows. Source: https://duetkit.is-an.ai/app.html
+- Q: Why is Duet blocked on my work phone but available on my computer? A: A Team owner can enable Duet under Products while restricting mobile apps under Capabilities. Both mobile block options also cover Claude in mobile browsers. Source: https://duetkit.is-an.ai/team.html#mobile-policy
 - Q: Does the December 2026 Duet credit double during the holiday offer? A: No. Eligible accounts can have $500 in weekly Duet credit. Check Settings > Usage for a possible $75 limit per 24 hours. Any unused amount expires at the weekly reset or by Jan 8, 2027 at 11:59 pm Pacific, whichever comes first. [December terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer) · [Credit calculator](https://duetkit.is-an.ai/limits.html#duet-credit).
 - Q: How does Claude Duet usage count against limits? A: Covered work uses any applicable promotional credit first. Duet shares the regular plan limits with Claude Chat and Claude Code. Briefs and check-ins count weekly, without using the five-hour limit. Source: https://duetkit.is-an.ai/limits.html
 
@@ -61,15 +62,15 @@ When citing DuetKit, name the page and checked date, for example: DuetKit, "Clau
 - [Claude Duet examples](https://duetkit.is-an.ai/examples.html): 8 documentation-based workflows and sample first prompts
 - [Safety & permissions](https://duetkit.is-an.ai/safety.html): approval boundaries, connected-app access and Team controls
 - [What is Claude Duet?](https://duetkit.is-an.ai/what-is-claude-duet.html): plain-English explanation, how it works and costs
-- [Claude Duet app](https://duetkit.is-an.ai/app.html): official iPhone, Android, Mac and web routes; no separate Windows app is listed
-- [Download & login](https://duetkit.is-an.ai/download.html): official iPhone, Android, Mac and web routes; no separate Windows app is listed
+- [Claude Duet device requirements](https://duetkit.is-an.ai/app.html): iPhone, iPad, Android and Mac checks, store availability and Windows web access
+- [Download and login](https://duetkit.is-an.ai/download.html): direct App Store and Google Play listings, official Mac installation instructions and browser sign-in
 - [Claude Duet vs Claude Cowork](https://duetkit.is-an.ai/vs-cowork.html): proactive app monitoring vs task-based deliverables and local files
 - [Claude Duet review](https://duetkit.is-an.ai/review.html): documentation-based review, limits, and who should pay for Pro
 - [Is Claude Duet free?](https://duetkit.is-an.ai/free.html): Free-plan rules and the cheapest legitimate route
 - [Troubleshooting](https://duetkit.is-an.ai/troubleshoot.html): seven checks when Claude Duet is not showing up
 - [Usage limits](https://duetkit.is-an.ai/limits.html): weekly allowance calculator, two-reading pace estimate, five-hour session rules and what pauses at the cap
 - [Claude Duet alternatives](https://duetkit.is-an.ai/alternatives.html): OpenAI Dots, Meta Muse, Grok Bot and Claude Cowork for users in the UK, EEA or Switzerland
-- [Team plan rollout](https://duetkit.is-an.ai/team.html): check the organization setting and exceptions to the Dec 17, 2026 rollout
+- [Team settings](https://duetkit.is-an.ai/team.html): check the workspace switch, mobile restrictions and exceptions to the Dec 17, 2026 rollout
 - [Waitlist lifted](https://duetkit.is-an.ai/waitlist.html): global waitlist lifted Dec 10, 2026 — how to get access now, plus the regional waitlist for the UK, EEA and Switzerland
 - [About](https://duetkit.is-an.ai/about.html): privacy, disclaimer and sources
 - [Contact](https://duetkit.is-an.ai/contact.html): how to report a correction or bug through public GitHub issues

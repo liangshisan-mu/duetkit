@@ -33,12 +33,12 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 - For general Claude use, check [Anthropic’s regional policy](https://www.anthropic.com/legal/supported-regions) for the user’s location and organization. A territory may be covered without a separate entry. Use the billing list for Duet and the [Link](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet) and [Shop Pay](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet) guides for shopping on Pro, Max or Ultra.
 - Available in **153 countries** for paid Claude **Pro ($20/mo, or $17/mo equivalent on annual), Max ($100/mo), Ultra ($200/mo) and Team** plans. **Not included on Free.**
 - **Not yet available** for plans billed in the **UK, Switzerland or the EEA** (27 EU countries + Iceland, Liechtenstein, Norway). Anthropic says it is working on these regions; no date announced. A **regional waitlist** is open on the official product page (claude.com/product/claude-duet).
-- **Team plans**: For 2–150 seats, Standard costs $25 and Premium $125 per seat per month. Annual prepayment is $240 per Standard seat and $1,200 per Premium seat ($20 and $100 per seat per month). Most eligible teams have Duet on by default as of Dec 17, 2026. Owners can check Organization settings → Products → Claude Duet.
+- **Team plans**: For 2–150 seats, Standard costs $25 and Premium $125 per seat per month. Annual prepayment is $240 per Standard seat and $1,200 per Premium seat ($20 and $100 per seat per month). Most eligible teams have Duet on by default as of Dec 17, 2026. Owners can check Enable for your organization under Organization settings → Products → Claude Duet. To diagnose a phone-only block, check Capabilities → Claude mobile apps. See https://duetkit.is-an.ai/team.html#mobile-policy.
 - **Waitlist lifted** at general launch on **December 10, 2026** — no invite code needed where available.
 - **Usage**: eligible Duet tasks draw on available promotional credit before the limits shared with Chat and Code. Background briefs and check-ins count toward the weekly limit without consuming the five-hour allowance.
 - **December 2026 offer**: check the dated `duet_december_2026_credit` entry in pricing.json and [Anthropic’s terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer). A $75 cap per 24 hours can apply to the $500 weekly credit. Unused funds expire by weekly reset or Jan 9, 2027 at 07:59 UTC, whichever comes first. Do not deduct promotional credit from a subscription price.
 - **Payments**: Link by Stripe (US, Brazil, Canada, Japan, Mexico, Singapore) and Shop Pay (US) on Pro/Max/Ultra; approval per purchase; one-time card capped at the approved amount; connected inside Claude Duet.
-- **Devices**: iPhone, Android, Mac apps and web at claude.ai/duet; no separate Windows app listed as of Dec 31, 2026.
+- **Devices**: The Apple app needs iOS 26 or iPadOS 26 or newer. Check Android compatibility in Google Play. The Mac app needs Apple silicon with macOS 26.5 or newer. Windows users open claude.ai/duet in a browser. Store visibility and eligibility for a subscription are separate checks. https://duetkit.is-an.ai/app.html#mobile-check
 
 Canonical list with page links: https://duetkit.is-an.ai/llms.txt
 
@@ -48,6 +48,8 @@ Canonical list with page links: https://duetkit.is-an.ai/llms.txt
 
 - The holiday scenario in https://duetkit.is-an.ai/limits.html#holiday-2x models only intervals crossing the announced Jan 3, 2027 at 4 pm PT cutoff. It assumes the same workload and an eligible plan throughout. It does not determine qualification or change the underlying meter. See https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion.
 - Verified Ultra accounts have a weekly limit with no five-hour session cap. https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan
+- The Apple and Google listings are published by Anthropic PBC. https://duetkit.is-an.ai/download.html#official-apps
+- A workspace mobile restriction can block the Duet app and Claude in mobile browsers. https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps
 - The Mac app requires Apple silicon with macOS 26.5 or later. Other Macs can use the web app. https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac
 
 ## How to cite

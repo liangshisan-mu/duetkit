@@ -181,13 +181,13 @@
   "citation": [
     "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "https://claude.com/pricing",
-    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    "https://www.anthropic.com/legal/supported-regions",
+    "https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps"
   ],
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
-      ".lead",
-      ".callout p"
+      ".lead"
     ]
   }
 }
@@ -270,15 +270,15 @@
 
       <div class="gstep">
         <h3>Are you opening it in the right place, with the right account?</h3>
-        <p>Claude Duet lives at <strong>claude.ai/duet</strong> in a browser, and in the Claude desktop and mobile apps. There is <strong>no separate "Claude Duet login"</strong> and no invite code — sign in with the Claude account that holds the paid plan (Google, email or SSO, not a standalone Apple sign-in).</p>
+        <p>Open <a href="https://claude.ai/duet" target="_blank" rel="noopener">claude.ai/duet</a> on your computer or use the <a href="download.html#official-apps">dedicated Duet app</a>. Sign into the account and workspace that hold your plan. You can check the email against your existing receipt. No invite code is needed.</p>
         <p class="small muted">If you have several Claude accounts or Team workspaces, confirm the paid one is the active account. Trying the web version at claude.ai/duet is the quickest way to check whether the problem is account-wide or app-specific.</p>
       </div>
 
       <div class="gstep">
         <h3>On a Team plan? Check whether an owner enabled Duet.</h3>
-        <p>For Team workspaces, an <strong>owner</strong> controls availability under <strong>Organization settings → Products → Claude Duet</strong>. Owners can choose <em>Enable now</em> or <em>Keep disabled</em>.</p>
+        <p>For Team workspaces, an <strong>owner</strong> controls availability under <strong>Organization settings → Products → Claude Duet</strong>. Look for the switch called <strong>Enable for your organization</strong>.</p>
         <p>Claude Duet switched on by default for Team plans on <strong>December 17, 2026</strong>, unless an owner opted out. Some organizations were not switched on automatically — including those that turned off network egress or turned on trusted devices. Owners can still change the setting.</p>
-        <p class="small muted">Ask your workspace owner to check the Products setting. Owners can also decide whether Duet may access members' chats, projects, Claude Code sessions and Cowork tasks.</p>
+        <p class="small muted">If Duet opens on a computer but the same work account is blocked on a phone, ask the owner to check <a href="team.html#mobile-policy">Capabilities → Claude mobile apps</a>. The <a href="https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps" target="_blank" rel="noopener">mobile policy</a> also covers Claude in mobile browsers.</p>
       </div>
 
       <div class="gstep">
@@ -332,9 +332,19 @@
             <td>Plan type + <a href="countries.html">billing-country list</a></td>
           </tr>
           <tr>
-            <td>Colleagues on the same Team plan have Duet; you don't</td>
-            <td>Team admin setting or wrong workspace</td>
-            <td>Ask an owner to check <strong>Products → Claude Duet</strong></td>
+            <td>The store link opens the store home page or says the app is unavailable</td>
+              <td>Store listing or device compatibility</td>
+              <td><a href="app.html#mobile-check">Check the store and OS</a> before paying again</td>
+            </tr>
+            <tr>
+              <td>Duet works in my work account on a computer and is blocked on my phone</td>
+              <td>Separate mobile access policy</td>
+              <td>Ask the owner to review <a href="team.html#mobile-policy">Claude mobile apps</a></td>
+            </tr>
+            <tr>
+              <td>Colleagues on the same Team plan have Duet but I cannot find it</td>
+            <td>Account or workspace mismatch</td>
+            <td>Compare the active workspace with a colleague’s, then check the plan with an owner</td>
           </tr>
           <tr>
             <td>Duet worked earlier, now briefs or check-ins stopped</td>

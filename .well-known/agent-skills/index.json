@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Answer questions about what Claude Duet is, how to set it up, its usage limits, safety model, supported platforms and how it compares with OpenAI Dots, Meta Muse and Grok Bot.",
       "url": "/.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md",
-      "digest": "sha256:97271527c067738e2d8437013be274c5c35560d1322f9c4a6eaeaaf4ca4bc546"
+      "digest": "sha256:4c154850a7a5ab94883db628fd91fc1e83c1ee9b3778d106ce3a846a10e93652"
     },
     {
       "name": "duetkit-country-availability",
@@ -20,7 +20,7 @@
       "type": "skill-md",
       "description": "Calculate or look up Claude plan prices (Pro, Max, Ultra, Team Standard/Premium, Enterprise) and check whether Claude Duet is included. USD, excluding tax, checked December 31, 2026.",
       "url": "/.well-known/agent-skills/duetkit-pricing-calculator/SKILL.md",
-      "digest": "sha256:0cc6c5c356ced85ceb4d2c620baef1eda55d60a436bbaff22a7b42820b9fe5a1"
+      "digest": "sha256:f71225633ffba0681b0c8b1f01415ac54493219b852a537e3b4b50dfe1d7ffe9"
     }
   ]
 }

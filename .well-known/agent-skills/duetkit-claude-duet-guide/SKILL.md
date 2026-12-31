@@ -16,7 +16,10 @@ Use this skill for general questions about Claude Duet: what it is, setup, platf
    - Weekly limits and reset forecast: https://duetkit.is-an.ai/limits.html#weekly-pace
    - December 2026 Duet credit: https://duetkit.is-an.ai/limits.html#duet-credit. Check the official end date and whether the account shows a 24-hour cap. Never convert the plan percentage into dollars.
    - Holiday allowance end date and eligibility notes: https://duetkit.is-an.ai/limits.html#holiday-2x
-   - Mac requirements and supported platforms: https://duetkit.is-an.ai/app.html#mac-check
+   - App Store and Google Play listings by Anthropic PBC: https://duetkit.is-an.ai/download.html#official-apps
+   - Device and store checks: https://duetkit.is-an.ai/app.html#mobile-check. Check iOS or iPadOS 26 or later, or the device compatibility information in Google Play. A billing country match cannot guarantee an app listing.
+   - Team access: https://duetkit.is-an.ai/team.html#owner-check. Check Products > Claude Duet for the workspace. If the same work account is only blocked on phones, check Capabilities > Claude mobile apps with the owner. Mobile restrictions also apply to Claude in mobile browsers.
+   - Mac requirements: https://duetkit.is-an.ai/app.html#mac-check
    - Regional alternatives: https://duetkit.is-an.ai/alternatives.html#regions
    - Safety and permissions: https://duetkit.is-an.ai/safety.html
    - Comparison: https://duetkit.is-an.ai/compare.html

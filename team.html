@@ -15,8 +15,8 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Claude Duet on Team Plans: On by Default Since Dec 17</title>
-<meta name="description" content="Claude Duet is now on by default for eligible Claude Team plans (since December 17, 2026). How owners turn it off, who was exempt, and what to check.">
+<title>Claude Duet Team Settings and Mobile Access</title>
+<meta name="description" content="Find the Claude Duet switch for Team owners, check mobile app restrictions and see which workspaces were excluded from the default rollout.">
 <link rel="canonical" href="https://duetkit.is-an.ai/team.html">
 <link rel="ai-catalog" href=".well-known/ai-catalog.json">
 <link rel="alternate" type="text/markdown" href="https://duetkit.is-an.ai/team.md">
@@ -39,16 +39,16 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="DuetKit">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Claude Duet on Team Plans: On by Default Since Dec 17">
-<meta property="og:description" content="What changed for Claude Team admins after December 17, 2026: Duet is on by default, who was exempt, and how owners turn it off or on.">
+<meta property="og:title" content="Claude Duet Team Settings and Mobile Access">
+<meta property="og:description" content="Find the Claude Duet switch for Team owners, check mobile app restrictions and see which workspaces were excluded from the default rollout.">
 <meta property="og:url" content="https://duetkit.is-an.ai/team.html">
 <meta property="og:image" content="https://duetkit.is-an.ai/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Claude Duet on Team Plans: On by Default Since Dec 17">
-<meta name="twitter:description" content="What changed for Claude Team admins after December 17, 2026: Duet is on by default, who was exempt, and how owners turn it off or on.">
+<meta name="twitter:title" content="Claude Duet Team Settings and Mobile Access">
+<meta name="twitter:description" content="Find the Claude Duet switch for Team owners, check mobile app restrictions and see which workspaces were excluded from the default rollout.">
 <meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
 <meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -63,7 +63,7 @@
       "name": "Is Claude Duet on by default for Team plans now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. For eligible Team organizations in supported countries, Claude Duet switched on by default on December 17, 2026. Organizations whose owner made no selection now have Duet enabled. Owners can turn it off at any time."
+        "text": "Duet is on by default for most Team plans in supported countries. The December 17, 2026 rollout had exceptions, and an owner can change the setting at any time."
       }
     },
     {
@@ -71,7 +71,7 @@
       "name": "How do Team owners turn Claude Duet on or off now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Go to Organization settings → Products → Claude Duet and select Enable now or Keep disabled. Only a workspace owner can change this setting, and owners can change it again at any time."
+        "text": "A workspace owner can open Organization settings → Products → Claude Duet and switch Enable for your organization on or off."
       }
     },
     {
@@ -80,6 +80,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Organizations that turned off network egress or turned on trusted devices were not auto-enabled on December 17, 2026. Team plans billed in the UK, Switzerland or the EEA are not supported yet, and Enterprise customers need private beta access through Anthropic."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Duet work on my computer but not on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check that both devices use the same workspace. A Team owner can enable Duet for that workspace and still restrict mobile access. Both mobile blocking options also apply to Claude in mobile browsers."
       }
     },
     {
@@ -116,7 +124,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Team plan rollout",
+      "name": "Team settings",
       "item": "https://duetkit.is-an.ai/team.html"
     }
   ]
@@ -136,8 +144,8 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Claude Duet on Team plans: on by default since Dec 17",
-  "description": "Claude Duet is now on by default for eligible Claude Team plans (since December 17, 2026). How owners turn it off, who was exempt, and what to check.",
+  "headline": "How to manage Claude Duet on a Team plan",
+  "description": "Find the Claude Duet switch for Team owners, check mobile app restrictions and see which workspaces were excluded from the default rollout.",
   "inLanguage": "en",
   "dateModified": "2026-12-31",
   "author": {
@@ -181,13 +189,12 @@
   "citation": [
     "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "https://claude.com/pricing",
-    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    "https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps"
   ],
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
-      ".lead",
-      ".callout p"
+      ".lead"
     ]
   }
 }
@@ -238,78 +245,48 @@
 
 <section class="page-head">
   <div class="container">
-    <div class="breadcrumb"><a href="./">Home</a> / Team plan rollout</div>
+    <div class="breadcrumb"><a href="./">Home</a> / Team settings</div>
     <div class="eyebrow">Claude Duet for Team admins</div>
-    <h1>Claude Duet on Team plans: on by default since Dec 17</h1>
-    <p class="lead">Claude Duet switched on by default for eligible Team organizations in supported countries on <strong>December 17, 2026</strong>. Here is what that means now, who was exempt, and how owners can still turn it off.</p>
+    <h1>How to manage Claude Duet on a Team plan</h1>
+    <p class="lead">Most eligible teams have Duet on by default. Owners control access for the workspace and can set a separate policy for phones. Check where the problem occurs before paying for another seat.</p>
     <div class="page-meta">
-      <span class="pill pill-blue">On by default since Dec 17, 2026</span>
+      <span class="pill pill-blue">Default rollout on Dec 17, 2026</span>
       <span>Checked against Anthropic's help center, December 31, 2026</span>
     </div>
   </div>
 </section>
 
-<section class="section tight" style="padding-top:28px;">
-  <div class="container">
-    <div class="callout amber">
-      <p class="mb-0"><strong>If the owner did nothing, Duet is now on.</strong> For eligible Team organizations in supported billing countries, Claude Duet switched on for the whole workspace on December 17, 2026. Owners who want it off can still select <strong>Keep disabled</strong> under Organization settings → Products → Claude Duet at any time.</p>
-    </div>
-
-    <div class="grid grid-3 mt-3">
-      <div class="card">
-        <div class="card-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4L19 6"/></svg>
-        </div>
-        <h2 style="font-size:1.08rem;">Enable now</h2>
-        <p class="small muted mb-0">Turn Duet on for members in your Team workspace if it is currently off. You can adjust data-access controls at the same time.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
-        </div>
-        <h2 style="font-size:1.08rem;">Keep disabled</h2>
-        <p class="small muted mb-0">Turn Duet off for the workspace. Owners can change the setting again at any time if they change their mind.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v5M12 16h.01M12 3l9 16H3z"/></svg>
-        </div>
-        <h2 style="font-size:1.08rem;">What no action did</h2>
-        <p class="small muted mb-0">Eligible Team organizations were switched on automatically on December 17, 2026 — unless an exemption below applied.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
+<section class="section tight" id="owner-check">
   <div class="container">
     <div class="section-head">
       <div>
         <div class="eyebrow">Owner checklist</div>
-        <h2>Where the Team setting lives</h2>
+        <h2>Where is Duet missing?</h2>
       </div>
-      <p class="muted">Only a workspace owner can change this. Members who do not see Duet should ask an owner to check first.</p>
+      <p class="muted">Check the same work account and workspace on both devices. If you are a member, send the relevant check to your workspace owner.</p>
     </div>
-
-    <div class="steps">
-      <div class="gstep">
-        <h3>Open Organization settings</h3>
-        <p>Sign in to Claude with a Team owner account and open <strong>Organization settings</strong> for the workspace you want to manage.</p>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Missing on every device</h3>
+        <p>Open <strong>Organization settings → Products → Claude Duet</strong>. The switch is called <strong>Enable for your organization</strong>. Owners can turn it on or off for the workspace.</p>
+        <p>Check the <a href="countries.html">company plan’s billing country</a> as well. A workspace setting cannot enable Duet where the plan does not qualify.</p>
+        <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Anthropic’s Team instructions ↗</a>
       </div>
-      <div class="gstep">
-        <h3>Go to Products → Claude Duet</h3>
-        <p>The control lives under <strong>Organization settings → Products → Claude Duet</strong>. Owners see two choices: <strong>Enable now</strong> or <strong>Keep disabled</strong>.</p>
-      </div>
-      <div class="gstep">
-        <h3>Check what your workspace shows</h3>
-        <p>If Duet is already on and you want it off, select <strong>Keep disabled</strong>. If it is off and you want it on, select <strong>Enable now</strong>. Owners can return and change this later.</p>
-      </div>
-      <div class="gstep">
-        <h3>Review data-access controls</h3>
-        <p>Owners also decide whether Claude Duet can work with each member's own <strong>chats, projects, Claude Code sessions and Cowork tasks</strong>. On Mac, access to apps and folders follows the workspace's <strong>Computer use</strong> setting, which is off by default.</p>
-        <p class="small muted">Duet still shares the plan's usage limits. Background briefs and check-ins count toward each member's weekly limit.</p>
+      <div class="card" id="mobile-policy">
+        <h3>Works on a computer, blocked on a phone</h3>
+        <p>Open <strong>Organization settings → Capabilities → Claude mobile apps</strong>. Find <strong>Mobile app restriction</strong>.</p>
+        <p>Both <em>Block unmanaged apps</em> and <em>Block all mobile apps</em> cover the Duet apps and mobile browsers. Ask which devices your organization permits before trying another login.</p>
+        <a href="https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps" target="_blank" rel="noopener">Check the mobile policy table ↗</a>
       </div>
     </div>
+    <div class="callout mt-3">
+      <h3>What a member can send to an owner</h3>
+      <p>“Duet opens on my computer in our Team workspace. On my phone I see a restriction message. Could you confirm the mobile app policy and which device I should use?”</p>
+      <p class="small mb-0">If the app never appears in the store, start with <a href="app.html#mobile-check">the phone and store checks</a>. The work account policy applies when you use that account.</p>
+    </div>
+    <h3 class="mt-3">What can Duet read?</h3>
+    <p>Owners can separately decide whether Duet can use each member’s chats, projects, Claude Code sessions and Cowork tasks. On Mac, access to apps and folders follows the workspace’s <strong>Computer use</strong> setting, which is off by default.</p>
+    <p class="small muted mb-0">Duet shares the plan’s usage limits. Background briefs and check-ins count toward each member’s <a href="limits.html#weekly-pace">weekly limit</a>.</p>
   </div>
 </section>
 
@@ -334,7 +311,7 @@
           <tr>
             <td>Eligible Team plan billed in one of the <a href="countries.html">153 supported countries</a></td>
             <td>Claude Duet turned on by default unless an owner opted out</td>
-            <td>Owners can still select <strong>Keep disabled</strong> under Products → Claude Duet</td>
+            <td>Check the current switch under <a href="#owner-check">Products → Claude Duet</a></td>
           </tr>
           <tr>
             <td>Organization turned off <strong>network egress</strong></td>
@@ -349,7 +326,7 @@
           <tr>
             <td>Team plan billed in the UK, Switzerland or the EEA</td>
             <td>Duet is not available yet</td>
-            <td>Wait for Anthropic's expansion; a VPN does not change billing-country eligibility</td>
+            <td>Follow <a href="waitlist.html">regional availability updates</a></td>
           </tr>
           <tr>
             <td>Enterprise plan</td>
@@ -402,15 +379,19 @@
     <div class="faq">
       <details open>
         <summary>Is Claude Duet on by default for Team plans now?</summary>
-        <div class="faq-a"><p>Yes. For eligible Team organizations in supported countries, Claude Duet switched on by default on <strong>December 17, 2026</strong>. Organizations whose owner made no selection now have Duet enabled. Owners can turn it off at any time.</p></div>
+        <div class="faq-a"><p>Duet is on by default for most Team plans in supported countries. The December 17, 2026 rollout had exceptions, and an owner can change the setting at any time.</p></div>
       </details>
       <details>
         <summary>How do Team owners turn Claude Duet on or off now?</summary>
-        <div class="faq-a"><p>Go to <strong>Organization settings → Products → Claude Duet</strong> and select <strong>Enable now</strong> or <strong>Keep disabled</strong>. Only a workspace owner can change this setting, and owners can change it again at any time.</p></div>
+        <div class="faq-a"><p>A workspace owner can open <strong>Organization settings → Products → Claude Duet</strong> and switch <strong>Enable for your organization</strong> on or off.</p></div>
       </details>
       <details>
         <summary>Which Team organizations did not get Claude Duet automatically?</summary>
         <div class="faq-a"><p>Organizations that turned off network egress or turned on trusted devices were not auto-enabled on December 17, 2026. Team plans billed in the UK, Switzerland or the EEA are not supported yet, and Enterprise customers need private beta access through Anthropic.</p></div>
+      </details>
+      <details>
+        <summary>Why does Duet work on my computer but not on my phone?</summary>
+        <div class="faq-a"><p>Check that both devices use the same workspace. A Team owner can enable Duet for that workspace and still restrict mobile access. Both mobile blocking options also apply to Claude in mobile browsers.</p></div>
       </details>
       <details>
         <summary>Does Claude Duet cost extra on a Team plan?</summary>

@@ -1,19 +1,34 @@
-# Claude Duet download and login: where to get it on every device
+# Download Claude Duet or sign in on the web
 
 > Source: https://duetkit.is-an.ai/download.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Download & login
 
-Claude Duet apps & login
+Official links · Independent guide
 
-Claude Duet is not distributed through random APK sites — and on Windows there is no separate Duet app. These are the official routes for iPhone, Android, Mac, Windows and the web, plus the account checks that explain a missing download or login screen.
+On iPhone or iPad, look for **Claude Duet by Anthropic**. On Android, look for **Claude Duet**. Both listings show **Anthropic PBC** as the developer.
 
-Official routes only
-Checked against Anthropic's help center, December 31, 2026
+[App Store ↗](https://apps.apple.com/app/id6803276000)
+[Google Play ↗](https://play.google.com/store/apps/details?id=com.anthropic.aibo)
+[Sign in on the web ↗](https://claude.ai/duet)
 
-**Start from Anthropic's own product page.** The official entry point is [claude.com/product/claude-duet](https://claude.com/product/claude-duet). It links to the iPhone, Android and Mac apps. On any computer, including Windows, you can open the web app directly at [claude.ai/duet](https://claude.ai/duet).
+If the link opens the store home page or says unavailable, [check your device and store](https://duetkit.is-an.ai/app.html#mobile-check). The app is free to download. Using it requires an eligible plan.
 
-The iPhone, Android and Mac downloads are free. On a Mac, [check the chip and macOS version](https://duetkit.is-an.ai/app.html#mac-check) before installing. On Windows and Chromebook, or any computer, open [claude.ai/duet](https://claude.ai/duet) in a browser. For the device-by-device comparison, see [which devices have a Claude Duet app →](https://duetkit.is-an.ai/app.html). Platform list checked against [Anthropic's Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet); confirm on the official page before installing.
+Links checked December 31, 2026
+[Anthropic’s downloads ↗](https://claude.com/download)
+
+## Mac
+
+Check for Apple silicon and macOS 26.5 or later. In Anthropic’s Mac guide, choose **Download Claude Duet for Mac**.
+
+[Official Mac install guide ↗](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac)
+[Check my Mac →](https://duetkit.is-an.ai/app.html#mac-check)
+
+## Windows, Linux or Chromebook
+
+Open Duet in your browser and sign in with the account that holds your plan. There is no separate Duet installer for Windows in the [official app list](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
+
+[Open claude.ai/duet ↗](https://claude.ai/duet)
 
 Download → first task
 
@@ -31,7 +46,7 @@ Eligibility follows the country your paid plan is billed in. Duet is available i
 
 ### Open the official app or web app
 
-Use the [Claude Duet product page](https://claude.com/product/claude-duet) to reach the iPhone, Android or Mac app, or open [claude.ai/duet](https://claude.ai/duet) in a browser. Avoid third-party APK or “cracked” download pages.
+Choose a [verified app listing above](https://duetkit.is-an.ai/download.html#official-apps), or open [claude.ai/duet](https://claude.ai/duet) on your computer. If you already subscribe, use that account before buying a new plan.
 
 ### Sign in with your Claude account
 
@@ -57,11 +72,11 @@ You may have more than one Claude account. Sign in with the one that has the pai
 
 ### On a Team plan?
 
-Most eligible teams have Duet on by default. An owner can check **Organization settings → Products → Claude Duet**. Some organizations with network egress off or trusted devices on are not switched on automatically. [Team rollout checklist →](https://duetkit.is-an.ai/team.html)
+Missing everywhere? Ask the owner to check [Products → Claude Duet](https://duetkit.is-an.ai/team.html#owner-check). Working on a computer but blocked on a phone? Check the [mobile access setting](https://duetkit.is-an.ai/team.html#mobile-policy) for that same workspace.
 
 ### Using the official URL?
 
-The web app lives at **claude.ai/duet**. A search ad or a third-party download site is not the official route; close it and start from the Claude product page.
+Use **claude.ai/duet** to open the web app. If a download page looks unfamiliar, return to the [store links above](https://duetkit.is-an.ai/download.html#official-apps) and verify the developer name.
 
 ### Billed in an unsupported region?
 
@@ -92,7 +107,7 @@ Quick answers
 ## Claude Duet download FAQ
 
 Where is the official Claude Duet download?
-The official entry point is [claude.com/product/claude-duet](https://claude.com/product/claude-duet), which links to the iPhone, Android and Mac apps. For the web version, go to [claude.ai/duet](https://claude.ai/duet). [Anthropic's help center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) is the source for these links.
+Use the [Claude Duet section of Anthropic’s download page](https://claude.com/download) or the Apple and Google listings by Anthropic PBC. For browser access, open [claude.ai/duet](https://claude.ai/duet) and sign in with your paid account.
 
 Can I use Claude Duet on Windows?
 Yes, through the web app at **claude.ai/duet**. As of December 31, 2026, Anthropic does not list a separate Windows Duet app. The Claude Cowork desktop app for Windows is a different product.
@@ -101,7 +116,7 @@ Is the Claude Duet app free?
 The download is free, but the account needs a paid Claude plan: Pro, Max, Ultra or Team. Claude Free is not eligible. There is no separate Duet charge on top of the plan, though Duet shares the plan's usage limits. [Full explanation →](https://duetkit.is-an.ai/free.html)
 
 Does Claude Duet work on iPhone and Android?
-Yes. Anthropic lists standalone apps for iPhone and Android, plus Mac and the web at claude.ai/duet. Sign in with the same Claude account as your paid plan.
+Yes. The Apple app requires iOS 26 or iPadOS 26 or newer. Google Play shows compatibility for your Android device. Sign into the Claude account that pays for your plan.
 
 I downloaded it, but Duet does not appear after login.
 Check the four causes in order: wrong Claude account, Duet turned off for the Team workspace, unsupported billing country, or plan not active. [Work through the 7-point checklist →](https://duetkit.is-an.ai/troubleshoot.html)

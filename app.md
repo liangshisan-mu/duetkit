@@ -4,12 +4,46 @@
 
 [Home](https://duetkit.is-an.ai/) / Claude Duet app
 
-Use the web app on Windows, Linux or an Intel Mac. For the Mac app you need Apple silicon and macOS 26.5 or later. The mobile apps are available through Anthropic’s download page.
+iPhone and iPad need version 26 or later. Google Play checks your Android device. On a Mac you need Apple silicon and macOS 26.5 or newer. Use the web app on Windows, Linux, Chromebook or an Intel Mac.
 
 [Open Duet on the web ↗](https://claude.ai/duet)
-[Get the official apps ↗](https://claude.com/product/claude-duet)
+[Phone or iPad](https://duetkit.is-an.ai/app.html#mobile-check)
+[Check a Mac](https://duetkit.is-an.ai/app.html#mac-check)
 
 Device requirements checked December 31, 2026
+
+Phone and tablet
+
+## Can I install Duet on this phone?
+
+Start with your device and store. Once the app opens, check the Claude account you use to sign in.
+
+### iPhone and iPad
+
+Open **Settings → General → About** to [find your software version](https://support.apple.com/en-us/109065). Claude Duet by Anthropic requires **iOS 26 or later** on iPhone and **iPadOS 26 or later** on iPad.
+
+[App Store ↗](https://apps.apple.com/app/id6803276000)
+[How Apple selects your store ↗](https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/manage-availability-for-your-app-on-the-app-store)
+
+### Android
+
+Find **Claude Duet** by Anthropic PBC. In the Play Store, open **About this app** and look for your device to check compatibility and the required Android version.
+
+[Google Play ↗](https://play.google.com/store/apps/details?id=com.anthropic.aibo)
+[Google’s device checks ↗](https://support.google.com/pixelphone/answer/15163227?hl=en)
+
+### The link takes me to the store home page
+
+Search for Claude Duet by **Anthropic PBC** in your store. Store listings depend on the country or region of your store account. The [Duet access check](https://duetkit.is-an.ai/countries.html) uses the billing country of the Claude plan. Passing one check does not guarantee the other.
+
+If you already pay for an eligible account, check it on a computer at [claude.ai/duet](https://claude.ai/duet) before buying anything else.
+
+### My work account opens on a computer, but my phone is blocked
+
+First confirm the same workspace is selected on both devices. Ask your owner to check **Organization settings → Capabilities → Claude mobile apps**. Both blocking options apply to Duet’s mobile apps and to Claude in mobile browsers.
+
+[See the two Team settings](https://duetkit.is-an.ai/team.html#mobile-policy)
+[Anthropic’s mobile rules ↗](https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps)
 
 ## Can I install Claude Duet on this Mac?
 
@@ -30,34 +64,6 @@ If you created your account with Apple, use the email listed in your Claude acco
 If your organization requires a particular browser for single sign-on, try Duet on the web in that browser. Most eligible teams have Duet on by default. If it is off, ask an owner to enable it.
 
 [Check your plan and billing country](https://duetkit.is-an.ai/countries.html)
-
-Device matrix
-
-## Is there a Claude Duet app for my device?
-
-Anthropic's get-started article lists iPhone, Android, Mac and the web.
-
-| Device | Official route | What to know |
-| --- | --- | --- |
-| **iPhone** | Claude Duet product page → App Store | Sign in with the same Claude account as your paid plan. Not available on Claude Free. |
-| **Android** | Claude Duet product page → Google Play | The app download is free, but the account needs Pro, Max, Ultra or Team. |
-| **Mac** | Claude Duet Mac app | Requires Apple silicon and macOS 26.5 or later. [Check your Mac](https://duetkit.is-an.ai/app.html#mac-check). |
-| **Windows** | [claude.ai/duet](https://claude.ai/duet) in a browser | No standalone Windows Duet app is listed as of December 31, 2026. Claude Cowork is a different product with a Windows app. |
-| **Web / Chromebook** | [claude.ai/duet](https://claude.ai/duet) | Works in a modern browser and uses the same account, threads and plan limits. |
-
-Where to install
-
-## Where to get the Claude Duet app
-
-App downloads are free; using Duet needs a paid Claude plan billed in a supported country.
-
-### iPhone, Android and Mac
-
-Start at Anthropic's official product page, [claude.com/product/claude-duet](https://claude.com/product/claude-duet). It links to the App Store, Google Play and the Mac app. Avoid third-party APK or “cracked” download pages, and sign in with the Claude account that holds your paid plan.
-
-### Windows, Linux and Chromebook
-
-Open [claude.ai/duet](https://claude.ai/duet) in a modern browser and sign in — nothing to install. For the step-by-step route and the checks to run if Duet does not appear after login, see [Download & login →](https://duetkit.is-an.ai/download.html).
 
 App vs web
 
@@ -96,7 +102,10 @@ Quick answers
 ## Claude Duet app FAQ
 
 Where is the official Claude Duet app?
-Start at [claude.com/product/claude-duet](https://claude.com/product/claude-duet) for the iPhone, Android and Mac apps. For web, use [claude.ai/duet](https://claude.ai/duet). [Anthropic's help center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) is the source for the platform list.
+The [official mobile listings](https://duetkit.is-an.ai/download.html#official-apps) identify Anthropic PBC as the developer. For Mac, use [Anthropic’s installation guide](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac). On a computer you can also open [claude.ai/duet](https://claude.ai/duet) in your browser.
+
+Which iPhones and iPads can install Claude Duet?
+The App Store lists iOS 26 or later for iPhone and iPadOS 26 or later for iPad. Open Settings → General → About to check your version. Store availability, plan eligibility and workplace rules still apply.
 
 Can I use Claude Duet on Windows?
 Yes, through the web app at claude.ai/duet. As of December 31, 2026, Anthropic does not list a separate Windows Duet app. Claude Cowork for Windows is a different product.

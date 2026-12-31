@@ -1,53 +1,49 @@
-# Claude Duet on Team plans: on by default since Dec 17
+# How to manage Claude Duet on a Team plan
 
 > Source: https://duetkit.is-an.ai/team.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
-[Home](https://duetkit.is-an.ai/) / Team plan rollout
+[Home](https://duetkit.is-an.ai/) / Team settings
 
 Claude Duet for Team admins
 
-Claude Duet switched on by default for eligible Team organizations in supported countries on **December 17, 2026**. Here is what that means now, who was exempt, and how owners can still turn it off.
+Most eligible teams have Duet on by default. Owners control access for the workspace and can set a separate policy for phones. Check where the problem occurs before paying for another seat.
 
-On by default since Dec 17, 2026
+Default rollout on Dec 17, 2026
 Checked against Anthropic's help center, December 31, 2026
-
-**If the owner did nothing, Duet is now on.** For eligible Team organizations in supported billing countries, Claude Duet switched on for the whole workspace on December 17, 2026. Owners who want it off can still select **Keep disabled** under Organization settings → Products → Claude Duet at any time.
-
-## Enable now
-
-Turn Duet on for members in your Team workspace if it is currently off. You can adjust data-access controls at the same time.
-
-## Keep disabled
-
-Turn Duet off for the workspace. Owners can change the setting again at any time if they change their mind.
-
-## What no action did
-
-Eligible Team organizations were switched on automatically on December 17, 2026 — unless an exemption below applied.
 
 Owner checklist
 
-## Where the Team setting lives
+## Where is Duet missing?
 
-Only a workspace owner can change this. Members who do not see Duet should ask an owner to check first.
+Check the same work account and workspace on both devices. If you are a member, send the relevant check to your workspace owner.
 
-### Open Organization settings
+### Missing on every device
 
-Sign in to Claude with a Team owner account and open **Organization settings** for the workspace you want to manage.
+Open **Organization settings → Products → Claude Duet**. The switch is called **Enable for your organization**. Owners can turn it on or off for the workspace.
 
-### Go to Products → Claude Duet
+Check the [company plan’s billing country](https://duetkit.is-an.ai/countries.html) as well. A workspace setting cannot enable Duet where the plan does not qualify.
 
-The control lives under **Organization settings → Products → Claude Duet**. Owners see two choices: **Enable now** or **Keep disabled**.
+[Anthropic’s Team instructions ↗](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 
-### Check what your workspace shows
+### Works on a computer, blocked on a phone
 
-If Duet is already on and you want it off, select **Keep disabled**. If it is off and you want it on, select **Enable now**. Owners can return and change this later.
+Open **Organization settings → Capabilities → Claude mobile apps**. Find **Mobile app restriction**.
 
-### Review data-access controls
+Both *Block unmanaged apps* and *Block all mobile apps* cover the Duet apps and mobile browsers. Ask which devices your organization permits before trying another login.
 
-Owners also decide whether Claude Duet can work with each member's own **chats, projects, Claude Code sessions and Cowork tasks**. On Mac, access to apps and folders follows the workspace's **Computer use** setting, which is off by default.
+[Check the mobile policy table ↗](https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps)
 
-Duet still shares the plan's usage limits. Background briefs and check-ins count toward each member's weekly limit.
+### What a member can send to an owner
+
+“Duet opens on my computer in our Team workspace. On my phone I see a restriction message. Could you confirm the mobile app policy and which device I should use?”
+
+If the app never appears in the store, start with [the phone and store checks](https://duetkit.is-an.ai/app.html#mobile-check). The work account policy applies when you use that account.
+
+### What can Duet read?
+
+Owners can separately decide whether Duet can use each member’s chats, projects, Claude Code sessions and Cowork tasks. On Mac, access to apps and folders follows the workspace’s **Computer use** setting, which is off by default.
+
+Duet shares the plan’s usage limits. Background briefs and check-ins count toward each member’s [weekly limit](https://duetkit.is-an.ai/limits.html#weekly-pace).
 
 Who is switched on automatically
 
@@ -55,10 +51,10 @@ Who is switched on automatically
 
 | Organization situation | What happened on Dec 17 | What to do |
 | --- | --- | --- |
-| Eligible Team plan billed in one of the [153 supported countries](https://duetkit.is-an.ai/countries.html) | Claude Duet turned on by default unless an owner opted out | Owners can still select **Keep disabled** under Products → Claude Duet |
+| Eligible Team plan billed in one of the [153 supported countries](https://duetkit.is-an.ai/countries.html) | Claude Duet turned on by default unless an owner opted out | Check the current switch under [Products → Claude Duet](https://duetkit.is-an.ai/team.html#owner-check) |
 | Organization turned off **network egress** | Not auto-enabled | Review security settings first, then enable manually if appropriate |
 | Organization turned on **trusted devices** | Not auto-enabled | Review security settings first, then enable manually if appropriate |
-| Team plan billed in the UK, Switzerland or the EEA | Duet is not available yet | Wait for Anthropic's expansion; a VPN does not change billing-country eligibility |
+| Team plan billed in the UK, Switzerland or the EEA | Duet is not available yet | Follow [regional availability updates](https://duetkit.is-an.ai/waitlist.html) |
 | Enterprise plan | No automatic rollout | Request private beta access through your Anthropic account team or sales |
 
 Source: Anthropic Help Center, "Get started with Claude Duet" (checked December 31, 2026). Settings and rollout rules can change — confirm in your own workspace.
@@ -91,13 +87,16 @@ FAQ
 ## Claude Duet Team plan FAQ
 
 Is Claude Duet on by default for Team plans now?
-Yes. For eligible Team organizations in supported countries, Claude Duet switched on by default on **December 17, 2026**. Organizations whose owner made no selection now have Duet enabled. Owners can turn it off at any time.
+Duet is on by default for most Team plans in supported countries. The December 17, 2026 rollout had exceptions, and an owner can change the setting at any time.
 
 How do Team owners turn Claude Duet on or off now?
-Go to **Organization settings → Products → Claude Duet** and select **Enable now** or **Keep disabled**. Only a workspace owner can change this setting, and owners can change it again at any time.
+A workspace owner can open **Organization settings → Products → Claude Duet** and switch **Enable for your organization** on or off.
 
 Which Team organizations did not get Claude Duet automatically?
 Organizations that turned off network egress or turned on trusted devices were not auto-enabled on December 17, 2026. Team plans billed in the UK, Switzerland or the EEA are not supported yet, and Enterprise customers need private beta access through Anthropic.
+
+Why does Duet work on my computer but not on my phone?
+Check that both devices use the same workspace. A Team owner can enable Duet for that workspace and still restrict mobile access. Both mobile blocking options also apply to Claude in mobile browsers.
 
 Does Claude Duet cost extra on a Team plan?
 No separate Duet fee is listed. It is included with both Team Standard and Premium seats. Prices exclude tax, and Claude Duet shares the plan's usage limits.

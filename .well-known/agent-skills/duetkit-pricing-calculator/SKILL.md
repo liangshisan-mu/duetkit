@@ -10,6 +10,7 @@ Use this for subscription comparisons or an estimate of what a team would pay mo
 ## Inputs and sources
 
 - Read [the current pricing file](https://duetkit.is-an.ai/api/pricing.json) once. Use its `checked` date, currency and exclusions. It is a public GET with no query parameters. Do the calculation locally. Do not send the team’s details or ask for credentials.
+- For a local Pro web or app comparison, use actual checkout totals in one currency and the same tax treatment. Do not assume an exchange rate or an app price. The user can enter prices privately in the [checkout calculator](https://duetkit.is-an.ai/pricing.html#checkout). Compare the full annual charge with the monthly price times the months needed, up to 12.
 - Ask for the plan and number of each seat type if they are missing. For Team, both counts must be whole and nonnegative, and their sum must be within `team.seats.min` and `team.seats.max`. Do not silently raise the seat count or assume every seat is Premium.
 - Use [Anthropic pricing](https://claude.com/pricing) if the file cannot be read or conflicts with a newer official price. State that the example uses US list prices before tax. Currency and taxes can vary by region.
 
