@@ -4,17 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script>
-  // is-an.ai hosting falls back to index.html with HTTP 200 for any unknown path.
-  // Send those requests to the real 404 page instead of showing a soft-404 copy of the homepage.
-  (function () {
-    var p = location.pathname;
-    // The project mirror is mounted at /duetkit/ and has real HTTP 404s.
-    if (location.hostname === "duetkit.is-an.ai" && p !== "/" && p !== "/index" && p !== "/index.html") {
-      document.documentElement.style.visibility = "hidden";
-      location.replace("/404.html" + location.search + location.hash);
-    }
-  })();
+<script data-dk-route>
+(function routeHome(pages) {
+  if (location.hostname !== "duetkit.is-an.ai") return;
+  const path = location.pathname;
+  if (["/", "/index", "/index.html"].includes(path)) return;
+  const clean = path.replace(/\/+$/, "");
+  const suffix = location.search + location.hash;
+  if (clean === "/index" || clean === "/index.html") {
+    try { history.replaceState(history.state, "", "/" + suffix); }
+    catch (_) { location.replace("/" + suffix); }
+    return;
+  }
+  // The host returns the home page for missing files. Limit redirects to
+  // known pages so a query string can never select the destination.
+  document.documentElement.style.visibility = "hidden";
+  if (pages.includes(clean + ".html")) {
+    location.replace(clean + ".html" + suffix);
+    return;
+  }
+  const robots = document.createElement("meta");
+  robots.name = "robots";
+  robots.content = "noindex";
+  document.head.append(robots);
+  location.replace("/404.html" + suffix);
+})(["/countries.html","/pricing.html","/compare.html","/guide.html","/free.html","/troubleshoot.html","/team.html","/waitlist.html","/download.html","/what-is-claude-duet.html","/app.html","/vs-cowork.html","/review.html","/guides.html","/examples.html","/safety.html","/limits.html","/alternatives.html","/about.html","/claude-duet-united-states.html","/claude-duet-canada.html","/claude-duet-australia.html","/claude-duet-india.html","/claude-duet-singapore.html","/claude-duet-united-arab-emirates.html","/claude-duet-saudi-arabia.html","/claude-duet-japan.html","/claude-duet-south-korea.html","/claude-duet-brazil.html","/claude-duet-mexico.html","/claude-duet-new-zealand.html","/claude-duet-philippines.html","/claude-duet-pakistan.html","/claude-duet-nigeria.html","/claude-duet-south-africa.html","/claude-duet-indonesia.html","/claude-duet-malaysia.html","/claude-duet-turkey.html","/claude-duet-israel.html","/claude-duet-kenya.html","/claude-duet-argentina.html","/claude-duet-colombia.html","/claude-duet-vietnam.html","/claude-duet-united-kingdom.html","/claude-duet-ireland.html","/claude-duet-germany.html","/claude-duet-france.html","/claude-duet-netherlands.html","/claude-duet-spain.html","/claude-duet-italy.html","/claude-duet-switzerland.html","/claude-duet-sweden.html","/claude-duet-norway.html","/claude-duet-denmark.html","/claude-duet-poland.html","/claude-duet-belgium.html","/claude-duet-austria.html","/claude-duet-portugal.html","/claude-duet-finland.html","/developers.html","/contact.html","/claude-duet-statistics.html","/team-budget.html","/claude-team-premium-vs-credits.html"]);
 </script>
 <title>Claude Duet Country Checker and Plan Cost Calculator</title>
 <meta name="description" content="Check Claude Duet eligibility by billing country and plan. Compare two regions, estimate monthly and annual costs, or calculate a Team budget.">

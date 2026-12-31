@@ -2,6 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script data-dk-route>
+(function normalizePage(file) {
+  if (location.hostname !== "duetkit.is-an.ai") return;
+  const path = location.pathname;
+  if (path.length > 1 && path.endsWith("/")) {
+    const url = "/" + file + location.search + location.hash;
+    try { history.replaceState(history.state, "", url); }
+    catch (_) { location.replace(url); }
+  }
+})("claude-duet-south-korea.html");
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Claude Duet in South Korea: Availability, Price and Setup</title>
