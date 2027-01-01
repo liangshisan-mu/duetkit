@@ -162,7 +162,7 @@ Does Claude Duet work with my phone turned off?
 Yes. Duet runs on a cloud computer with its own browser, so it keeps working after you close your laptop or turn off your phone. Only features that reach into your Mac's apps or folders need the Mac app awake and unlocked.
 
 Do I need an invite code?
-No. The waitlist was lifted on December 10, 2026 and there are no invite codes. Ignore any email or DM offering "Duet invites" — they are likely phishing.
+No. Eligible paid accounts can sign in directly. People in the UK, Switzerland and the EEA can join the separate regional waitlist. Joining does not grant immediate access. [See the regional waitlist →](https://duetkit.is-an.ai/waitlist.html#regional-waitlist)
 
 How do I cancel or downgrade later?
 Manage your plan in Claude settings. Cancelling stops future renewals and your plan stays active until the end of the period you paid for. Anthropic generally does not refund partial periods except where required by law, so avoid annual billing if you're unsure.

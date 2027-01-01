@@ -8,7 +8,8 @@ Check the country on your Claude bill. Choose your plan to see what to do next.
 
 [Open the billing country and plan checker →](https://duetkit.is-an.ai/#quick-check)
 
-[All 249 countries and regions →](https://duetkit.is-an.ai/countries.html)
+[Find my billing country →](https://duetkit.is-an.ai/troubleshoot.html#billing-country)
+[All 249 locations →](https://duetkit.is-an.ai/countries.html)
 [Compare two countries →](https://duetkit.is-an.ai/countries.html#country-compare)
 
 [Compare plan costs](https://duetkit.is-an.ai/pricing.html)

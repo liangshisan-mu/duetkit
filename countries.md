@@ -14,6 +14,7 @@ Your Claude plan
 
 Team setting
 
+[Find my billing country →](https://duetkit.is-an.ai/troubleshoot.html#billing-country)
 [Compare two countries ↓](https://duetkit.is-an.ai/countries.html#country-compare)
 [Download CSV ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv)
 Checked December 31, 2026

@@ -45,9 +45,9 @@ Official iPhone, Android, Mac and web routes, and what to use on Windows where t
 
 Check your Mac chip and macOS version, fix sign-in issues or open the web app on Windows.
 
-### [Waitlist lifted](https://duetkit.is-an.ai/waitlist.html)
+### [Regional waitlist](https://duetkit.is-an.ai/waitlist.html)
 
-No invite code is needed now: what changed on December 10, 2026 and how to get access.
+Who can sign in directly and where people in the UK, Switzerland and the EEA can join the waitlist.
 
 ### [Is Claude Duet free?](https://duetkit.is-an.ai/free.html)
 
@@ -97,7 +97,7 @@ How owners turn Claude Duet on or off now that eligible Team plans are on by def
 
 ### [Troubleshooting](https://duetkit.is-an.ai/troubleshoot.html)
 
-Seven checks when Claude Duet is not showing up, from the account and billing country to Team settings.
+Find the billing country on a web, app store or Team subscription, then check your account and workspace settings.
 
 ### [Safety & permissions](https://duetkit.is-an.ai/safety.html)
 

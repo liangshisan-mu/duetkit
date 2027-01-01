@@ -71,7 +71,7 @@ The free question
 
 ### No official free tier
 
-The Claude Free plan does not include Duet, and Anthropic does not sell a standalone "Duet-only" subscription. Access comes with an eligible paid plan. There is also **no waitlist and no invite code** — the waitlist was lifted on December 10, 2026.
+The Claude Free plan does not include Duet, and Anthropic does not sell a standalone "Duet-only" subscription. Access comes with an eligible paid plan. Neither an invite code nor a place on the [regional waitlist](https://duetkit.is-an.ai/waitlist.html#regional-waitlist) gives a Free account access.
 
 If a site or channel offers a "free Claude Duet account" or invite, remember access is tied to your own Claude plan. Never share your Claude login or payment details.
 
@@ -102,7 +102,7 @@ Does Claude Pro annual billing include Claude Duet?
 Yes, as long as the plan is billed in a supported country. Annual Pro costs $200 up front and saves $40/year compared with monthly billing. Max and Ultra are billed monthly only.
 
 Is there a Claude Duet waitlist or invite code?
-No. The waitlist was lifted on December 10, 2026, and there is no invite code. Access comes from having an eligible paid plan. [Read the full waitlist update →](https://duetkit.is-an.ai/waitlist.html)
+You do not need an invite code with an eligible paid plan. The general waitlist ended on December 10, 2026. A separate regional waitlist is available to people in the UK, Switzerland and the EEA. Joining does not unlock Duet on Free. [Read the full waitlist update →](https://duetkit.is-an.ai/waitlist.html)
 
 ## Check the country, then the price.
 

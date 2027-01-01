@@ -6,24 +6,31 @@
 
 Claude Duet troubleshooting
 
-Most "Claude Duet is missing" reports come down to one of seven eligibility or setup checks. Work through them in order before assuming the rollout skipped you.
+Start with the plan and [billing country](https://duetkit.is-an.ai/troubleshoot.html#billing-country) on your subscription. If both qualify, check your workspace and try the same account on the web.
 
-Official-based checks
+Seven access checks
 Verified against Anthropic's help center, December 31, 2026
 
 ### Are you on a paid Claude plan?
 
 Claude Duet is included with **Claude Pro, Max, Ultra and Team**. It is **not** included on the Claude Free plan. Enterprise organizations need private beta access arranged through Anthropic.
 
-Not sure which plan you are on? Claude's billing settings show your active subscription; if you are on Team, also confirm you are in the right workspace.
+Check the plan in your Claude billing settings. For Team, switch to the workspace that provides your subscription.
 
-### Is your paid plan billed in a supported country?
+### Where can I find my Claude billing country?
 
-Anthropic supports **153 countries**. It is **not yet available** for paid plans billed in the **UK, Switzerland or the EEA** (all 27 EU countries plus Iceland, Liechtenstein and Norway).
+Check the subscription you use for Duet. You only need the country. Keep your address, receipt and card details private.
 
-Check your plan’s **billing country** for Duet. Separately, check where you can use Claude under the [regions policy](https://www.anthropic.com/legal/supported-regions).
+**Paid on the web?** Open **Settings → Billing → Invoices** and choose **View** for your latest [Pro, Max or Ultra invoice](https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices). Look for the country in the billing address. An old invoice reflects your details when it was issued.
 
-[Check your country](https://duetkit.is-an.ai/countries.html)
+**Paid through Apple or Google Play?** Look for the subscription receipt in your app store account. If it does not show a country, ask [Claude support](https://support.claude.com/en/articles/9015913-how-to-get-support) to confirm which country applies to the plan.
+
+**Using a Team workspace?** Ask an owner to confirm the country on the [organization’s invoice](https://support.claude.com/en/articles/16607668-understanding-your-team-plan-invoices) under **Organization settings → Billing → Invoices**. A personal subscription can have a different country.
+
+Duet supports 153 billing countries. Plans billed in the UK, Switzerland or the EEA are still waiting for access. The [general Claude policy](https://www.anthropic.com/legal/supported-regions) also applies where you use the service.
+
+[Check my billing country](https://duetkit.is-an.ai/countries.html)
+[Regional waitlist](https://duetkit.is-an.ai/waitlist.html#regional-waitlist)
 
 ### Are you opening it in the right place, with the right account?
 
@@ -55,15 +62,15 @@ If the web version works but the app does not, the issue is likely the app or de
 
 ### Still missing on the web with a supported paid plan?
 
-If you have confirmed a paid plan, a supported billing country and no active Team restriction or usage pause, and **claude.ai/duet still does not show Duet**, contact Anthropic through the official Help Center. This site is independent and cannot access or change Claude accounts.
+If the same paid account fails on both the web and the app, note the exact message and the checks you completed. In Claude, open your profile menu and choose **Help → Get help**. For a Team-wide issue, ask your workspace owner to contact support.
 
-[Open the official help article](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+[How to reach Claude support](https://support.claude.com/en/articles/9015913-how-to-get-support)
 
 Quick diagnosis
 
 ## Match the symptom to the likely cause
 
-| What you see | Most likely cause | First check |
+| What you see | Possible cause | First check |
 | --- | --- | --- |
 | No mention of Duet anywhere on your account | Free plan, or paid plan billed in an unsupported country | Plan type + [billing-country list](https://duetkit.is-an.ai/countries.html) |
 | The store link opens the store home page or says the app is unavailable | Store listing or device compatibility | [Check the store and OS](https://duetkit.is-an.ai/app.html#mobile-check) before paying again |
@@ -71,32 +78,35 @@ Quick diagnosis
 | Colleagues on the same Team plan have Duet but I cannot find it | Account or workspace mismatch | Compare the active workspace with a colleague’s, then check the plan with an owner |
 | Duet worked earlier, now briefs or check-ins stopped | Weekly usage limit reached | Claude usage screen and [limits guide](https://duetkit.is-an.ai/guide.html#limits) |
 | Web works, Mac app does not | Intel Mac or macOS older than 26.5 | Use claude.ai/duet on the web |
-| You are in the UK, EU, Switzerland or EEA | Region not supported yet | Wait for Anthropic's expansion; VPN is not a fix |
+| Your plan is billed in the UK, Switzerland or the EEA | Duet does not yet support that billing country | Check the [regional waitlist](https://duetkit.is-an.ai/waitlist.html#regional-waitlist) before paying for an upgrade |
 
 ## What will not fix a missing Claude Duet
 
 - **A VPN.** It does not change your subscription’s billing country or waive regional restrictions.
 
-- **Looking for a waitlist or invite code.** The waitlist was lifted on December 10, 2026, and there is no invite code.
+- **Buying an invite code.** Eligible accounts can sign in directly. Joining the regional waitlist does not activate Duet.
 
 - **Assuming the Free plan includes it.** Free does not include Duet, regardless of country.
 
 - **Paying for Max or Ultra to "unlock" an unsupported country.** The billing-country rule applies to every paid tier.
 
-## When it is genuinely a rollout issue
+## What to tell support
 
-If all seven checks pass — paid plan, supported billing country, right account, Team enabled, limits not reached, web access tested, and still no Duet — the remaining possibilities are an account-side rollout delay or a support issue.
+If your plan and country qualify but access is missing, here is a message you can adapt.
 
-Contact Anthropic's support through the official Help Center; only Anthropic can inspect or change your account. DuetKit is an independent reference site and has no access to Claude accounts.
+I use [plan] billed in [country]. I signed in to the same workspace on [device] and at claude.ai/duet. On the web I see [message]. In the app I see [message]. Can you confirm whether this subscription has access?
 
-Sources: Anthropic Help Center, "Get started with Claude Duet" (updated December 16, 2026); Claude pricing page; Claude Duet launch note (December 10, 2026).
+Remove any personal details from the messages. Only Anthropic can check the account. See [Duet access requirements](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) and [support options](https://support.claude.com/en/articles/9015913-how-to-get-support).
 
 FAQ
 
 ## Claude Duet troubleshooting FAQ
 
 Why is Claude Duet not showing up in my Claude account?
-The two most common reasons are being on the Claude Free plan and having a paid plan billed in an unsupported country. Also check whether a Team owner has enabled Duet, whether you are signed into the right account or workspace, whether you hit a usage limit, and — on Mac — whether you have Apple silicon and macOS 26.5 or newer.
+Check the active account, plan and billing country. Free does not include Duet. For Team, confirm the workspace has Duet enabled. If it works on the web but fails on one device, check the app requirements and any workspace mobile restrictions.
+
+My country is supported. Why do I still see a waitlist?
+Check the billing country of the active subscription, which can differ from where you live. A Team workspace also has its own Duet setting. If the plan qualifies and you still see the message on the web, ask support to check the account. [Find the right invoice →](https://duetkit.is-an.ai/troubleshoot.html#billing-country)
 
 Is Claude Duet available in the UK or EU yet?
 No. As of December 31, 2026, Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Anthropic says it is working on expansion but has not announced a date.
@@ -112,7 +122,7 @@ No. The Mac app requires Apple silicon and macOS 26.5 or newer. Intel Macs and o
 
 ## Still checking eligibility?
 
-Start with your billing country and plan — those two answers rule most cases in or out.
+Use the country on your subscription and select your plan to see the next step.
 
 [Check country](https://duetkit.is-an.ai/countries.html)
 [See plan prices](https://duetkit.is-an.ai/pricing.html)

@@ -73,6 +73,8 @@ User-agent: YouBot
 Allow: /
 
 # LLM / agent resources
+# Billing country and invoices https://duetkit.is-an.ai/troubleshoot.html#billing-country
+# Regional waitlist https://duetkit.is-an.ai/waitlist.html#regional-waitlist
 # Regional alternatives: https://duetkit.is-an.ai/alternatives.html
 # Weekly usage and Duet promotional credit calculators: https://duetkit.is-an.ai/limits.html
 # Phone and tablet compatibility: https://duetkit.is-an.ai/app.html#mobile-check

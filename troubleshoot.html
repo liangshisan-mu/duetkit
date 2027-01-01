@@ -40,7 +40,7 @@
 <meta property="og:site_name" content="DuetKit">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Claude Duet Not Showing Up? 7 Checks to Try First">
-<meta property="og:description" content="Work through the seven eligibility and setup checks behind most missing-Claude-Duet reports.">
+<meta property="og:description" content="Find the country on your Claude bill, confirm your plan and workspace, and check whether the problem affects both the web and the app.">
 <meta property="og:url" content="https://duetkit.is-an.ai/troubleshoot.html">
 <meta property="og:image" content="https://duetkit.is-an.ai/og.png">
 <meta property="og:image:width" content="1200">
@@ -48,7 +48,7 @@
 <meta property="og:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Claude Duet Not Showing Up? 7 Checks to Try First">
-<meta name="twitter:description" content="Work through the seven eligibility and setup checks behind most missing-Claude-Duet reports.">
+<meta name="twitter:description" content="Find the country on your Claude bill, confirm your plan and workspace, and check whether the problem affects both the web and the app.">
 <meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
 <meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -63,7 +63,15 @@
       "name": "Why is Claude Duet not showing up in my Claude account?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The two most common reasons are being on the Claude Free plan and having a paid plan billed in an unsupported country. Also check whether a Team owner has enabled Duet, whether you are signed into the right account or workspace, whether you hit a usage limit, and — on Mac — whether you have Apple silicon and macOS 26.5 or newer."
+        "text": "Check the active account, plan and billing country. Free does not include Duet. For Team, confirm the workspace has Duet enabled. If it works on the web but fails on one device, check the app requirements and any workspace mobile restrictions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My country is supported. Why do I still see a waitlist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check the billing country of the active subscription, which can differ from where you live. A Team workspace also has its own Duet setting. If the plan qualifies and you still see the message on the web, ask support to check the account."
       }
     },
     {
@@ -181,6 +189,9 @@
   "citation": [
     "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "https://claude.com/pricing",
+    "https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices",
+    "https://support.claude.com/en/articles/9015913-how-to-get-support",
+    "https://support.claude.com/en/articles/16607668-understanding-your-team-plan-invoices",
     "https://www.anthropic.com/legal/supported-regions",
     "https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps"
   ],
@@ -241,9 +252,9 @@
     <div class="breadcrumb"><a href="./">Home</a> / Troubleshooting</div>
     <div class="eyebrow">Claude Duet troubleshooting</div>
     <h1>Claude Duet not showing up? Check these 7 things first</h1>
-    <p class="lead">Most "Claude Duet is missing" reports come down to one of seven eligibility or setup checks. Work through them in order before assuming the rollout skipped you.</p>
+    <p class="lead">Start with the plan and <a href="#billing-country">billing country</a> on your subscription. If both qualify, check your workspace and try the same account on the web.</p>
     <div class="page-meta">
-      <span class="pill pill-blue">Official-based checks</span>
+      <span class="pill pill-blue">Seven access checks</span>
       <span>Verified against Anthropic's help center, December 31, 2026</span>
     </div>
   </div>
@@ -256,15 +267,19 @@
       <div class="gstep">
         <h3>Are you on a paid Claude plan?</h3>
         <p>Claude Duet is included with <strong>Claude Pro, Max, Ultra and Team</strong>. It is <strong>not</strong> included on the Claude Free plan. Enterprise organizations need private beta access arranged through Anthropic.</p>
-        <p class="small muted">Not sure which plan you are on? Claude's billing settings show your active subscription; if you are on Team, also confirm you are in the right workspace.</p>
+        <p class="small muted">Check the plan in your Claude billing settings. For Team, switch to the workspace that provides your subscription.</p>
       </div>
 
-      <div class="gstep">
-        <h3>Is your paid plan billed in a supported country?</h3>
-        <p>Anthropic supports <strong>153 countries</strong>. It is <strong>not yet available</strong> for paid plans billed in the <strong>UK, Switzerland or the EEA</strong> (all 27 EU countries plus Iceland, Liechtenstein and Norway).</p>
-        <p>Check your plan’s <strong>billing country</strong> for Duet. Separately, check where you can use Claude under the <a href="https://www.anthropic.com/legal/supported-regions">regions policy</a>.</p>
+      <div class="gstep" id="billing-country" tabindex="-1">
+        <h3>Where can I find my Claude billing country?</h3>
+        <p>Check the subscription you use for Duet. You only need the country. Keep your address, receipt and card details private.</p>
+        <p><strong>Paid on the web?</strong> Open <strong>Settings → Billing → Invoices</strong> and choose <strong>View</strong> for your latest <a href="https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices">Pro, Max or Ultra invoice</a>. Look for the country in the billing address. An old invoice reflects your details when it was issued.</p>
+        <p><strong>Paid through Apple or Google Play?</strong> Look for the subscription receipt in your app store account. If it does not show a country, ask <a href="https://support.claude.com/en/articles/9015913-how-to-get-support">Claude support</a> to confirm which country applies to the plan.</p>
+        <p><strong>Using a Team workspace?</strong> Ask an owner to confirm the country on the <a href="https://support.claude.com/en/articles/16607668-understanding-your-team-plan-invoices">organization’s invoice</a> under <strong>Organization settings → Billing → Invoices</strong>. A personal subscription can have a different country.</p>
+        <p class="small muted">Duet supports 153 billing countries. Plans billed in the UK, Switzerland or the EEA are still waiting for access. The <a href="https://www.anthropic.com/legal/supported-regions">general Claude policy</a> also applies where you use the service.</p>
         <div class="btn-row" style="margin-top:10px;">
-          <a class="btn btn-secondary btn-sm" href="countries.html">Check your country</a>
+          <a class="btn btn-primary btn-sm" href="countries.html">Check my billing country</a>
+          <a class="btn btn-secondary btn-sm" href="waitlist.html#regional-waitlist">Regional waitlist</a>
         </div>
       </div>
 
@@ -298,9 +313,9 @@
 
       <div class="gstep">
         <h3>Still missing on the web with a supported paid plan?</h3>
-        <p>If you have confirmed a paid plan, a supported billing country and no active Team restriction or usage pause, and <strong>claude.ai/duet still does not show Duet</strong>, contact Anthropic through the official Help Center. This site is independent and cannot access or change Claude accounts.</p>
+        <p>If the same paid account fails on both the web and the app, note the exact message and the checks you completed. In Claude, open your profile menu and choose <strong>Help → Get help</strong>. For a Team-wide issue, ask your workspace owner to contact support.</p>
         <div class="btn-row" style="margin-top:10px;">
-          <a class="btn btn-primary btn-sm" href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">Open the official help article</a>
+          <a class="btn btn-primary btn-sm" href="https://support.claude.com/en/articles/9015913-how-to-get-support" target="_blank" rel="noopener">How to reach Claude support</a>
         </div>
       </div>
 
@@ -321,7 +336,7 @@
         <thead>
           <tr>
             <th>What you see</th>
-            <th>Most likely cause</th>
+            <th>Possible cause</th>
             <th>First check</th>
           </tr>
         </thead>
@@ -357,9 +372,9 @@
             <td>Use claude.ai/duet on the web</td>
           </tr>
           <tr>
-            <td>You are in the UK, EU, Switzerland or EEA</td>
-            <td>Region not supported yet</td>
-            <td>Wait for Anthropic's expansion; VPN is not a fix</td>
+            <td>Your plan is billed in the UK, Switzerland or the EEA</td>
+            <td>Duet does not yet support that billing country</td>
+            <td>Check the <a href="waitlist.html#regional-waitlist">regional waitlist</a> before paying for an upgrade</td>
           </tr>
         </tbody>
       </table>
@@ -375,17 +390,19 @@
         <div class="callout red mt-2">
           <ul class="check-list x" style="margin-bottom:0;">
             <li><strong>A VPN.</strong> It does not change your subscription’s billing country or waive regional restrictions.</li>
-            <li><strong>Looking for a waitlist or invite code.</strong> The waitlist was lifted on December 10, 2026, and there is no invite code.</li>
+            <li><strong>Buying an invite code.</strong> Eligible accounts can sign in directly. Joining the regional waitlist does not activate Duet.</li>
             <li><strong>Assuming the Free plan includes it.</strong> Free does not include Duet, regardless of country.</li>
             <li><strong>Paying for Max or Ultra to "unlock" an unsupported country.</strong> The billing-country rule applies to every paid tier.</li>
           </ul>
         </div>
       </div>
       <div>
-        <h2>When it is genuinely a rollout issue</h2>
-        <p>If all seven checks pass — paid plan, supported billing country, right account, Team enabled, limits not reached, web access tested, and still no Duet — the remaining possibilities are an account-side rollout delay or a support issue.</p>
-        <p>Contact Anthropic's support through the official Help Center; only Anthropic can inspect or change your account. DuetKit is an independent reference site and has no access to Claude accounts.</p>
-        <p class="small muted">Sources: Anthropic Help Center, "Get started with Claude Duet" (updated December 16, 2026); Claude pricing page; Claude Duet launch note (December 10, 2026).</p>
+        <h2>What to tell support</h2>
+        <p>If your plan and country qualify but access is missing, here is a message you can adapt.</p>
+        <div class="callout">
+          <p class="mb-0">I use [plan] billed in [country]. I signed in to the same workspace on [device] and at claude.ai/duet. On the web I see [message]. In the app I see [message]. Can you confirm whether this subscription has access?</p>
+        </div>
+        <p class="small muted mt-2">Remove any personal details from the messages. Only Anthropic can check the account. See <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet">Duet access requirements</a> and <a href="https://support.claude.com/en/articles/9015913-how-to-get-support">support options</a>.</p>
       </div>
     </div>
   </div>
@@ -402,7 +419,11 @@
     <div class="faq">
       <details open>
         <summary>Why is Claude Duet not showing up in my Claude account?</summary>
-        <div class="faq-a"><p>The two most common reasons are being on the Claude Free plan and having a paid plan billed in an unsupported country. Also check whether a Team owner has enabled Duet, whether you are signed into the right account or workspace, whether you hit a usage limit, and — on Mac — whether you have Apple silicon and macOS 26.5 or newer.</p></div>
+        <div class="faq-a"><p>Check the active account, plan and billing country. Free does not include Duet. For Team, confirm the workspace has Duet enabled. If it works on the web but fails on one device, check the app requirements and any workspace mobile restrictions.</p></div>
+      </details>
+      <details>
+        <summary>My country is supported. Why do I still see a waitlist?</summary>
+        <div class="faq-a"><p>Check the billing country of the active subscription, which can differ from where you live. A Team workspace also has its own Duet setting. If the plan qualifies and you still see the message on the web, ask support to check the account. <a href="#billing-country">Find the right invoice →</a></p></div>
       </details>
       <details>
         <summary>Is Claude Duet available in the UK or EU yet?</summary>
@@ -429,7 +450,7 @@
     <div class="cta-band">
       <div>
         <h2>Still checking eligibility?</h2>
-        <p>Start with your billing country and plan — those two answers rule most cases in or out.</p>
+        <p>Use the country on your subscription and select your plan to see the next step.</p>
       </div>
       <div class="btn-row">
         <a class="btn btn-primary" style="background:#fff;color:#1249bd;box-shadow:none;" href="countries.html">Check country</a>
@@ -478,7 +499,7 @@
           <li><a href="safety.html">Safety &amp; permissions</a></li>
           <li><a href="review.html">Review</a></li>
           <li><a href="team.html">Team plan rollout</a></li>
-          <li><a href="waitlist.html">Waitlist lifted</a></li>
+          <li><a href="waitlist.html">Regional waitlist</a></li>
           <li><a href="free.html">Is Claude Duet free?</a></li>
           <li><a href="troubleshoot.html">Troubleshooting</a></li>
         </ul>

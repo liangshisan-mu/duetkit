@@ -2,11 +2,11 @@
 
 > Source: https://duetkit.is-an.ai/waitlist.html · Unofficial Claude Duet reference · Last updated December 31, 2026
 
-[Home](https://duetkit.is-an.ai/) / Waitlist lifted
+[Home](https://duetkit.is-an.ai/) / Regional waitlist
 
 Claude Duet access update
 
-Anthropic lifted the Claude Duet waitlist on **December 10, 2026**, when Duet left research preview. If your paid plan is eligible, there is no waitlist to join and no invite code to hunt for. Access is decided by your paid plan and its billing country — and users in the UK, Switzerland and the EEA can now join a regional waitlist.
+If you’re in the UK, Switzerland or the EEA, you can [join the regional waitlist](https://duetkit.is-an.ai/waitlist.html#regional-waitlist). If your plan and billing country qualify, you can sign in directly. No invite code is needed.
 
 General waitlist lifted Dec 10, 2026
 Checked against Anthropic's launch note, December 31, 2026
@@ -41,7 +41,7 @@ Get access now
 
 ## Four checks, then sign in
 
-No waiting list, no form to fill in. Just confirm these conditions first.
+Already paying for Claude? Check the plan you use for Duet before upgrading.
 
 ### Confirm you have a paid Claude plan
 
@@ -49,13 +49,14 @@ Claude Duet is included with **Pro, Max, Ultra and Team**. It is not included on
 
 ### Check your plan's billing country
 
-Check the country on your paid plan. Claude’s [regional rules](https://www.anthropic.com/legal/supported-regions) still apply where you use it. **153 countries** are supported; the UK, Switzerland and the EEA are not yet.
+Duet supports **153 billing countries**. Check the bill for your active plan, especially if you have both a personal subscription and a Team workspace. Claude’s [regional rules](https://www.anthropic.com/legal/supported-regions) still apply where you use it.
 
 [Check your country](https://duetkit.is-an.ai/countries.html)
+[Find my billing country →](https://duetkit.is-an.ai/troubleshoot.html#billing-country)
 
 ### Sign in at claude.ai/duet or in the app
 
-Open **claude.ai/duet** in a browser, or use the iPhone, Android or Mac app, with the same Claude account that holds the paid plan. On Team, an owner can turn Duet on or off; eligible Team plans switched it on by default on December 17, 2026 unless the owner opted out.
+Open **claude.ai/duet** in a browser, or use the iPhone, Android or Mac app, with the same Claude account that holds the paid plan. Most eligible Team workspaces have Duet enabled by default. An owner can confirm the setting.
 
 ### Connect your tools and send a first task
 
@@ -63,13 +64,13 @@ Connect your email, calendar and other apps. Start small with a morning brief or
 
 Still not eligible?
 
-## UK, EEA and Switzerland: join the regional waitlist
+## Join the UK, EEA and Switzerland waitlist
 
 Claude Duet is not available yet for paid plans billed in the **UK, Switzerland or the EEA** — all 27 EU countries plus Iceland, Liechtenstein and Norway. Anthropic says it is working to bring Duet to these regions next, but has not announced a date.
 
-As of December 31, 2026, Anthropic points users in these regions to a **regional waitlist** on the official Claude Duet product page — join it to be notified when the region opens. Joining does not unlock access today, and a VPN does not change billing-country eligibility. Check the [full country list](https://duetkit.is-an.ai/countries.html) and our [troubleshooting checks](https://duetkit.is-an.ai/troubleshoot.html) if you expected access.
+As of December 31, 2026, [Anthropic’s access guide](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) directs people in these regions to the Duet product page. Look there for the regional waitlist. Joining it does not activate Duet. If your plan already qualifies, [check your account and workspace](https://duetkit.is-an.ai/troubleshoot.html).
 
-[Join the regional waitlist](https://claude.com/product/claude-duet)
+[Open Anthropic’s Duet page](https://claude.com/product/claude-duet)
 [Check country list](https://duetkit.is-an.ai/countries.html)
 
 ### Watch out for "invite code" offers
@@ -87,7 +88,7 @@ FAQ
 ## Claude Duet waitlist and access FAQ
 
 Is there still a Claude Duet waitlist?
-No. Anthropic lifted the waitlist on **December 10, 2026**, when Claude Duet left research preview. Eligible paid subscribers can sign in directly.
+Yes, for people in the UK, Switzerland and the EEA. The general waitlist ended on **December 10, 2026**. Eligible paid subscribers in supported billing countries can sign in without an invite.
 
 Do I need a Claude Duet invite code?
 No. There is no invite code to enter. Access depends on having a paid Claude Pro, Max, Ultra or Team plan billed in one of the 153 supported countries. Ignore anyone selling invite codes or Duet-only accounts.
@@ -96,7 +97,7 @@ Who can use Claude Duet now?
 Claude Duet is included with Claude Pro, Max, Ultra and Team plans billed in 153 supported countries, including the US, Canada, Australia, India and Japan. It is not included with Claude Free and is not available for plans billed in the UK, Switzerland or the EEA.
 
 How do I get Claude Duet now?
-Confirm you have an eligible paid plan and billing country, then open **claude.ai/duet** or sign in on the iOS, Android or Mac app with that same Claude account. Team members also need Duet turned on for the workspace; eligible Team plans switched it on by default on December 17, 2026 unless an owner opted out.
+Confirm you have an eligible paid plan and billing country, then open **claude.ai/duet** or sign in on the iOS, Android or Mac app with that same Claude account. Team members also need Duet turned on for their workspace. An owner can check this setting.
 
 What if I am in the UK, EEA or Switzerland?
 Claude Duet is not available yet for paid plans billed in the UK, Switzerland or the EEA. Anthropic now offers a regional waitlist on the official Claude Duet product page (claude.com/product/claude-duet) — join it to hear when access opens. No launch date has been announced, and a VPN does not change billing-country eligibility.

@@ -6,14 +6,14 @@
       "type": "skill-md",
       "description": "Find Claude Duet setup steps, device requirements, safety controls and weekly limits. Use when Duet is missing on mobile, an owner needs to check access, or someone wants to estimate usage until reset.",
       "url": "/.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md",
-      "digest": "sha256:22db8d6da94364fb1335f285aa71e153799b955e7459620e1fbfa763a5180d09"
+      "digest": "sha256:544dde356b53b2ad34c0e4274954105efba71342d94449dc4b3aba612a64aad5"
     },
     {
       "name": "duetkit-country-availability",
       "type": "skill-md",
       "description": "Check a Claude Duet billing country and plan. Use when Duet is missing, a Team workspace has a different billing address, or someone needs to compare regional access and shopping wallets.",
       "url": "/.well-known/agent-skills/duetkit-country-availability/SKILL.md",
-      "digest": "sha256:19106f8f6d795db5ae4ca8b2a3638b784a6dcbac78dca1eb4255f509d59e718b"
+      "digest": "sha256:0c18f1f00428e8a13876e4e5eafd6121066a9eb88889eabb7708538d1af6d4bb"
     },
     {
       "name": "duetkit-pricing-calculator",

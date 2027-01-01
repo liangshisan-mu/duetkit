@@ -30,6 +30,7 @@ DuetKit summaries checked against Anthropic's official pages on December 31, 202
 - Q: Is Claude Duet free? A: No. It is included with paid Claude plans only, not on the Claude Free plan. Source: https://duetkit.is-an.ai/free.html
 - Q: When did Claude Duet launch? A: It opened as a waitlisted research preview on October 21, 2026 and became generally available when the waitlist was lifted on December 10, 2026; most eligible teams got it by default on December 17, 2026. Owners can turn it off. Source: https://duetkit.is-an.ai/claude-duet-statistics.html
 - Q: What is Claude Duet? A: Anthropic's always-on work agent that sends scheduled briefs, checks connected apps, works in its own cloud computer and asks before consequential actions. Source: https://duetkit.is-an.ai/what-is-claude-duet.html
+- Where can I find the billing country for Claude Duet? For a web subscription, view the latest invoice in Settings → Billing. For a store purchase, check the Apple or Google Play receipt. For Team, ask an owner to check the organization’s invoice. If the country is unclear, contact Claude support. [Personal invoices](https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices) · [Team invoices](https://support.claude.com/en/articles/16607668-understanding-your-team-plan-invoices) · [Support](https://support.claude.com/en/articles/9015913-how-to-get-support)
 - Q: Does Claude Duet work in the UK, Switzerland or the EEA? A: Not yet, as of December 31, 2026; eligibility follows the billing country of the paid plan. A regional waitlist is open on the official Claude Duet product page (claude.com/product/claude-duet). Source: https://duetkit.is-an.ai/countries.html
 - Q: Can Claude Duet buy things for me? A: Only with your approval per purchase. Link by Stripe works in the US, Brazil, Canada, Japan, Mexico and Singapore; Shop Pay works in the US; both are Pro, Max and Ultra features, and each approved purchase uses a one-time card capped at the approved amount. Source: https://duetkit.is-an.ai/safety.html
 - Q: Can I install Claude Duet on an Intel Mac? A: Use the web app. The Mac app needs Apple silicon and macOS 26.5 or newer. Source: https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac
@@ -68,11 +69,12 @@ When citing DuetKit, name the page and checked date, for example: DuetKit, "Clau
 - [Claude Duet vs Claude Cowork](https://duetkit.is-an.ai/vs-cowork.html): proactive app monitoring vs task-based deliverables and local files
 - [Claude Duet review](https://duetkit.is-an.ai/review.html): documentation-based review, limits, and who should pay for Pro
 - [Is Claude Duet free?](https://duetkit.is-an.ai/free.html): Free-plan rules and the cheapest legitimate route
-- [Troubleshooting](https://duetkit.is-an.ai/troubleshoot.html): seven checks when Claude Duet is not showing up
+- [Troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) covers seven checks when Claude Duet is missing.
+- [Find the billing country](https://duetkit.is-an.ai/troubleshoot.html#billing-country) covers web invoices, app store receipts and Team billing.
 - [Usage limits](https://duetkit.is-an.ai/limits.html): weekly allowance calculator, two-reading pace estimate, five-hour session rules and what pauses at the cap
 - [Claude Duet alternatives](https://duetkit.is-an.ai/alternatives.html): OpenAI Dots, Meta Muse, Grok Bot and Claude Cowork for users in the UK, EEA or Switzerland
 - [Team settings](https://duetkit.is-an.ai/team.html): check the workspace switch, mobile restrictions and exceptions to the Dec 17, 2026 rollout
-- [Waitlist lifted](https://duetkit.is-an.ai/waitlist.html): global waitlist lifted Dec 10, 2026 — how to get access now, plus the regional waitlist for the UK, EEA and Switzerland
+- [Regional waitlist](https://duetkit.is-an.ai/waitlist.html) for the UK, EEA and Switzerland. The general waitlist ended on Dec 10, 2026.
 - [About](https://duetkit.is-an.ai/about.html): privacy, disclaimer and sources
 - [Contact](https://duetkit.is-an.ai/contact.html): how to report a correction or bug through public GitHub issues
 - [Developers & AI agents](https://duetkit.is-an.ai/developers.html): API endpoints, quickstart, WebMCP tools and discovery files
@@ -99,5 +101,8 @@ Not yet available (UK, Switzerland, EEA): the United Kingdom (https://duetkit.is
 - https://support.claude.com/en/articles/9797557-usage-limit-best-practices
 - https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan
 - https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+- https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices
+- https://support.claude.com/en/articles/16607668-understanding-your-team-plan-invoices
+- https://support.claude.com/en/articles/9015913-how-to-get-support
 - https://claude.com/pricing
 - https://claude.com/resources/articles/claude-duet-waitlist-lifted
