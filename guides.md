@@ -1,6 +1,6 @@
 # Claude Duet guides: start here
 
-> Source: https://duetkit.is-an.ai/guides.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/guides.html · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Guides
 
@@ -9,7 +9,7 @@ DuetKit guide library
 Everything on DuetKit, organized the way people actually ask the questions — from “what is it?” and “where is the download?” to pricing, country rules, comparisons and troubleshooting.
 
 Independent & unofficial
-Updated December 31, 2026
+Updated January 1, 2027
 
 [New to Claude Duet? Start with the plain-English explanation of what Duet does, how it works, and how it differs from Claude Chat and Cowork.](https://duetkit.is-an.ai/what-is-claude-duet.html)
 [Checking access first? Search your billing country for availability and see the plans that include Claude Duet.](https://duetkit.is-an.ai/countries.html)

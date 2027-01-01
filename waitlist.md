@@ -1,6 +1,6 @@
 # Who still needs the Claude Duet waitlist?
 
-> Source: https://duetkit.is-an.ai/waitlist.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/waitlist.html · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Regional waitlist
 
@@ -35,7 +35,7 @@ Claude Duet is out of research preview. Here are the three dates that matter.
 | **Dec 10, 2026** | Claude Duet left research preview in more than 150 countries | Waitlist lifted; Pro, Max, Ultra and Team subscribers could sign in directly |
 | **Dec 17, 2026** | Default activation for eligible Team organizations | Team admins could enable early or opt out; otherwise Duet switched on by default — with some exemptions. Owners can still turn it off. [Team rollout details →](https://duetkit.is-an.ai/team.html) |
 
-Sources: Anthropic, "Work has a new rhythm with Claude Duet" (December 10, 2026); Anthropic Help Center, "Get started with Claude Duet" (updated December 31, 2026).
+Sources: Anthropic, "Work has a new rhythm with Claude Duet" (December 10, 2026); Anthropic Help Center, "Get started with Claude Duet" (checked December 31, 2026).
 
 Get access now
 

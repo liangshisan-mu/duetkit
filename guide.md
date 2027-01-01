@@ -1,6 +1,6 @@
 # How to set up Claude Duet (iPhone, Android, Mac & web)
 
-> Source: https://duetkit.is-an.ai/guide.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/guide.html · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Setup guide
 
@@ -8,7 +8,7 @@ Claude Duet setup guide
 
 Six steps from zero to your first morning brief. The whole process takes about ten minutes — most of it deciding which apps you trust an agent with.
 
-Updated December 31, 2026
+Updated January 1, 2027
 Based on Anthropic's official help center and December 10 launch notes
 
 ### Check you're eligible before paying

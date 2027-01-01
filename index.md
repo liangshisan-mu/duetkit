@@ -1,6 +1,6 @@
 # Can you use Claude Duet?
 
-> Source: https://duetkit.is-an.ai/ · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/ · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
 
 Check the country on your Claude bill. Choose your plan to see what to do next.
 

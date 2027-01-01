@@ -1,6 +1,6 @@
 # Is Claude Duet free? No — here is the cheapest way in
 
-> Source: https://duetkit.is-an.ai/free.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/free.html · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Is it free?
 

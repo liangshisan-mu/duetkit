@@ -1,6 +1,6 @@
 # Will your Claude weekly limit last?
 
-> Source: https://duetkit.is-an.ai/limits.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/limits.html · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Usage limits
 
