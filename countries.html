@@ -52,7 +52,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/share/access.png">
 <meta name="twitter:image:alt" content="Claude Duet country checker with a Malaysia Team example">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/ac5fe457/assets/styles.css?v=ac5fe457">
+<link rel="stylesheet" href="_v/fb84c5f9/assets/styles.css?v=fb84c5f9">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -916,8 +916,20 @@
     if (!c) return;
     input.value = c.name;
     input.dispatchEvent(new Event("input", { bubbles: true }));
+    if (home) confirmHome();
+    else { clearTimeout(timer); render(); }
+  }
+  function confirmHome() {
+    if (!input.value.trim()) {
+      input.focus();
+      input.setCustomValidity("Enter a billing country or its two-letter code.");
+      input.reportValidity();
+      return;
+    }
     clearTimeout(timer);
     render();
+    result.focus({preventScroll:true});
+    result.scrollIntoView({block:"nearest",behavior:"instant"});
   }
   function addShare(country, tier) {
     var shareUrl = new URL("countries.html", location.href);
@@ -984,22 +996,22 @@
     org.parentElement.hidden = !team;
     result.className = "quick-result";
     result.replaceChildren();
-    result.hidden = !home && !c;
+    result.hidden = home ? !q : !c;
+    if (!q) last = "";
+    if (result.hidden) return;
     if (!c) {
-      if (!q) last = "";
-      if (!home) return;
-      var options = q ? K.matchCountries(q) : [];
-      var title = !q ? "Which country is on your bill?" : options.length ? "Select a billing country" : "No match found";
+      var options = K.matchCountries(q);
+      var title = options.length ? "Select a billing country" : "No match found";
       result.append(element("div", "qr-title", title));
       if (!options.length) {
-        result.append(element("div", "qr-note", q ? "Try the full name in English, a local spelling or a two-letter code." : "Check your Claude invoice or ask your workspace owner."));
+        result.append(element("div", "qr-note", "Try the full name in English, a local spelling or a two-letter code."));
         return;
       }
       var list = element("div", "chips candidates", "");
       options.slice(0,6).forEach(function (opt) {
         var btn = element("button", "chip", opt.name);
         btn.type = "button";
-        btn.addEventListener("click", function () { choose(opt.code); plan.focus(); });
+        btn.addEventListener("click", function () { choose(opt.code); });
         list.append(btn);
       });
       if (options.length > 6) list.append(element("span", "qr-note", "Keep typing for more matches."));
@@ -1087,12 +1099,23 @@
   function queueCheck(event) {
     clearTimeout(timer);
     result.hidden = true;
+    if (home) input.setCustomValidity("");
     if (!event.isComposing && event.type !== "compositionstart") timer = setTimeout(render,400);
   }
   input.addEventListener("compositionstart",queueCheck);
   input.addEventListener("compositionend",queueCheck);
   input.addEventListener("input",queueCheck);
-  if (!home) input.addEventListener("country:confirm",function () { clearTimeout(timer); render(); });
+  if (home) {
+    document.getElementById("home-go").addEventListener("click",confirmHome);
+    input.addEventListener("keydown",function (event) {
+      if (event.key !== "Enter" || event.isComposing || event.keyCode === 229) return;
+      event.preventDefault();
+      confirmHome();
+    });
+    document.getElementById("home-controls").hidden = false;
+  } else {
+    input.addEventListener("country:confirm",function () { clearTimeout(timer); render(); });
+  }
   [plan,org].forEach(function (el) { el.addEventListener("change",function () { clearTimeout(timer); render(); }); });
   document.querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click",function () { choose(b.dataset.country); });

@@ -67,7 +67,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/share/access.png">
 <meta name="twitter:image:alt" content="DuetKit billing country and plan check with a Malaysia Team example">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/ac5fe457/assets/styles.css?v=ac5fe457">
+<link rel="stylesheet" href="_v/fb84c5f9/assets/styles.css?v=fb84c5f9">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -170,10 +170,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="announce">
-  <div class="container">
-    <span><b>Updated Dec 31, 2026:</b> UK, Switzerland and the EEA can now join a regional waitlist for Claude Duet.</span>
-    <a href="waitlist.html">Regional waitlist details →</a>
-  </div>
+  <a class="container home-notice" href="waitlist.html">UK, Switzerland and EEA waitlist →</a>
 </div>
 
 <header class="site-header">
@@ -211,38 +208,18 @@
 
 <section class="hero">
   <div class="container hero-inner">
-    <div>
-      <div class="eyebrow">Free Claude Duet tools</div>
-      <h1>Can you use Claude Duet on your plan?</h1>
-      <p class="lead">Check the country on your Claude bill and see if your plan includes Duet. Seeing two prices for Pro? <a href="pricing.html#checkout" data-dk-event="checkout_open" data-source="home_intro">Compare web and app prices in your currency</a>.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="#quick-check">Check your country</a>
-        <a class="btn btn-secondary" href="pricing.html">Compare plan costs →</a>
-      </div>
-      <ul class="hero-points">
-        <li>Free, no sign-up</li>
-        <li>Runs in your browser</li>
-        <li>Checked against official docs on Dec 31, 2026</li>
-      </ul>
+    <div class="home-intro">
+      <h1>Can you use Claude Duet?</h1>
+      <p class="lead">Check the country on your Claude bill. Choose your plan to see what to do next.</p>
     </div>
 
     <aside class="hero-panel" id="quick-check" aria-labelledby="quick-title">
-      <div class="pill pill-blue pill-dot" style="margin-bottom:10px;">Instant country check</div>
-      <h2 id="quick-title">Check your access</h2>
-      <p class="small muted" style="margin-bottom:10px;">Enter a country name like Thailand or ไทย, or its two-letter code. Then choose your plan.</p>
-      <div class="quick-search">
-        <label class="sr-only" for="hero-country" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Billing country</label>
-        <input id="hero-country" type="search" dir="auto" autocomplete="off" placeholder="Billing country or code, e.g. US">
-      </div>
-      <div class="chips" aria-label="Quick picks">
-        <button class="chip" type="button" data-country="US">United States</button>
-        <button class="chip" type="button" data-country="GB">UK</button>
-        <button class="chip" type="button" data-country="DE">Germany</button>
-        <button class="chip" type="button" data-country="IN">India</button>
-        <button class="chip" type="button" data-country="CA">Canada</button>
-        <button class="chip" type="button" data-country="MY">Malaysia</button>
-      </div>
-      <!-- access-fields -->
+      <h2 class="sr-only" id="quick-title">Check your access</h2>
+      <div id="home-controls" role="search" aria-labelledby="quick-title" hidden>
+        <label for="hero-country">Billing country</label>
+        <input id="hero-country" type="search" dir="auto" autocomplete="off" enterkeyhint="search" placeholder="Try Thailand, ไทย or TH">
+        <div class="home-actions">
+          <!-- access-fields -->
 <div class="access-picks">
   <label>Your Claude plan
     <select id="access-plan">
@@ -257,12 +234,36 @@
   </label>
 </div>
 <!-- end-access-fields -->
-      <div class="quick-result" id="quick-result" aria-live="polite">
-        <div class="qr-title">Pick a country to check</div>
-        <div class="qr-note">Official list: 153 supported countries. Not yet: UK, Switzerland and the EEA.</div>
+          <button id="home-go" type="button" class="btn btn-primary" aria-label="Check access" aria-controls="quick-result">Check</button>
+        </div>
+        <div class="quick-result" id="quick-result" aria-live="polite" tabindex="-1" hidden></div>
+        <div class="chips home-picks" role="group" aria-label="Quick picks">
+          <button class="chip" type="button" data-country="US" aria-label="US (United States)">US</button>
+          <button class="chip" type="button" data-country="GB">UK</button>
+          <button class="chip" type="button" data-country="DE">Germany</button>
+          <button class="chip" type="button" data-country="IN">India</button>
+          <button class="chip" type="button" data-country="CA">Canada</button>
+          <button class="chip" type="button" data-country="MY">Malaysia</button>
+        </div>
       </div>
-      <p class="tiny" style="margin:12px 0 0;"><a href="countries.html">See all 249 countries and regions →</a> · <a href="countries.html#country-compare">Compare two countries</a></p>
+      <div class="home-links">
+        <a href="countries.html">All 249 countries and regions →</a>
+        <a href="countries.html#country-compare">Compare two countries →</a>
+      </div>
     </aside>
+
+    <div class="home-more">
+      <div class="btn-row">
+        <a class="btn btn-secondary" href="pricing.html">Compare plan costs</a>
+        <a class="btn btn-secondary" href="team-budget.html" data-dk-event="budget_open" data-source="home">Build a team budget</a>
+      </div>
+      <a class="next-link" href="pricing.html#checkout" data-dk-event="checkout_open" data-source="home_intro">Compare web and app prices in your currency →</a>
+      <ul class="hero-points">
+        <li>Free, no sign-up</li>
+        <li>Runs in your browser</li>
+        <li>Checked against official docs on Dec 31, 2026</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -273,7 +274,6 @@
       <div class="stat"><div class="n">32</div><div class="l">countries not yet supported: the 30 EEA countries, the UK and Switzerland. No date announced; a regional waitlist is open.</div></div>
       <div class="stat"><div class="n">$20<span style="font-size:1rem;font-weight:700;color:var(--muted);">/mo</span></div><div class="l">cheapest way in: Claude Pro. It drops to $17/mo if billed annually ($200 up front). Free plan isn't eligible.</div></div>
     </div>
-    <p class="small" style="margin:12px 0 0;"><a href="team-budget.html" data-dk-event="budget_open" data-source="home">Planning a team rollout? Build a one-month budget and approval memo →</a></p>
     <p class="small" style="margin:12px 0 0;"><a href="claude-duet-statistics.html">See all Claude Duet statistics with sources →</a></p>
   </div>
 </section>
@@ -591,8 +591,20 @@
     if (!c) return;
     input.value = c.name;
     input.dispatchEvent(new Event("input", { bubbles: true }));
+    if (home) confirmHome();
+    else { clearTimeout(timer); render(); }
+  }
+  function confirmHome() {
+    if (!input.value.trim()) {
+      input.focus();
+      input.setCustomValidity("Enter a billing country or its two-letter code.");
+      input.reportValidity();
+      return;
+    }
     clearTimeout(timer);
     render();
+    result.focus({preventScroll:true});
+    result.scrollIntoView({block:"nearest",behavior:"instant"});
   }
   function addShare(country, tier) {
     var shareUrl = new URL("countries.html", location.href);
@@ -659,22 +671,22 @@
     org.parentElement.hidden = !team;
     result.className = "quick-result";
     result.replaceChildren();
-    result.hidden = !home && !c;
+    result.hidden = home ? !q : !c;
+    if (!q) last = "";
+    if (result.hidden) return;
     if (!c) {
-      if (!q) last = "";
-      if (!home) return;
-      var options = q ? K.matchCountries(q) : [];
-      var title = !q ? "Which country is on your bill?" : options.length ? "Select a billing country" : "No match found";
+      var options = K.matchCountries(q);
+      var title = options.length ? "Select a billing country" : "No match found";
       result.append(element("div", "qr-title", title));
       if (!options.length) {
-        result.append(element("div", "qr-note", q ? "Try the full name in English, a local spelling or a two-letter code." : "Check your Claude invoice or ask your workspace owner."));
+        result.append(element("div", "qr-note", "Try the full name in English, a local spelling or a two-letter code."));
         return;
       }
       var list = element("div", "chips candidates", "");
       options.slice(0,6).forEach(function (opt) {
         var btn = element("button", "chip", opt.name);
         btn.type = "button";
-        btn.addEventListener("click", function () { choose(opt.code); plan.focus(); });
+        btn.addEventListener("click", function () { choose(opt.code); });
         list.append(btn);
       });
       if (options.length > 6) list.append(element("span", "qr-note", "Keep typing for more matches."));
@@ -762,12 +774,23 @@
   function queueCheck(event) {
     clearTimeout(timer);
     result.hidden = true;
+    if (home) input.setCustomValidity("");
     if (!event.isComposing && event.type !== "compositionstart") timer = setTimeout(render,400);
   }
   input.addEventListener("compositionstart",queueCheck);
   input.addEventListener("compositionend",queueCheck);
   input.addEventListener("input",queueCheck);
-  if (!home) input.addEventListener("country:confirm",function () { clearTimeout(timer); render(); });
+  if (home) {
+    document.getElementById("home-go").addEventListener("click",confirmHome);
+    input.addEventListener("keydown",function (event) {
+      if (event.key !== "Enter" || event.isComposing || event.keyCode === 229) return;
+      event.preventDefault();
+      confirmHome();
+    });
+    document.getElementById("home-controls").hidden = false;
+  } else {
+    input.addEventListener("country:confirm",function () { clearTimeout(timer); render(); });
+  }
   [plan,org].forEach(function (el) { el.addEventListener("change",function () { clearTimeout(timer); render(); }); });
   document.querySelectorAll("[data-country]").forEach(function (b) {
     b.addEventListener("click",function () { choose(b.dataset.country); });

@@ -1,37 +1,26 @@
-# Can you use Claude Duet on your plan?
+# Can you use Claude Duet?
 
 > Source: https://duetkit.is-an.ai/ · Unofficial Claude Duet reference · Last updated December 31, 2026
 
-Free Claude Duet tools
+Check the country on your Claude bill. Choose your plan to see what to do next.
 
-Check the country on your Claude bill and see if your plan includes Duet. Seeing two prices for Pro? [Compare web and app prices in your currency](https://duetkit.is-an.ai/pricing.html#checkout).
+## Check your access
 
-[Check your country](https://duetkit.is-an.ai/#quick-check)
-[Compare plan costs →](https://duetkit.is-an.ai/pricing.html)
+[Open the billing country and plan checker →](https://duetkit.is-an.ai/#quick-check)
+
+[All 249 countries and regions →](https://duetkit.is-an.ai/countries.html)
+[Compare two countries →](https://duetkit.is-an.ai/countries.html#country-compare)
+
+[Compare plan costs](https://duetkit.is-an.ai/pricing.html)
+[Build a team budget](https://duetkit.is-an.ai/team-budget.html)
+
+[Compare web and app prices in your currency →](https://duetkit.is-an.ai/pricing.html#checkout)
 
 - Free, no sign-up
 
 - Runs in your browser
 
 - Checked against official docs on Dec 31, 2026
-
-Instant country check
-
-## Check your access
-
-Enter a country name like Thailand or ไทย, or its two-letter code. Then choose your plan.
-
-Billing country
-
-Your Claude plan
-
-Team setting
-
-Pick a country to check
-
-Official list: 153 supported countries. Not yet: UK, Switzerland and the EEA.
-
-[See all 249 countries and regions →](https://duetkit.is-an.ai/countries.html) · [Compare two countries](https://duetkit.is-an.ai/countries.html#country-compare)
 
 153
 
@@ -44,8 +33,6 @@ countries not yet supported: the 30 EEA countries, the UK and Switzerland. No da
 $20 /mo
 
 cheapest way in: Claude Pro. It drops to $17/mo if billed annually ($200 up front). Free plan isn't eligible.
-
-[Planning a team rollout? Build a one-month budget and approval memo →](https://duetkit.is-an.ai/team-budget.html)
 
 [See all Claude Duet statistics with sources →](https://duetkit.is-an.ai/claude-duet-statistics.html)
 
