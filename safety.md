@@ -62,7 +62,7 @@ Claude Duet is designed to ask before each purchase. Each approved purchase uses
 
 **Link** (Stripe's digital wallet) is available in the US, Brazil, Canada, Japan, Mexico and Singapore. **Shop Pay** (Shopify's wallet) is available in the US. Both are Pro, Max and Ultra features for now, and you connect them inside Claude Duet — not in the connectors directory.
 
-Link and Shop Pay are separate from the Stripe connector Duet uses to check unpaid invoices. Source: Anthropic Help Center, "Get started with Claude Duet" (updated December 31, 2026).
+Purchase approvals cover checkout. [Paid usage credits have separate spending controls](https://duetkit.is-an.ai/limits.html#after-credit). Link and Shop Pay are also separate from the Stripe connector for invoices. Source: Anthropic Help Center, "Get started with Claude Duet" (updated December 31, 2026).
 
 Practical checklist
 

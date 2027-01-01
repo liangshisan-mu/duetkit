@@ -4,7 +4,7 @@
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Usage limits
 
-Use the percentage on your weekly bar to check your pace. Seeing a separate dollar balance? [Check the $500 Duet credit and 24-hour cap ↓](https://duetkit.is-an.ai/limits.html#duet-credit)
+Use your weekly percentage to estimate time left. [View the $500 Duet credit rules](https://duetkit.is-an.ai/limits.html#duet-credit) or [see what happens when it runs out](https://duetkit.is-an.ai/limits.html#after-credit).
 
 ## Weekly usage calculator
 
@@ -51,6 +51,16 @@ December 2026 offer
 
 Check [Settings → Usage on the web](https://claude.ai/settings/usage). Enter the dollars **left** on your Duet credit. Some accounts have a $75 limit per 24 hours, even with a larger weekly balance.
 
+Why can’t I see the $500 Duet credit?
+
+During the offer, open Duet and wait a few minutes. Check **Settings → Usage** on the web. The balance appears only on eligible accounts in supported billing countries.
+
+**Personal plan.** A web trial needs to become a paid plan first. App Store and Google Play trials can qualify immediately, using the store country.
+
+**Team.** You need a paid seat with Duet on. Team trials, invoice or reseller billing, and public sector Teams are excluded.
+
+Already have the November 23 credit on that account? The two offers don’t stack. [See all eligibility rules →](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer)
+
 Worked example
 
 ### $240 left, only $90 usable
@@ -59,7 +69,7 @@ Suppose your week ends in 30 hours and the offer lasts that long. You have $15 l
 
 That leaves at least $150 to expire at reset. A late start on the next period could leave more.
 
-Your plan bar is separate. If it reads 83% used, 17 percentage points remain. [Check your weekly pace ↑](https://duetkit.is-an.ai/limits.html#weekly-pace)
+Your weekly plan allowance has its own meter. [Will I be charged when the credit runs out? ↓](https://duetkit.is-an.ai/limits.html#after-credit)
 
 ### Which balance moves first?
 
@@ -67,7 +77,36 @@ For covered Duet work, the promotion applies before your plan limits. If the cre
 
 Duet’s own coding tasks can qualify. A separate Claude Code session launched by Duet, Cowork, fast mode and some Fable work fall outside this offer. Check the [official December eligibility and exclusions](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer). The [November offer](https://support.claude.com/en/articles/18518702-claude-duet-promotional-credit-november-offer) has its own rules.
 
-Each 24-hour period starts on first use after the last one ends. Unused weekly credit expires at reset. This estimate stops at the earlier of that reset or Jan 8, 2027 at 11:59 pm Pacific ( Jan 9 at 07:59 UTC ). Eligibility and caps can change.
+Each 24-hour period starts on first use after the last one ends. Unused credit expires at each weekly reset. The final cutoff for the December offer is Jan 8, 2027 at 11:59 pm Pacific ( Jan 9 at 07:59 UTC ). Eligibility and caps can change.
+
+After the promotional credit
+
+## Will I be charged after my Duet credit runs out?
+
+**The offer never enables paid usage.** Covered work uses your plan next. At a plan limit, paid credits can apply if already enabled. Your subscription is separate.
+
+How do I stop paid usage on Pro, Max or Ultra?
+Switch off **Usage credits** in [Settings → Usage](https://claude.ai/settings/usage) on the web. This also affects Claude Code on that subscription.
+
+Is turning off auto-reload enough?
+Turning off auto-reload stops automatic top-ups. Claude can still use credits you already bought if usage credits remain enabled. To stop both, check both settings on the web.
+
+How do I pause Duet’s background work?
+In Claude Duet settings, select **Pause all scheduled tasks**. This pauses Duet routines, check-ins and the morning brief while keeping your data. Review paid usage separately. To stop just one routine, ask Duet to stop that routine.
+
+Who controls paid usage on Team?
+Ask an Owner or Primary Owner to check **Organization settings → Usage**. They can disable usage credits for members or cap spending. For a seat decision, compare [actual usage with a Premium seat](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html).
+
+Example
+
+### $0 in Duet credit, 83% of the week used
+
+**17 percentage points remain** on that weekly bar. A session limit can still interrupt a task. The dollar balance alone can’t tell you how many hours you have left.
+
+[Check your weekly pace ↑](https://duetkit.is-an.ai/limits.html#weekly-pace)
+At a plan limit, routines need paid usage credits to continue. Briefs and check-ins normally pause until reset. A Team admin can allow paid credits for them.
+
+Anthropic’s instructions for [personal usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans), [Team spending controls](https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans) and [pausing Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet). See the [December credit terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer).
 
 The rules
 
@@ -99,24 +138,6 @@ Both limits come from your Claude plan. Only the weekly one is affected by Duet'
 | Claude Chat and Claude Code | Where a session limit applies | Yes |
 
 Source: [Anthropic’s Duet usage rules](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) and DuetKit's [setup guide](https://duetkit.is-an.ai/guide.html#limits) (checked December 31, 2026).
-
-At the cap
-
-## What happens when Claude Duet hits your limit
-
-Check the meter first, then review which jobs can draw on paid credits.
-
-### Briefs and check-ins pause
-
-Briefs and check-ins normally resume after the limit resets. On Team, admins can allow usage credits for this background work. Check your organization’s setting before assuming there is an outage.
-
-### Routines keep going — only with credits on
-
-Scheduled routines continue through a cap only if usage credits are switched on for your account. Without credits, they pause too. [Compare a Team upgrade with usage credits](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html).
-
-### Check your usage
-
-Open Settings → Usage to check the limits on your plan. Review any credit and spending settings before allowing work to run past the cap.
 
 Practical tips
 

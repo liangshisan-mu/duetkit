@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Find Claude Duet setup steps, device requirements, safety controls and weekly limits. Use when Duet is missing on mobile, an owner needs to check access, or someone wants to estimate usage until reset.",
       "url": "/.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md",
-      "digest": "sha256:b6aae938c7aba0432c4745e9654ec036addeae2bc9037bf9e857a330581c3140"
+      "digest": "sha256:22db8d6da94364fb1335f285aa71e153799b955e7459620e1fbfa763a5180d09"
     },
     {
       "name": "duetkit-country-availability",

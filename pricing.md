@@ -122,7 +122,7 @@ The catch
 
 ### One shared pool
 
-Duet shares your plan limits with Chat and Code. A [Duet promotional balance](https://duetkit.is-an.ai/limits.html#duet-credit) can cover eligible tasks first. It doesn’t reduce your subscription bill.
+Duet shares your plan limits with Chat and Code. A [Duet promotional balance](https://duetkit.is-an.ai/limits.html#duet-credit) can cover eligible tasks first. It doesn’t reduce your subscription bill. [Can Claude charge me once it runs out?](https://duetkit.is-an.ai/limits.html#after-credit)
 
 ### Background work = weekly limit
 

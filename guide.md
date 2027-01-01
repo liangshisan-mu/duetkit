@@ -112,7 +112,7 @@ Usage limits
 
 - **Big tasks cost more.** Financial models, slide decks, Fable 5.2 and higher effort levels use more quota.
 
-- **When you hit the cap:** briefs and check-ins normally pause until the reset. Team admins can let them use usage credits. Routines need credits to continue past a limit.
+- **When you hit the cap:** briefs and check-ins normally pause until the reset. Team admins can let them use usage credits. Routines need credits to continue past a limit. [Pause scheduled work or switch off paid usage](https://duetkit.is-an.ai/limits.html#after-credit).
 
 - **Before upgrading.** If you see a [Duet promotional credit](https://duetkit.is-an.ai/limits.html#duet-credit), check its 24-hour limit first. Then [estimate your weekly usage pace](https://duetkit.is-an.ai/limits.html#weekly-pace) from the plan bar.
 

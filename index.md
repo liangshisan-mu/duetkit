@@ -92,7 +92,7 @@ It can read and draft on its own, but is designed to wait for approval before se
 
 ### Which limit is Duet using?
 
-If Claude shows a separate dollar balance, [check how much Duet credit can last until reset](https://duetkit.is-an.ai/limits.html#duet-credit). Covered work uses that credit first. Otherwise Duet shares your plan limits with Chat and Code. Briefs and check-ins count toward your [weekly allowance](https://duetkit.is-an.ai/limits.html#weekly-pace) and leave the five-hour meter alone.
+Duet shares your [weekly allowance](https://duetkit.is-an.ai/limits.html#weekly-pace) with Chat and Code. See how the [December credit](https://duetkit.is-an.ai/limits.html#duet-credit) applies to eligible work and [what happens when the credit runs out](https://duetkit.is-an.ai/limits.html#after-credit).
 
 Compare access
 
