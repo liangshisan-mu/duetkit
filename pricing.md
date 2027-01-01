@@ -130,7 +130,7 @@ The morning brief and check-ins count toward your **weekly** limit, not your 5-h
 
 ### Bigger jobs cost more
 
-Building a financial model or slide deck uses more than a quick question. Higher effort uses your limits faster. In Duet, Fable is available on Max, Ultra and most Team Premium seats.
+Building a financial model or slide deck uses more than a quick question. Higher effort uses your limits faster. In Duet, Fable is available on Max, Ultra and most Team Premium seats. [Estimate the cost of each run](https://duetkit.is-an.ai/claude-duet-task-cost.html).
 
 ### When you hit the cap
 

@@ -23,6 +23,7 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 | Country comparison | https://duetkit.is-an.ai/countries.html#compare=MY,SG | Compare the general Claude policy, Duet billing and personal shopping wallets for two ISO codes |
 | Cost calculator | https://duetkit.is-an.ai/pricing.html | Monthly and annual cost for individual and Team plans |
 | Pro checkout comparison | https://duetkit.is-an.ai/pricing.html#checkout | Web and app totals using the visitor’s own quotes in one currency. Annual totals are paid up front. Do not infer the local price from a US price. |
+| Cost per task | https://duetkit.is-an.ai/claude-duet-task-cost.html | Measure comparable repeat runs between two readings. Use one meter only. Do not convert promotional use or weekly percentages to paid spending. |
 | Weekly usage calculator | https://duetkit.is-an.ai/limits.html#weekly-pace | Estimate remaining points per day or hour from one weekly usage bar. Two readings give a steady-pace scenario, without account access. |
 | December 2026 Duet credit | https://duetkit.is-an.ai/limits.html#duet-credit | Check how much of the promotional balance could be usable before reset or the scheduled end. Ask whether a 24-hour limit is displayed. Keep dollar amounts separate from plan percentages. |
 | After the Duet credit | https://duetkit.is-an.ai/limits.html#after-credit | The promotion cannot enable paid usage. Explain the separate controls for paid usage credits, automatic top-ups, Team spending and scheduled Duet work. |

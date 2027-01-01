@@ -80,7 +80,7 @@ It can read and draft on its own, but is designed to wait for approval before se
 
 ### Which limit is Duet using?
 
-Duet shares your [weekly allowance](https://duetkit.is-an.ai/limits.html#weekly-pace) with Chat and Code. See how the [December credit](https://duetkit.is-an.ai/limits.html#duet-credit) applies to eligible work and [what happens when the credit runs out](https://duetkit.is-an.ai/limits.html#after-credit).
+Duet shares your [weekly allowance](https://duetkit.is-an.ai/limits.html#weekly-pace) with Chat and Code. See how the [December credit](https://duetkit.is-an.ai/limits.html#duet-credit) applies to eligible work and [what happens when the credit runs out](https://duetkit.is-an.ai/limits.html#after-credit). For a repeating job, [estimate usage per run](https://duetkit.is-an.ai/claude-duet-task-cost.html).
 
 Compare access
 

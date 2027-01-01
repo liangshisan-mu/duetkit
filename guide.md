@@ -110,7 +110,7 @@ Usage limits
 
 - **Proactive work counts weekly, not 5-hourly.** The morning brief and check-ins count against your weekly limit.
 
-- **Big tasks cost more.** Financial models, slide decks, Fable 5.2 and higher effort levels use more quota.
+- **Big tasks cost more.** Financial models, slide decks, Fable 5.2 and higher effort levels use more quota. [Measure your next repeat run](https://duetkit.is-an.ai/claude-duet-task-cost.html) before setting up a daily schedule.
 
 - **When you hit the cap:** briefs and check-ins normally pause until the reset. Team admins can let them use usage credits. Routines need credits to continue past a limit. [Pause scheduled work or switch off paid usage](https://duetkit.is-an.ai/limits.html#after-credit).
 

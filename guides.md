@@ -57,6 +57,10 @@ Why Claude Free does not include Duet, and the cheapest legitimate plan if you w
 
 Measure how fast the weekly bar is moving, estimate when you might hit the cap and see which work will pause.
 
+### [What does one Duet task cost?](https://duetkit.is-an.ai/claude-duet-task-cost.html)
+
+Compare two readings for a recurring report and see how many more runs fit your weekly allowance or budget.
+
 ### [Claude Duet alternatives](https://duetkit.is-an.ai/alternatives.html)
 
 What to use in the UK, EEA or Switzerland — OpenAI Dots, Meta Muse, Grok Bot and Claude Cowork compared.

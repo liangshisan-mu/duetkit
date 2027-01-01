@@ -805,3 +805,34 @@ details .faq-a p:last-child { margin-bottom: 0; }
   #quote-entry { padding: 14px; }
   .quote-pair :is(input,select) { padding-inline: 8px; }
 }
+
+/* Keep account meters separate on the task calculator. */
+#task-cost { padding-top: 24px; }
+.announce:has(.task-notice) .container { padding: 0; }
+.task-notice { display: inline-flex; align-items: center; min-height: 44px; }
+#task-form input::placeholder { color: var(--muted); opacity: 1; font-weight: 400; }
+#task-form .select-country { min-width: 44px; justify-content: center; padding: 0; }
+#task-form .btn { min-height: 44px; }
+#task-form :is(input,select) { min-height: 46px; }
+#task-form .quote-pair { margin-bottom: 14px; }
+#task-form .btn-row { margin: 14px 0 10px; gap: 10px; }
+#task-form [aria-invalid] { border-color: var(--red-700); }
+#task-form :is(input,select):focus-visible { outline: 3px solid var(--focus-ring); }
+#task-error { color: var(--red-700); margin: 8px 0 0; }
+#task-hint { margin: 8px 0 14px; }
+#task-output, #task-idle { border-top: 4px solid var(--blue-500); overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+#task-rate, #task-sample-title { color: var(--accent-text); }
+#task-forecast { font-size: 1.15rem; font-weight: 750; padding-top: 14px; border-top: 1px solid var(--line); }
+#task-decision { font-weight: 700; }
+@media (max-width: 540px) {
+  .task-head { padding: 14px 0; }
+  .task-head .breadcrumb { margin-bottom: 8px; }
+  .task-head h1 { font-size: clamp(1.42rem,6.7vw,1.8rem); }
+  .task-head .lead { line-height: 1.45; }
+  #task-cost { padding-top: 12px; }
+  #task-hint { margin: 6px 0 10px; }
+  #task-form { padding: 14px; }
+  #task-form .btn { padding-inline: 11px; }
+  #task-form label { font-size: .82rem; }
+  #task-form .btn-row { gap: 8px; }
+}

@@ -31,6 +31,8 @@ This assumes steady use. If a Duet credit ran out between readings, take a fresh
 
 Subtract the percentage already used from 100. Divide the remaining points by the time left. With two readings, the change in points divided by hours elapsed gives a recent hourly rate. Divide the remaining points by that rate to estimate time to the cap.
 
+Planning five more reports? [Check how many runs fit](https://duetkit.is-an.ai/claude-duet-task-cost.html) using a quiet window with only that task running.
+
 Use the all-models weekly bar for overall usage. If your plan shows a separate Fable bar, check it on its own. A verified Ultra account can have a weekly cap without a five-hour session bar. [Read the usage dashboard guide](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) · [Check the Ultra rules](https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan)
 
 ## 95% used during Claude’s holiday 2× offer?
@@ -104,6 +106,8 @@ Example
 **17 percentage points remain** on that weekly bar. A session limit can still interrupt a task. The dollar balance alone can’t tell you how many hours you have left.
 
 [Check your weekly pace ↑](https://duetkit.is-an.ai/limits.html#weekly-pace)
+[Measure one routine](https://duetkit.is-an.ai/claude-duet-task-cost.html) in plan points, promo dollars or actual paid usage.
+
 At a plan limit, routines need paid usage credits to continue. Briefs and check-ins normally pause until reset. A Team admin can allow paid credits for them.
 
 Anthropic’s instructions for [personal usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans), [Team spending controls](https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans) and [pausing Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet). See the [December credit terms](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer).

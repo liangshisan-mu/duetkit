@@ -1,6 +1,6 @@
 # Claude Duet examples: 8 practical workflows to try first
 
-> Source: https://duetkit.is-an.ai/examples.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/examples.html · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Examples
 
@@ -29,7 +29,7 @@ Phrase early tasks as “draft”, “summarize” or “prepare”. Anthropic s
 
 ### Watch the weekly pool
 
-Background briefs and check-ins count toward your plan's weekly usage limit. Bigger jobs use more, so start with a small morning brief. [Cost calculator →](https://duetkit.is-an.ai/pricing.html)
+Measure a normal repeat after the initial setup. If two reports took 6 points, you can budget 3 per report. [Check what fits this week →](https://duetkit.is-an.ai/claude-duet-task-cost.html)
 
 Inbox & calendar
 
