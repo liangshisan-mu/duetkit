@@ -26,7 +26,7 @@ Review the instructions and the sites they reference before uploading. Each ZIP 
 
 ### Team budget
 
-“We need eight Standard seats and two Premium seats. How much would we pay up front?”
+“For eight Standard and two Premium seats, what do we pay up front and how much API credit can we claim each month?”
 
 [Preview](https://duetkit.is-an.ai/.well-known/agent-skills/duetkit-pricing-calculator/SKILL.md)
 [Download ZIP](https://duetkit.is-an.ai/downloads/duetkit-pricing-calculator.zip)
@@ -108,7 +108,7 @@ Checked December 31, 2026 against Anthropic's Help Center and Claude pricing pag
 | Method | Path | Returns |
 | --- | --- | --- |
 | `GET` | `/api/countries.json` | 249 countries and regions with `code`, `name`, `status` (`available` 153 · `excluded` 32 · `other` 64), `note` and an optional guide `page`. Use `status` for Duet billing, `claude_region` for the general regional policy and `personal_wallets` for shopping on Pro, Max or Ultra. [See an example](https://duetkit.is-an.ai/countries.html#compare=MY,SG) or [download the CSV](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv). |
-| `GET` | `/api/pricing.json` | Individual and Team seat prices in USD before tax. These plans have an `includes_duet` flag. Enterprise has a separate pricing note and requires a private beta check. |
+| `GET` | `/api/pricing.json` | Individual and Team prices in USD before tax, with an `includes_duet` flag. The `team.monthly_api_credits` object has its own source and review date. Enterprise has a separate pricing note and requires a private beta check. |
 | `GET` | `/v1/countries.json` | Versioned alias of `/api/countries.json` — same payload, stable major-version path. |
 | `GET` | `/v1/pricing.json` | Versioned alias of `/api/pricing.json`. |
 | `GET` | `/openapi.json` | OpenAPI 3.1 document describing the versioned and unversioned endpoints. |

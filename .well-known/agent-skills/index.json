@@ -18,9 +18,9 @@
     {
       "name": "duetkit-pricing-calculator",
       "type": "skill-md",
-      "description": "Estimate Claude subscriptions and Team seat costs. Use when comparing Pro web and app prices, checking Duet plan requirements, or budgeting monthly bills and annual prepayments for mixed Standard and Premium seats.",
+      "description": "Estimate Claude subscriptions and Team seat costs. Compare Pro web and app prices, check Duet plan requirements or calculate annual prepayments and shared monthly API credits for mixed Standard and Premium seats.",
       "url": "/.well-known/agent-skills/duetkit-pricing-calculator/SKILL.md",
-      "digest": "sha256:48f791b7d6b2f6b2c871cca54bb7e51b6f52157b0a9c4116aa765f6263e78205"
+      "digest": "sha256:9ab44b06cb05b4af6478e5e6067b7d1a131acbf9e9fae81ad50781ff00aa4482"
     }
   ]
 }

@@ -20,6 +20,7 @@
 
 ## Citable answers (short answers with sources)
 
+- How much API credit does a Claude Team get? An owner can claim a shared monthly grant of $20 per Standard seat plus $100 per Premium seat, up to $500 for the team. Eight Standard and two Premium seats give $360. It covers eligible Claude Platform usage and cannot pay for seats or raise Duet limits. [Official rules](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans) checked January 2, 2027. [Calculate a seat change](https://duetkit.is-an.ai/team-budget.html#api-credits).
 - Can Claude be supported where Duet is unavailable? Yes. The UK is named in Anthropic’s [regional policy](https://www.anthropic.com/legal/supported-regions), but a UK-billed plan is excluded from [Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
 - Can Duet work without shopping wallets? Yes. As of December 31, 2026, Pro, Max and Ultra users can use [Link in Duet](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet) in the US, Brazil, Canada, Japan, Mexico and Singapore. [Shop Pay](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet) is listed only in the US. These wallets are for approved purchases inside Duet.
 

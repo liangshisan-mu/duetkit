@@ -1,6 +1,6 @@
 # Claude Duet statistics 2026: countries, prices and launch dates
 
-> Source: https://duetkit.is-an.ai/claude-duet-statistics.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-statistics.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Claude Duet statistics
 
@@ -75,6 +75,8 @@ No plan charges a separate Duet fee. Prices are USD, excluding tax, as listed on
 | Enterprise | Custom | $20/seat/month plus usage at API rates, billed annually (20-seat minimum, private beta) | Yes |
 
 Team plans require 2–150 seats. Monthly prices for Team are per seat. [Calculate your monthly cost →](https://duetkit.is-an.ai/pricing.html) · machine-readable: [api/pricing.json](https://duetkit.is-an.ai/api/pricing.json).
+
+**Monthly Claude Platform API credits.** A Team owner can claim one shared balance of $20 per Standard seat and $100 per Premium seat, capped at $500. Three Standard and two Premium seats give $260. The grant covers eligible API usage and leaves seat charges and Duet limits unchanged. [Calculate your team’s credit](https://duetkit.is-an.ai/team-budget.html#api-credits) · [Anthropic credit terms](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans) checked Jan 2, 2027.
 
 Market comparison
 

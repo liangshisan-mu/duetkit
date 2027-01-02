@@ -1,6 +1,6 @@
 # How much does Claude Duet cost?
 
-> Source: https://duetkit.is-an.ai/pricing.html · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
+> Source: https://duetkit.is-an.ai/pricing.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Cost calculator
 
@@ -65,6 +65,7 @@ $20 /mo
 
 Billed monthly. Prices exclude tax.
 
+[Check monthly API credits →](https://duetkit.is-an.ai/team-budget.html#api-credits)
 [Draft a free approval memo →](https://duetkit.is-an.ai/team-budget.html)
 Prices from claude.com/pricing, checked Dec 31, 2026. Claude Duet availability also depends on your paid plan's billing country. [Check your country →](https://duetkit.is-an.ai/countries.html)
 
@@ -181,6 +182,9 @@ Pro costs $200 up front for a year, about $16.67 per month. Ten $20 monthly paym
 
 Why does my Team total say 2 seats minimum?
 Claude Team requires 2 to 150 seats. You can mix Standard and Premium seats. Annual billing costs $240 per Standard seat and $1,200 per Premium seat up front. Both include Duet in supported billing countries if the organization has it on.
+
+Does every Claude Team member get $500 in API credits?
+No. A Team owner can claim one shared monthly balance of [Claude Platform API credits](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans). Each Standard seat contributes $20 and each Premium seat $100, capped at $500 for the whole team even on annual billing. Your seat bill and Duet limits stay the same. [Calculate the shared balance →](https://duetkit.is-an.ai/team-budget.html#api-credits)
 
 What happens if I hit my usage limit?
 Wait for it to reset, move to a higher plan, or turn on usage credits on paid plans to keep working at standard API rates. For Claude Duet specifically, the morning brief and check-ins pause until your limit resets; other routines continue only if usage credits are on. Limits are shared across Claude Chat, Claude Code and Claude Duet.

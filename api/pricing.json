@@ -56,6 +56,16 @@
       "annual_per_seat": 100,
       "includes_duet": true
     },
+    "monthly_api_credits": {
+      "source": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans",
+      "checked": "2027-01-02",
+      "calculator": "https://duetkit.is-an.ai/team-budget.html#api-credits",
+      "standard_usd": 20,
+      "premium_usd": 100,
+      "cap_usd": 500,
+      "rolls_over": false,
+      "note": "One shared monthly grant to a linked Claude Console organization, including on annual plans. Use the seats at deposit. New subscribers need seven days on an eligible plan. Applies to eligible Claude Platform usage only. It cannot reduce the seat bill or extend Claude limits."
+    },
     "default_activation": "2026-12-17 (on by default since; owners can opt out)"
   },
   "enterprise": {

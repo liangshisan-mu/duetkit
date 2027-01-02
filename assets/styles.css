@@ -565,6 +565,14 @@ details .faq-a p:last-child { margin-bottom: 0; }
 .pilot-result { position: static; }
 .pilot-result .res-label { margin: 0 0 4px; }
 .pilot-result .res-sub, .pilot-result .res-note { font-size: .91rem; line-height: 1.55; }
+.calc-result .pool-link { display: block; min-height: 44px; margin-top: 12px; padding: 12px 0; border-block: 1px solid var(--blue-500); color: inherit; font-size: .9rem; font-weight: 700; }
+#api-credits, #seat-mix { scroll-margin-top: 12px; }
+#pool-comparison .stat { background: var(--sky-50); padding: 16px; }
+#pool-comparison .n { margin: 8px 0; }
+#pool-comparison .l { font-weight: 500; letter-spacing: normal; color: var(--ink-2); }
+.pool-bar { border-radius: 6px; height: 8px; margin: 12px 0; background: var(--line); overflow: hidden; }
+.pool-bar::before { content: ""; display: block; height: 100%; width: var(--pool-share,72%); background: var(--accent-text); }
+#api-credits .chip { min-height: 44px; }
 .pro-compare { margin-top: 26px; }
 .pro-compare h2 { font-size: clamp(1.28rem,2.3vw,1.75rem); }
 .pro-compare .table-wrap { margin: 14px 0; box-shadow: none; }

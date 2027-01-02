@@ -22,6 +22,7 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 | Country directory | https://duetkit.is-an.ai/countries.html | Search + filter across 249 countries and regions |
 | Country comparison | https://duetkit.is-an.ai/countries.html#compare=MY,SG | Compare the general Claude policy, Duet billing and personal shopping wallets for two ISO codes |
 | Cost calculator | https://duetkit.is-an.ai/pricing.html | Monthly and annual cost for individual and Team plans |
+| Team API credit calculator | https://duetkit.is-an.ai/team-budget.html#api-credits | Shared monthly grant and the effect of changing one seat |
 | Pro checkout comparison | https://duetkit.is-an.ai/pricing.html#checkout | Web and app totals using the visitor’s own quotes in one currency. Annual totals are paid up front. Do not infer the local price from a US price. |
 | Cost per task | https://duetkit.is-an.ai/claude-duet-task-cost.html | Measure comparable repeat runs between two readings. Use one meter only. Do not convert promotional use or weekly percentages to paid spending. |
 | Weekly usage calculator | https://duetkit.is-an.ai/limits.html#weekly-pace | Estimate remaining points per day or hour from one weekly usage bar. Two readings give a steady-pace scenario, without account access. |
@@ -85,7 +86,7 @@ When `found` is true, use `status`. The WebMCP field `available` means listed fo
 
 - https://duetkit.is-an.ai/downloads/claude-duet-countries.csv — offline list with ISO codes, billing status, region policy entries, personal wallets, notes, check date, lookup and sources. Use /countries.html#country=MY&plan=team to prefill a lookup. The plan is optional.
 - https://duetkit.is-an.ai/api/countries.json — 249 countries: `{ code, name, status: available|excluded|other, note, page, claude_region, personal_wallets }` plus summary counts and sources. The optional `search_names` map lists additional spellings by code (ไทย → TH). Ask for a code if the name is ambiguous. Read `status` for billing only. A missing individual region entry does not settle coverage for a territory.
-- https://duetkit.is-an.ai/api/pricing.json — individual and Team plan prices in USD, annual options, seat limits, checked date
+- https://duetkit.is-an.ai/api/pricing.json — individual and Team plan prices in USD, annual options, seat limits, checked date. Use `team.monthly_api_credits` and its own source and check date for the shared Claude Platform grant. Count seats at deposit, cap the total at $500 per month, and keep it separate from subscriptions, purchased usage credits and Duet offers.
 - https://duetkit.is-an.ai/openapi.json — OpenAPI 3.1 contract for both JSON endpoints (no authentication)
 - https://duetkit.is-an.ai/developers.html — developer portal and quickstart (Markdown twin: /developers.md)
 - https://duetkit.is-an.ai/api.md — Markdown API reference

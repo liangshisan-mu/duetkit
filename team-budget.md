@@ -1,12 +1,12 @@
 # What would a one-month pilot cost?
 
-> Source: https://duetkit.is-an.ai/team-budget.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/team-budget.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Team budget
 
 Claude Team cost calculator
 
-Compare Claude Team with separate Pro subscriptions. Check the time you need to save and copy a request for your manager.
+Compare Claude Team with separate Pro subscriptions. Check your break-even time, see how much API credit the team can claim and copy a request for your manager.
 
 ## Choose your seats
 
@@ -39,7 +39,37 @@ Break-even at $50/hour is 9 hours across the team, or 54 minutes per person this
 
 Each Premium upgrade costs $100 extra per month. At $50 per hour, that seat needs to save two additional hours a month.
 
+[Monthly API credits if claimed · $360 ↓](https://duetkit.is-an.ai/team-budget.html#api-credits)
 [Read the approval request ↓](https://duetkit.is-an.ai/team-budget.html#memo)
+
+Claude Platform
+
+## How much API credit can your team claim?
+
+Each Standard seat contributes $20 and each Premium seat $100 toward a shared monthly balance of up to $500. This credit pays for eligible API work. Your seat bill, break-even time and Duet limits stay the same.
+
+**8 Standard and 2 Premium**
+$360 of $500 per month
+
+8 × $20 + 2 × $100 = $360
+
+**Upgrade one seat to Premium**
++$80 in monthly API credits
+
+7 Standard and 3 Premium would get $440 at the next deposit. The monthly bill would rise from $450 to $550.
+
+[Change seats ↑](https://duetkit.is-an.ai/team-budget.html#seat-mix)
+
+Who can claim the credits, and what can they pay for?
+New subscribers need seven days on an active, eligible plan in good standing. A Team Primary Owner or Owner with an Owner, Admin or Billing role in Claude Console can claim once for the team. On the web, open **Organization settings → Billing → API credits → Link organization**. Check the destination carefully. Only one Console organization can receive the credit, and switching it later requires support.
+
+Anthropic counts seats at each deposit. Credits arrive monthly even if you pay annually. Everyone with an API key in the linked organization shares the balance. Unused credits expire at the end of the cycle.
+
+Use them for the Claude API, Playground, Managed Agents or the Agent SDK. They cannot pay for interactive Claude Code sessions or [extra usage in Claude](https://duetkit.is-an.ai/claude-team-premium-vs-credits.html). They are separate from the [December Duet offer](https://duetkit.is-an.ai/limits.html#duet-credit).
+
+Eligible usage draws on the monthly grant first. When it runs out, purchased Console credits, auto-reload or invoicing may cover further use. Without another balance or billing arrangement, API requests stop until the next grant.
+
+[Anthropic’s monthly API credit rules](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans) checked January 2, 2027.
 
 Compare for the same headcount
 

@@ -84,6 +84,7 @@ Allow: /
 # Team mobile access: https://duetkit.is-an.ai/team.html#mobile-policy
 # Pro web and app price comparison: https://duetkit.is-an.ai/pricing.html#checkout
 # Team decision tool: https://duetkit.is-an.ai/team-budget.html
+# Monthly Team API credits: https://duetkit.is-an.ai/team-budget.html#api-credits
 # llms.txt:     https://duetkit.is-an.ai/llms.txt
 # agent.md:     https://duetkit.is-an.ai/agent.md
 # AGENTS.md:    https://duetkit.is-an.ai/AGENTS.md

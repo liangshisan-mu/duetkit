@@ -16,7 +16,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Claude Team Cost Calculator &amp; Pilot Approval Memo</title>
-<meta name="description" content="Compare Claude Team vs Pro for 2 to 150 people. Check Standard and Premium seat costs, annual prepayment and break-even hours. Copy a free budget memo.">
+<meta name="description" content="Compare Claude Team and Pro for 2 to 150 people. Calculate seat costs, shared API credits and break-even hours. Copy a free approval memo.">
 <link rel="canonical" href="https://duetkit.is-an.ai/team-budget.html">
 <link rel="ai-catalog" href=".well-known/ai-catalog.json">
 <link rel="alternate" type="text/markdown" href="https://duetkit.is-an.ai/team-budget.md">
@@ -40,7 +40,7 @@
 <meta property="og:site_name" content="DuetKit">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Claude Team Cost Calculator &amp; Pilot Approval Memo">
-<meta property="og:description" content="Compare Claude Team vs Pro for 2 to 150 people. Check Standard and Premium seat costs, annual prepayment and break-even hours. Copy a free budget memo.">
+<meta property="og:description" content="Compare Claude Team and Pro for 2 to 150 people. Calculate seat costs, shared API credits and break-even hours. Copy a free approval memo.">
 <meta property="og:url" content="https://duetkit.is-an.ai/team-budget.html">
 <meta property="og:image" content="https://duetkit.is-an.ai/share/team-budget.png">
 <meta property="og:image:width" content="1200">
@@ -48,11 +48,11 @@
 <meta property="og:image:alt" content="Monthly cost example with eight Standard and two Premium seats">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Claude Team Cost Calculator &amp; Pilot Approval Memo">
-<meta name="twitter:description" content="Compare Claude Team vs Pro for 2 to 150 people. Check Standard and Premium seat costs, annual prepayment and break-even hours. Copy a free budget memo.">
+<meta name="twitter:description" content="Compare Claude Team and Pro for 2 to 150 people. Calculate seat costs, shared API credits and break-even hours. Copy a free approval memo.">
 <meta name="twitter:image" content="https://duetkit.is-an.ai/share/team-budget.png">
 <meta name="twitter:image:alt" content="Monthly cost example with eight Standard and two Premium seats">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/8c31ab09/assets/styles.css?v=8c31ab09">
+<link rel="stylesheet" href="_v/f6ec2806/assets/styles.css?v=f6ec2806">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CVE8RLJ3WK"></script>
 <script>
@@ -94,7 +94,7 @@
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "Claude Team Cost Calculator & Pilot Approval Memo",
-  "description": "Compare Claude Team vs Pro for 2 to 150 people. Check Standard and Premium seat costs, annual prepayment and break-even hours. Copy a free budget memo.",
+  "description": "Compare Claude Team and Pro for 2 to 150 people. Calculate seat costs, shared API credits and break-even hours. Copy a free approval memo.",
   "url": "https://duetkit.is-an.ai/team-budget.html",
   "operatingSystem": "Any",
   "applicationCategory": "BusinessApplication",
@@ -117,9 +117,9 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "What would a one-month pilot cost?",
-  "description": "Compare Claude Team vs Pro for 2 to 150 people. Check Standard and Premium seat costs, annual prepayment and break-even hours. Copy a free budget memo.",
+  "description": "Compare Claude Team and Pro for 2 to 150 people. Calculate seat costs, shared API credits and break-even hours. Copy a free approval memo.",
   "inLanguage": "en",
-  "dateModified": "2026-12-31",
+  "dateModified": "2027-01-02",
   "author": {
     "@type": "Organization",
     "name": "DuetKit",
@@ -161,13 +161,15 @@
   "citation": [
     "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "https://claude.com/pricing",
-    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans",
+    "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
+    "https://support.claude.com/en/articles/9267247-get-started-with-the-team-plan",
+    "https://support.claude.com/en/articles/12004354-purchase-and-manage-seats-on-team-plans"
   ],
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
-      ".lead",
-      ".callout p"
+      ".lead"
     ]
   }
 }
@@ -220,14 +222,14 @@
     <div class="breadcrumb"><a href="./">Home</a> / <a href="guides.html">Guides</a> / Team budget</div>
     <div class="eyebrow">Claude Team cost calculator</div>
     <h1>What would a one-month pilot cost?</h1>
-    <p class="lead">Compare Claude Team with separate Pro subscriptions. Check the time you need to save and copy a request for your manager.</p>
+    <p class="lead">Compare Claude Team with separate Pro subscriptions. Check your break-even time, see how much API credit the team can claim and copy a request for your manager.</p>
   </div>
 </section>
 <section class="section tight pilot-section">
   <div class="container">
     <div class="pilot-grid">
       <div class="calc-panel">
-        <h2>Choose your seats</h2>
+        <h2 id="seat-mix" tabindex="-1">Choose your seats</h2>
         <p class="small muted">Both tiers include Duet in <a href="countries.html">eligible billing countries</a> if your organization enables it. Premium gives you more usage.</p>
         <div class="pilot-fields">
           <label>Standard<input type="number" id="standard" min="0" max="150" step="1" value="8" inputmode="numeric"><span>$25 a month</span></label>
@@ -257,10 +259,41 @@
           <li><span>Annual savings at this mix</span><b id="difference">$1,080</b></li>
         </ul>
         <p class="res-note" id="increment-time">Each Premium upgrade costs $100 extra per month. At $50 per hour, that seat needs to save two additional hours a month.</p>
+        <a class="pool-link" href="#api-credits" data-dk-event="api_pool_open" data-source="budget_result">Monthly API credits if claimed · <b id="pool-summary">$360</b> ↓</a>
         <a class="btn btn-secondary memo-link" href="#memo">Read the approval request ↓</a>
       </div>
     </div>
     <noscript><p>The figures shown are an example for eight Standard and two Premium seats. Turn on JavaScript to change the estimate.</p></noscript>
+    <section id="api-credits" class="card pro-compare" aria-labelledby="pool-title" tabindex="-1">
+      <div class="eyebrow">Claude Platform</div>
+      <h2 id="pool-title">How much API credit can your team claim?</h2>
+      <p>Each Standard seat contributes $20 and each Premium seat $100 toward a shared monthly balance of up to $500. This credit pays for eligible API work. Your seat bill, break-even time and Duet limits stay the same.</p>
+      <div class="grid grid-2" id="pool-comparison" aria-live="polite" aria-atomic="true">
+        <div class="stat">
+          <strong id="pool-mix">8 Standard and 2 Premium</strong>
+          <div class="n"><span id="pool-amount">$360</span> <span class="l">of $500 per month</span></div>
+          <div class="pool-bar" aria-hidden="true"></div>
+          <div class="l" id="pool-math">8 × $20 + 2 × $100 = $360</div>
+        </div>
+        <div class="stat">
+          <strong id="pool-action">Upgrade one seat to Premium</strong>
+          <div class="n"><span id="pool-delta">+$80</span> <span class="l" id="pool-change">in monthly API credits</span></div>
+          <div class="l" id="pool-next">7 Standard and 3 Premium would get $440 at the next deposit. The monthly bill would rise from $450 to $550.</div>
+        </div>
+      </div>
+      <div class="pilot-kit-actions">
+        <a href="#seat-mix">Change seats ↑</a>
+        <button type="button" class="chip" id="pool-example" aria-controls="pool-comparison" hidden>Preview 4 Standard + 4 Premium</button>
+      </div>
+      <details id="pool-claim">
+        <summary>Who can claim the credits, and what can they pay for?</summary>
+        <p>New subscribers need seven days on an active, eligible plan in good standing. A Team Primary Owner or Owner with an Owner, Admin or Billing role in Claude Console can claim once for the team. On the web, open <strong>Organization settings → Billing → API credits → Link organization</strong>. Check the destination carefully. Only one Console organization can receive the credit, and switching it later requires support.</p>
+        <p>Anthropic counts seats at each deposit. Credits arrive monthly even if you pay annually. Everyone with an API key in the linked organization shares the balance. Unused credits expire at the end of the cycle.</p>
+        <p>Use them for the Claude API, Playground, Managed Agents or the Agent SDK. They cannot pay for interactive Claude Code sessions or <a href="claude-team-premium-vs-credits.html" data-dk-event="credits_open" data-source="api_pool">extra usage in Claude</a>. They are separate from the <a href="limits.html#duet-credit">December Duet offer</a>.</p>
+        <p>Eligible usage draws on the monthly grant first. When it runs out, purchased Console credits, auto-reload or invoicing may cover further use. Without another balance or billing arrangement, API requests stop until the next grant.</p>
+      </details>
+      <p class="small muted mt-1 mb-0"><a href="https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans">Anthropic’s monthly API credit rules</a> checked January 2, 2027.</p>
+    </section>
     <section id="pro-compare" aria-labelledby="pro-title" class="card pro-compare">
       <div class="eyebrow">Compare for the same headcount</div>
       <h2 id="pro-title">Claude Team vs Pro for 10 people</h2>
@@ -404,7 +437,7 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 DuetKit. Independent fan-made resource.</span>
-      <span>Last updated December 31, 2026</span>
+      <span>Last updated January 2, 2027 · Data checked December 31, 2026</span>
     </div>
     <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a> · <a href="contact.html" style="display:inline;font-size:inherit;">Contact</a> · <a href="developers.html" style="display:inline;font-size:inherit;">Developer API</a> · <a href="llms.txt" style="display:inline;font-size:inherit;">llms.txt</a> · <a href="agent.md" style="display:inline;font-size:inherit;">agent.md</a> · <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener" style="display:inline;font-size:inherit;">GitHub</a>.</p>
   </div>
@@ -420,11 +453,51 @@
   const roundUp = n => (Math.ceil(n*100-1e-8)/100).toLocaleString("en-US",{maximumFractionDigits:2});
   const seats = value => value + (value === 1 ? " seat" : " seats");
   const hours = n => roundUp(n) + (roundUp(n) === "1" ? " hour" : " hours");
-  const fromPrice = /^#seats=(\d{1,3}),(\d{1,3})$/.exec(location.hash);
+  /* team-api-pool:start */
+  const teamApiCredits = {"standard_usd":20,"premium_usd":100,"cap_usd":500};
+  function teamApiPool(standard, premium) {
+    const { standard_usd, premium_usd, cap_usd } = teamApiCredits;
+    const subtotal = standard * standard_usd + premium * premium_usd;
+    return { subtotal, grant: Math.min(subtotal, cap_usd) };
+  }
+  /* team-api-pool:end */
+  const fromPrice = /^#seats=(\d{1,3}),(\d{1,3})(,api-credits)?$/.exec(location.hash);
   function setMix(s,p) { el("standard").value=s; el("premium").value=p; }
   if (fromPrice) setMix(+fromPrice[1],+fromPrice[2]);
   const shared = new URLSearchParams(location.search).get("utm_source")==="seat_link";
   const source = shared ? "seat_link" : fromPrice ? "prefilled" : "budget";
+  const describeMix = (s,p) => [s ? s+" Standard" : "", p ? p+" Premium" : ""].filter(Boolean).join(" and ");
+  const monthlyBill = (s,p) => s*25 + p*125;
+  let showingExample = false;
+  function showPool(s,p,example=false) {
+    const sample = s===4 && p===4 ? [8,2] : [4,4];
+    showingExample = example;
+    el("pool-example").hidden = false;
+    el("pool-example").textContent = example ? "Return to your seat mix" : "Preview "+sample[0]+" Standard + "+sample[1]+" Premium";
+    if (example) [s,p] = sample;
+    const { standard_usd, premium_usd, cap_usd } = teamApiCredits;
+    const { subtotal, grant } = teamApiPool(s,p);
+    const step = s ? 1 : -1;
+    const next = teamApiPool(s-step,p+step).grant;
+    const delta = next - grant;
+    const formula = [s ? s+" × "+usd(standard_usd) : "",p ? p+" × "+usd(premium_usd) : ""].filter(Boolean).join(" + ");
+    if (!example) el("pool-summary").textContent = usd(grant);
+    el("pool-amount").textContent = usd(grant);
+    el("pool-mix").textContent = (example ? "Example only · " : "") + describeMix(s,p);
+    el("pool-comparison").style.setProperty("--pool-share", (grant/cap_usd*100)+"%");
+    el("pool-math").textContent = formula+" = "+usd(subtotal)+(subtotal>cap_usd ? ", capped at "+usd(cap_usd) : "");
+    el("pool-action").textContent = s ? "Upgrade one seat to Premium" : "Switch one seat to Standard";
+    el("pool-delta").textContent = (delta>0 ? "+" : delta<0 ? "−" : "")+usd(Math.abs(delta));
+    el("pool-change").textContent = delta ? "in monthly API credits" : "change at the cap";
+    el("pool-next").textContent = describeMix(s-step,p+step)+" would get "+usd(next)+" at the next deposit. The monthly bill would "+(s?"rise":"fall")+" from "+usd(monthlyBill(s,p))+" to "+usd(monthlyBill(s-step,p+step))+".";
+  }
+  function previewPool(example) {
+    if (!el("api-credits").hidden) showPool(el("standard").valueAsNumber,el("premium").valueAsNumber,example);
+  }
+  el("pool-example").addEventListener("click",()=>previewPool(!showingExample));
+  document.querySelectorAll('a[href="#api-credits"], a[href="#seat-mix"]').forEach(a=>a.addEventListener("click",()=>{
+    if (showingExample) previewPool(false);
+  }));
   let timer, last;
   function update(initial) {
     clearTimeout(timer);
@@ -438,10 +511,11 @@
     el("copied").textContent = "";
     el("manual-link").hidden = true;
     el("manual-link").value = "";
-    el("summary").hidden = el("memo").hidden = el("pro-compare").hidden = !!error;
+    el("summary").hidden = el("memo").hidden = el("pro-compare").hidden = el("api-credits").hidden = !!error;
     if (error) return;
-    const month = s*25 + p*125, yearly = (s*20+p*100)*12, extra = p*100;
-    const mix = [s ? s+" Standard" : "", p ? p+" Premium" : ""].filter(Boolean).join(" and ");
+    showPool(s,p);
+    const month = monthlyBill(s,p), yearly = (s*20+p*100)*12, extra = p*100;
+    const mix = describeMix(s,p);
     const time = hours(month / rate);
     const proMonthly = 20*n, proAnnual = 200*n;
     const abovePro = month - proMonthly;
@@ -520,6 +594,10 @@
     if (event.target.open) K.track("kit_preview",{source:"team_budget",price_usd:9});
   });
   update(true);
+  if (fromPrice && fromPrice[3] && !el("api-credits").hidden) {
+    el("api-credits").focus({preventScroll:true});
+    el("api-credits").scrollIntoView({behavior:"instant"});
+  }
 })();
 </script>
 </body>

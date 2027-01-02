@@ -52,6 +52,7 @@ Each country object has `code`, `name`, `status`, `note` and `page` (a dedicated
 - Claude Duet has no separate fee; it is included with paid plans in supported countries and not on the Free plan.
 - Pro $20/month (or $200/year up front, about $16.67/month), Max $100/month, Ultra $200/month.
 - Team (2–150 seats) costs $25 per Standard seat or $125 per Premium seat each month. Annual billing is $20 or $100 per seat per month respectively, paid up front at $240 or $1,200 per seat for the year.
+- `team.monthly_api_credits` describes a separate monthly grant for eligible Claude Platform usage. Use the seats at deposit. Take the lesser of `cap_usd` and the sum of each seat count times its corresponding `standard_usd` or `premium_usd`. The grant never reduces the seat bill. [Official terms](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans) checked 2027-01-02.
 - Prices are USD and exclude tax; checked 2026-12-31 against https://claude.com/pricing.
 
 ## Errors

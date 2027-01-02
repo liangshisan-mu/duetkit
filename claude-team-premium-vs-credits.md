@@ -83,7 +83,7 @@ Testing several people? [Preview the 30-day pilot kit](https://duetkit.is-an.ai/
 
 Both seat types have usage limits. The Premium session allowance is five times Standard’s, but that ratio cannot tell you how many credits a particular workflow will consume. Check the [official Team limits](https://support.claude.com/en/articles/9266767-what-is-the-team-plan).
 
-Owners can manage [usage credits and spend limits](https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans). These are separate from API credits for developers.
+Owners can manage [usage credits and spend limits](https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans). Leave [shared API credits for developers](https://duetkit.is-an.ai/team-budget.html#api-credits) out of this comparison. They cannot pay for extra usage in Claude.
 
 ### Can I switch someone back for a refund?
 

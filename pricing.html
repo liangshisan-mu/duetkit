@@ -52,7 +52,7 @@
 <meta name="twitter:image" content="https://duetkit.is-an.ai/og.png">
 <meta name="twitter:image:alt" content="DuetKit — free, independent Claude Duet tools and guides">
 <link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="stylesheet" href="_v/8c31ab09/assets/styles.css?v=8c31ab09">
+<link rel="stylesheet" href="_v/f6ec2806/assets/styles.css?v=f6ec2806">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -88,6 +88,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Claude Team requires 2 to 150 seats. You can mix Standard and Premium seats. Annual billing costs $240 per Standard seat and $1,200 per Premium seat up front. Both include Duet in supported billing countries if the organization has it on."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does every Claude Team member get $500 in API credits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A Team owner can claim one shared monthly balance of Claude Platform API credits. Each Standard seat contributes $20 and each Premium seat $100, capped at $500 for the whole team even on annual billing. Your seat bill and Duet limits stay the same."
       }
     },
     {
@@ -147,7 +155,7 @@
   "headline": "How much does Claude Duet cost?",
   "description": "Estimate Claude Duet plan costs for one person or a team. Compare Pro web and app checkout prices in your currency and see when annual billing saves money.",
   "inLanguage": "en",
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "author": {
     "@type": "Organization",
     "name": "DuetKit",
@@ -189,6 +197,7 @@
   "citation": [
     "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "https://claude.com/pricing",
+    "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans",
     "https://support.claude.com/en/articles/8325606-what-is-the-pro-plan",
     "https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs"
   ],
@@ -355,6 +364,7 @@
         <div class="res-big" id="res-monthly">$20<small> /mo</small></div>
         <div class="res-sub" id="res-sub">Billed monthly. Prices exclude tax.</div>
         <ul class="res-breakdown" id="res-breakdown"></ul>
+        <a hidden class="pool-link" id="price-pool" href="team-budget.html#api-credits" data-dk-event="api_pool_open" data-source="price_result">Check monthly API credits →</a>
         <a hidden class="btn btn-secondary memo-link" id="budget-link" data-dk-event="budget_open" data-source="price_result" href="team-budget.html">Draft a free approval memo →</a>
         <p class="res-note">Prices from claude.com/pricing, checked Dec 31, 2026. Claude Duet availability also depends on your paid plan's billing country. <a href="countries.html" style="color:#93c5fd;font-weight:700;">Check your country →</a></p>
       </aside>
@@ -531,6 +541,10 @@
         <div class="faq-a"><p>Claude Team requires 2 to 150 seats. You can mix Standard and Premium seats. Annual billing costs $240 per Standard seat and $1,200 per Premium seat up front. Both include Duet in supported billing countries if the organization has it on.</p></div>
       </details>
       <details>
+        <summary>Does every Claude Team member get $500 in API credits?</summary>
+        <div class="faq-a"><p>No. A Team owner can claim one shared monthly balance of <a href="https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans">Claude Platform API credits</a>. Each Standard seat contributes $20 and each Premium seat $100, capped at $500 for the whole team even on annual billing. Your seat bill and Duet limits stay the same. <a href="team-budget.html#api-credits" data-dk-event="api_pool_open" data-source="price_faq">Calculate the shared balance →</a></p></div>
+      </details>
+      <details>
         <summary>What happens if I hit my usage limit?</summary>
         <div class="faq-a"><p>Wait for it to reset, move to a higher plan, or turn on usage credits on paid plans to keep working at standard API rates. For Claude Duet specifically, the morning brief and check-ins pause until your limit resets; other routines continue only if usage credits are on. Limits are shared across Claude Chat, Claude Code and Claude Duet.</p></div>
       </details>
@@ -612,7 +626,7 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 DuetKit. Independent fan-made resource.</span>
-      <span>Last updated January 1, 2027 · Data checked December 31, 2026</span>
+      <span>Last updated January 2, 2027 · Data checked December 31, 2026</span>
     </div>
     <p class="footer-disclaimer">DuetKit is not affiliated with, endorsed by, or sponsored by Anthropic. Claude and Claude Duet are trademarks of Anthropic. Prices, availability and features can change — always confirm on official pages. We do not provide advice on circumventing regional availability. <a href="about.html" style="display:inline;font-size:inherit;">About &amp; sources</a> · <a href="privacy.html" style="display:inline;font-size:inherit;">Privacy policy</a> · <a href="contact.html" style="display:inline;font-size:inherit;">Contact</a> · <a href="developers.html" style="display:inline;font-size:inherit;">Developer API</a> · <a href="llms.txt" style="display:inline;font-size:inherit;">llms.txt</a> · <a href="agent.md" style="display:inline;font-size:inherit;">agent.md</a> · <a href="https://github.com/liangshisan-mu/duetkit" target="_blank" rel="noopener" style="display:inline;font-size:inherit;">GitHub</a>.</p>
   </div>
@@ -622,6 +636,14 @@
 <script>
 (function () {
   var mode = location.hash === "#team" ? "team" : "individual";
+  /* team-api-pool:start */
+  const teamApiCredits = {"standard_usd":20,"premium_usd":100,"cap_usd":500};
+  function teamApiPool(standard, premium) {
+    const { standard_usd, premium_usd, cap_usd } = teamApiCredits;
+    const subtotal = standard * standard_usd + premium * premium_usd;
+    return { subtotal, grant: Math.min(subtotal, cap_usd) };
+  }
+  /* team-api-pool:end */
   var plan = "pro";
   var indBill = "monthly";
   var teamBill = "monthly";
@@ -673,6 +695,8 @@
     var scenario = $("res-scenario"), badge = $("res-duet");
     var html = "";
     var link = $("budget-link");
+    var poolLink = $("price-pool");
+    poolLink.hidden = true;
     link.hidden = mode !== "team";
     if (mode === "team") {
       std = stdInput.valueAsNumber;
@@ -696,6 +720,9 @@
         return;
       }
       link.href = "team-budget.html#seats=" + std + "," + prem;
+      poolLink.href = link.getAttribute("href") + ",api-credits";
+      poolLink.textContent = "Monthly API credits if claimed · " + money(teamApiPool(std,prem).grant) + " →";
+      poolLink.hidden = false;
     }
 
     if (mode === "individual") {
