@@ -1,6 +1,6 @@
 # How to set up Claude Duet (iPhone, Android, Mac & web)
 
-> Source: https://duetkit.is-an.ai/guide.html · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
+> Source: https://duetkit.is-an.ai/guide.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Setup guide
 
@@ -8,7 +8,7 @@ Claude Duet setup guide
 
 Six steps from zero to your first morning brief. The whole process takes about ten minutes — most of it deciding which apps you trust an agent with.
 
-Updated January 1, 2027
+Updated January 2, 2027
 Based on Anthropic's official help center and December 10 launch notes
 
 ### Check you're eligible before paying
@@ -46,11 +46,11 @@ Know what you're granting. Connected apps give Duet context to read and draft; a
 
 ### Send your first task
 
-Good first tasks are small, repetitive and easy to verify. This one sets up a morning brief without letting Duet touch your inbox:
+This example reads your calendar and inbox and asks Duet to leave replies in draft. If you prefer to start with just a calendar, [try one brief in Cowork](https://duetkit.is-an.ai/vs-cowork.html#morning-brief).
 
 Every weekday at 7:30 AM, send me a short morning brief: 1) today's meetings with who and what preparation I need, 2) anything urgent in my inbox from the last 12 hours, 3) three open loops I said I'd follow up on. Keep it under 200 words. Don't send or reply to any emails — leave drafts for me to review.
 
-Once the brief is reliable, add one follow-up job or ask Duet to prepare a recurring weekly update in the Make tab. Start with one task, not ten.
+Check the first brief against the linked messages and calendar times before adding more work.
 
 ### Set boundaries, then review what it did
 

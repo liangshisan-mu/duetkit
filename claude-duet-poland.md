@@ -1,78 +1,52 @@
 # Is Claude Duet available in Poland?
 
-> Source: https://duetkit.is-an.ai/claude-duet-poland.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-poland.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / Poland
 
 Claude Duet availability
 
-Not yet. Claude Duet is not available for paid Claude plans billed in Poland, because it is part of the EEA — the 30-country block Anthropic has not opened yet. Here is what that means and what you can do now.
+Not yet. Duet is unavailable on plans billed in Poland. Anthropic has announced no launch date.
 
-Not yet
-UK, Switzerland & EEA block
-Official list checked December 31, 2026
+[Find Anthropic’s waitlist ↗](https://claude.com/product/claude-duet)
+[Find my billing country →](https://duetkit.is-an.ai/troubleshoot.html#billing-country)
+
+## How should I read Polska and Ukraine on separate bills?
+
+Polska (PL) is Poland. Ukraine (UA) has a separate entry with regional exclusions for Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions. A Ukrainian country code alone cannot establish access. Check the regional policy as well as the billing entry.
+
+[Check Poland and the Ukraine exceptions →](https://duetkit.is-an.ai/countries.html#compare=PL,UA)
+The [December 10 launch](https://claude.com/resources/articles/claude-duet-waitlist-lifted) ended the general queue for supported billing countries. Poland is in the European Economic Area through EU membership. Anthropic’s Duet restriction covers all 30 EEA countries. [Check EEA membership](https://www.efta.int/eea-relations-eu/eea-institutions-two-pillar-structure/eea-efta-states).
+
+Anthropic’s [access guide](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) directs people in Poland to the regional waitlist on the Duet product page. Joining the list does not activate Duet.
+
+Two subscriptions
+
+## Why might a colleague already have Duet?
+
+Check which account is open before upgrading. These examples use two existing subscriptions.
+
+### Personal Pro billed in Poland
+
+You can use Claude on this plan while Duet remains unavailable. For a web purchase, check your latest [Claude invoice](https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices). For an app subscription, check your Apple or Google Play receipt.
+
+[Check a Pro plan billed in Poland →](https://duetkit.is-an.ai/countries.html#country=PL&plan=pro)
+
+### Team workspace billed in the United States
+
+This workspace meets the Duet billing rule. An owner can check the [Team invoice](https://support.claude.com/en/articles/16607668-understanding-your-team-plan-invoices) and confirm whether Duet is enabled. A personal upgrade leaves the workspace unchanged.
+
+[Check the Team setting →](https://duetkit.is-an.ai/team.html)
+
 [Compare Poland and the United States →](https://duetkit.is-an.ai/countries.html#compare=PL,US)
+Your office address alone cannot settle either case. Claude’s [location and organisation rules](https://www.anthropic.com/legal/supported-regions) still apply.
 
-### Short answer: not yet
+## Need a morning brief while you wait?
 
-As of December 31, 2026, Claude Duet is not available for paid plans billed in Poland. Anthropic has not announced a date, but a regional waitlist is open on the official product page. A VPN does not change eligibility because Anthropic uses your plan's **billing country**.
+If your paid Claude account has [Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), you can test a calendar brief there. You choose the times and instructions for a scheduled report. Duet’s automatic check-ins stay unavailable.
 
-Why not?
-
-## Why Claude Duet isn't available in Poland yet
-
-It is a regional rule, not a bug in your account.
-
-### The official country list
-
-Claude Duet is available in 153 countries — but not for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Poland is one of the 30 EEA countries on that list. [Search the full list →](https://duetkit.is-an.ai/countries.html)
-
-### No launch date announced
-
-Anthropic says it is working to bring Claude Duet to these regions, but it has not given a date. A regional waitlist is open on the official product page — joining it does not unlock access today. Any “Poland launch date” claim without an official source is a guess.
-
-### What changes when you travel?
-
-Travelling does not change the country on your invoice. Claude also has [regional requirements](https://www.anthropic.com/legal/supported-regions) for your physical location and your organization.
-
-### It is not about your plan
-
-Upgrading to Pro, Max, Ultra or Team will not unlock Claude Duet while your plan is billed in Poland. The block is regional, so paying more does not change it.
-
-What now
-
-## What Poland users can do today
-
-Three practical options while Anthropic works on the region.
-
-### Join the regional waitlist
-
-Anthropic now offers a waitlist for the UK, Switzerland and the EEA on the official Claude Duet product page. Join it to hear when the region opens, and watch the help article for country-list changes. [Join the waitlist →](https://claude.com/product/claude-duet) [Help article →](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
-
-### Which other agents are available?
-
-Adults in Poland with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta also offers Muse with free usage for adults in Poland. Check each app before buying a second plan. [Check regional options and sources →](https://duetkit.is-an.ai/alternatives.html#eu)
-
-### Before you subscribe
-
-If you need Duet specifically, wait for Anthropic to list your billing country. A paid Claude subscription can include chat while Duet remains unavailable.
-
-Cost check
-
-## Claude prices and the access restriction in Poland
-
-These are reference prices for Claude subscriptions. No listed tier currently opens Duet for this billing country.
-
-| Plan | Monthly billing | Annual billing | Includes Claude Duet? |
-| --- | --- | --- | --- |
-| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | No — regional restriction |
-| **Claude Max** | $100 / month | — | No — regional restriction |
-| **Claude Ultra** | $200 / month | — | No — regional restriction |
-| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | No — regional restriction |
-| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | No — regional restriction |
-| **Claude Free** | $0 | — | **No** |
-
-Prices in US dollars before applicable taxes. Confirm your final amount on [claude.com/pricing](https://claude.com/pricing).
+[Try the morning brief prompt](https://duetkit.is-an.ai/vs-cowork.html#morning-brief)
+[Compare other options in Poland →](https://duetkit.is-an.ai/alternatives.html#eu)
 
 FAQ
 
@@ -80,16 +54,13 @@ FAQ
 
 Short answers checked against Anthropic's official help center on December 31, 2026.
 
-Is Claude Duet available in Poland?
-Not yet. Anthropic says Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA — and Poland is part of the European Economic Area (EEA). Claude Duet is available in 153 other countries.
+Can I use Duet with a Team seat billed in Poland?
+No. The billing restriction applies to both Standard and Premium seats. A workspace owner can confirm the billing country but cannot override the regional rule.
 
-When will Claude Duet be available in Poland?
-Anthropic has not announced a date. It says it is working to bring Claude Duet to these regions, and it now offers a regional waitlist on the official Claude Duet product page (claude.com/product/claude-duet) — join it to hear when access opens.
+Does seeing the Duet app in Poland confirm access?
+An app listing shows where the app is offered. Check the subscription on the account you use for Duet. If a receipt omits the country, ask Claude support to confirm it.
 
-Does a VPN make Claude Duet available in Poland?
-No. Eligibility follows the country your paid Claude plan is billed in, so a VPN or a different app store does not change it. DuetKit does not provide advice on circumventing regional availability.
-
-What can I use in Poland instead of Claude Duet?
+Which other assistants can I try in Poland?
 Adults in Poland with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta also offers Muse with free usage for adults in Poland. Check each app before buying a second plan.
 
 More: [cost calculator](https://duetkit.is-an.ai/pricing.html) · [is Claude Duet free?](https://duetkit.is-an.ai/free.html) · [troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) · [usage limits](https://duetkit.is-an.ai/limits.html) · [alternatives](https://duetkit.is-an.ai/alternatives.html)
@@ -103,10 +74,3 @@ Same question, different billing country — or [search all 249 countries](https
 [Claude Duet in the United States](https://duetkit.is-an.ai/claude-duet-united-states.html)
 [Claude Duet in Germany](https://duetkit.is-an.ai/claude-duet-germany.html)
 [Claude Duet in Sweden](https://duetkit.is-an.ai/claude-duet-sweden.html)
-
-## Compare the always-on agents you can use in Poland
-
-OpenAI Dots, Meta Muse, Grok Bot and Claude Duet — price, countries, platforms and safeguards, side by side.
-
-[See alternatives](https://duetkit.is-an.ai/alternatives.html)
-[Full comparison](https://duetkit.is-an.ai/compare.html)

@@ -67,7 +67,7 @@ When citing DuetKit, name the page and checked date, for example: DuetKit, "Clau
 - [What is Claude Duet?](https://duetkit.is-an.ai/what-is-claude-duet.html): plain-English explanation, how it works and costs
 - [Claude Duet device requirements](https://duetkit.is-an.ai/app.html): iPhone, iPad, Android and Mac checks, store availability and Windows web access
 - [Download and login](https://duetkit.is-an.ai/download.html): direct App Store and Google Play listings, official Mac installation instructions and browser sign-in
-- [Claude Duet vs Claude Cowork](https://duetkit.is-an.ai/vs-cowork.html): proactive app monitoring vs task-based deliverables and local files
+- [Claude Duet vs Claude Cowork](https://duetkit.is-an.ai/vs-cowork.html) compares access, devices and permissions. [Try a single calendar brief](https://duetkit.is-an.ai/vs-cowork.html#morning-brief) in Cowork with no inbox connection.
 - [Claude Duet review](https://duetkit.is-an.ai/review.html): documentation-based review, limits, and who should pay for Pro
 - [Is Claude Duet free?](https://duetkit.is-an.ai/free.html): Free-plan rules and the cheapest legitimate route
 - [Troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) covers seven checks when Claude Duet is missing.

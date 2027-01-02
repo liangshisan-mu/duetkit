@@ -6,7 +6,7 @@
 
 Claude Duet availability
 
-Yes. the United States is on Anthropic's official list of 153 countries where Claude Duet is available. Check your plan, the cost and the steps to turn it on.
+Yes. The United States is on Anthropic's official list of 153 countries where Claude Duet is available. Check your plan, the cost and the steps to turn it on.
 
 Available
 153-country official list
@@ -83,7 +83,7 @@ FAQ
 Short answers checked against Anthropic's official help center on December 31, 2026.
 
 Is Claude Duet available in the United States?
-Yes. the United States is on Anthropic's official 153-country list, so Claude Duet is available to paid Claude Pro, Max, Ultra and Team plans billed in the United States. There is no waitlist or invite code as of December 10, 2026.
+Yes. The United States is on Anthropic's official 153-country list, so Claude Duet is available to paid Claude Pro, Max, Ultra and Team plans billed in the United States. There is no waitlist or invite code as of December 10, 2026.
 
 How much does Claude Duet cost in the United States?
 Claude Duet has no separate fee — it is included with a paid plan. Claude Pro is $20 per month or $200 up front for a year. Max is $100 per month and Ultra is $200 per month. A Team Standard seat is $25 per month or $240 up front for a year ($20 per month). Team has a two-seat minimum. Prices are quoted in US dollars and local tax may apply.

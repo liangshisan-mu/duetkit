@@ -1,78 +1,51 @@
 # Is Claude Duet available in Portugal?
 
-> Source: https://duetkit.is-an.ai/claude-duet-portugal.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-portugal.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / Portugal
 
 Claude Duet availability
 
-Not yet. Claude Duet is not available for paid Claude plans billed in Portugal, because it is part of the EEA — the 30-country block Anthropic has not opened yet. Here is what that means and what you can do now.
+Not yet. Duet is unavailable on plans billed in Portugal. Anthropic has announced no launch date.
 
-Not yet
-UK, Switzerland & EEA block
-Official list checked December 31, 2026
+[Find Anthropic’s waitlist ↗](https://claude.com/product/claude-duet)
+[Find my billing country →](https://duetkit.is-an.ai/troubleshoot.html#billing-country)
+
+## Can I tell the billing country from a receipt written in Portuguese?
+
+Look for Portugal (PT) or Brazil (BR) in the country field. A Brazilian bill can meet the Duet country requirement. A bill from Portugal falls under the EEA restriction. If the receipt only shows a price, confirm the country with support before drawing a conclusion.
+
 [Compare Portugal and Brazil →](https://duetkit.is-an.ai/countries.html#compare=PT,BR)
+The [December 10 launch](https://claude.com/resources/articles/claude-duet-waitlist-lifted) ended the general queue for supported billing countries. Portugal is in the European Economic Area through EU membership. Anthropic’s Duet restriction covers all 30 EEA countries. [Check EEA membership](https://www.efta.int/eea-relations-eu/eea-institutions-two-pillar-structure/eea-efta-states).
 
-### Short answer: not yet
+Anthropic’s [access guide](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) directs people in Portugal to the regional waitlist on the Duet product page. Joining the list does not activate Duet.
 
-As of December 31, 2026, Claude Duet is not available for paid plans billed in Portugal. Anthropic has not announced a date, but a regional waitlist is open on the official product page. A VPN does not change eligibility because Anthropic uses your plan's **billing country**.
+Two subscriptions
 
-Why not?
+## Why might a colleague already have Duet?
 
-## Why Claude Duet isn't available in Portugal yet
+Check which account is open before upgrading. These examples use two existing subscriptions.
 
-It is a regional rule, not a bug in your account.
+### Personal Pro billed in Portugal
 
-### The official country list
+You can use Claude on this plan while Duet remains unavailable. For a web purchase, check your latest [Claude invoice](https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices). For an app subscription, check your Apple or Google Play receipt.
 
-Claude Duet is available in 153 countries — but not for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Portugal is one of the 30 EEA countries on that list. [Search the full list →](https://duetkit.is-an.ai/countries.html)
+[Check a Pro plan billed in Portugal →](https://duetkit.is-an.ai/countries.html#country=PT&plan=pro)
 
-### No launch date announced
+### Team workspace billed in Brazil
 
-Anthropic says it is working to bring Claude Duet to these regions, but it has not given a date. A regional waitlist is open on the official product page — joining it does not unlock access today. Any “Portugal launch date” claim without an official source is a guess.
+This workspace meets the Duet billing rule. An owner can check the [Team invoice](https://support.claude.com/en/articles/16607668-understanding-your-team-plan-invoices) and confirm whether Duet is enabled. A personal upgrade leaves the workspace unchanged.
 
-### What changes when you travel?
+[Check the Team setting →](https://duetkit.is-an.ai/team.html)
 
-Travelling does not change the country on your invoice. Claude also has [regional requirements](https://www.anthropic.com/legal/supported-regions) for your physical location and your organization.
+Your office address alone cannot settle either case. Claude’s [location and organisation rules](https://www.anthropic.com/legal/supported-regions) still apply.
 
-### It is not about your plan
+## Need a morning brief while you wait?
 
-Upgrading to Pro, Max, Ultra or Team will not unlock Claude Duet while your plan is billed in Portugal. The block is regional, so paying more does not change it.
+If your paid Claude account has [Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), you can test a calendar brief there. You choose the times and instructions for a scheduled report. Duet’s automatic check-ins stay unavailable.
 
-What now
-
-## What Portugal users can do today
-
-Three practical options while Anthropic works on the region.
-
-### Join the regional waitlist
-
-Anthropic now offers a waitlist for the UK, Switzerland and the EEA on the official Claude Duet product page. Join it to hear when the region opens, and watch the help article for country-list changes. [Join the waitlist →](https://claude.com/product/claude-duet) [Help article →](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
-
-### Which other agents are available?
-
-Adults in Portugal with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta also offers Muse with free usage for adults in Portugal. Check each app before buying a second plan. [Check regional options and sources →](https://duetkit.is-an.ai/alternatives.html#eu)
-
-### Before you subscribe
-
-If you need Duet specifically, wait for Anthropic to list your billing country. A paid Claude subscription can include chat while Duet remains unavailable.
-
-Cost check
-
-## Claude prices and the access restriction in Portugal
-
-These are reference prices for Claude subscriptions. No listed tier currently opens Duet for this billing country.
-
-| Plan | Monthly billing | Annual billing | Includes Claude Duet? |
-| --- | --- | --- | --- |
-| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | No — regional restriction |
-| **Claude Max** | $100 / month | — | No — regional restriction |
-| **Claude Ultra** | $200 / month | — | No — regional restriction |
-| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | No — regional restriction |
-| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | No — regional restriction |
-| **Claude Free** | $0 | — | **No** |
-
-Prices in US dollars before applicable taxes. Confirm your final amount on [claude.com/pricing](https://claude.com/pricing).
+[Try the morning brief prompt](https://duetkit.is-an.ai/vs-cowork.html#morning-brief)
+[Compare other options in Portugal →](https://duetkit.is-an.ai/alternatives.html#eu)
 
 FAQ
 
@@ -80,16 +53,13 @@ FAQ
 
 Short answers checked against Anthropic's official help center on December 31, 2026.
 
-Is Claude Duet available in Portugal?
-Not yet. Anthropic says Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA — and Portugal is part of the European Economic Area (EEA). Claude Duet is available in 153 other countries.
+Can I use Duet with a Team seat billed in Portugal?
+No. The billing restriction applies to both Standard and Premium seats. A workspace owner can confirm the billing country but cannot override the regional rule.
 
-When will Claude Duet be available in Portugal?
-Anthropic has not announced a date. It says it is working to bring Claude Duet to these regions, and it now offers a regional waitlist on the official Claude Duet product page (claude.com/product/claude-duet) — join it to hear when access opens.
+Does seeing the Duet app in Portugal confirm access?
+An app listing shows where the app is offered. Check the subscription on the account you use for Duet. If a receipt omits the country, ask Claude support to confirm it.
 
-Does a VPN make Claude Duet available in Portugal?
-No. Eligibility follows the country your paid Claude plan is billed in, so a VPN or a different app store does not change it. DuetKit does not provide advice on circumventing regional availability.
-
-What can I use in Portugal instead of Claude Duet?
+Which other assistants can I try in Portugal?
 Adults in Portugal with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta also offers Muse with free usage for adults in Portugal. Check each app before buying a second plan.
 
 More: [cost calculator](https://duetkit.is-an.ai/pricing.html) · [is Claude Duet free?](https://duetkit.is-an.ai/free.html) · [troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) · [usage limits](https://duetkit.is-an.ai/limits.html) · [alternatives](https://duetkit.is-an.ai/alternatives.html)
@@ -103,10 +73,3 @@ Same question, different billing country — or [search all 249 countries](https
 [Claude Duet in Brazil](https://duetkit.is-an.ai/claude-duet-brazil.html)
 [Claude Duet in Spain](https://duetkit.is-an.ai/claude-duet-spain.html)
 [Claude Duet in France](https://duetkit.is-an.ai/claude-duet-france.html)
-
-## Compare the always-on agents you can use in Portugal
-
-OpenAI Dots, Meta Muse, Grok Bot and Claude Duet — price, countries, platforms and safeguards, side by side.
-
-[See alternatives](https://duetkit.is-an.ai/alternatives.html)
-[Full comparison](https://duetkit.is-an.ai/compare.html)

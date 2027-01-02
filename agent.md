@@ -29,6 +29,7 @@ DuetKit is **unofficial** and not affiliated with Anthropic. It does not give VP
 | After the Duet credit | https://duetkit.is-an.ai/limits.html#after-credit | The promotion cannot enable paid usage. Explain the separate controls for paid usage credits, automatic top-ups, Team spending and scheduled Duet work. |
 | Agent comparison | https://duetkit.is-an.ai/compare.html | Duet, ChatGPT dots, Meta Muse and Grok Bot plans, a sample brief and source links. Personal Gemini agent and business rollout are covered separately. |
 | Regional alternatives | https://duetkit.is-an.ai/alternatives.html#regions | Check the UK (#uk), EU (#eu), Iceland, Liechtenstein and Norway (#eea-efta), or Switzerland (#switzerland). Meta’s EU and UK announcements cover adults there. Do not infer availability in other EEA countries or Switzerland. |
+| Morning brief without Duet | https://duetkit.is-an.ai/vs-cowork.html#morning-brief | One Google Calendar prompt for a Cowork account with access. Copying the prompt starts nothing. December’s Duet credit excludes Cowork sessions. |
 
 ## Key facts (as of December 31, 2026)
 

@@ -1,84 +1,55 @@
 # Is Claude Duet available in the United Kingdom?
 
-> Source: https://duetkit.is-an.ai/claude-duet-united-kingdom.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-united-kingdom.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / United Kingdom
 
 Claude Duet availability
 
-Not yet. Claude Duet is not available for paid Claude plans billed in the UK. Anthropic names the UK alongside the EEA and Switzerland as regions it has not opened yet. Here is what that means and what UK users can do now.
+Not yet. Duet is unavailable on UK-billed Pro, Max, Ultra and Team plans. There’s no announced UK release date.
 
-Not yet
-UK, Switzerland & EEA block
-Official list checked December 31, 2026
-[Compare the United Kingdom and the United States →](https://duetkit.is-an.ai/countries.html#compare=GB,US)
+[Find Anthropic’s waitlist ↗](https://claude.com/product/claude-duet)
+[Find my billing country →](https://duetkit.is-an.ai/troubleshoot.html#billing-country)
 
-### Short answer: not yet
+## Why does Anthropic say the waitlist is over?
 
-As of December 31, 2026, Claude Duet is not available for paid plans billed in the United Kingdom. Anthropic has not announced a date, but a regional waitlist is open on the official product page. A VPN does not change eligibility because Anthropic uses your plan's **billing country**.
+The [December 10 launch](https://claude.com/resources/articles/claude-duet-waitlist-lifted) ended the general queue for supported billing countries. The UK is outside the EEA. Anthropic lists it separately among the places still waiting for Duet.
 
-## Does the EEA rule explain your bill?
+Anthropic’s [access guide](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) directs people in the UK to the regional waitlist on the Duet product page. Joining the list does not activate Duet.
 
-Anthropic names the United Kingdom separately from the EEA. If your paid invoice lists the United Kingdom, moving from Pro to Max or buying extra Team seats will not open Duet. If Duet is the only reason to buy, wait for official availability before committing to an annual plan.
+## Does a Jersey receipt count as UK billing?
 
-[Check the official regional waitlist](https://claude.com/product/claude-duet) · [Verify with Anthropic](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+A receipt that says United Kingdom is covered by the UK restriction. If it says Jersey, the Duet list has no separate Jersey entry. Ask Claude support which country applies to that subscription before paying for an upgrade.
 
-Why not?
+[Compare UK and Jersey entries →](https://duetkit.is-an.ai/countries.html#compare=GB,JE)
 
-## Why Claude Duet isn't available in the United Kingdom yet
+Two subscriptions
 
-It is a regional rule, not a bug in your account.
+## Why might a colleague already have Duet?
 
-### The official country list
+Check which account is open before upgrading. These examples use two existing subscriptions.
 
-Claude Duet is available in 153 countries — but not for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). The UK is named separately by Anthropic alongside those regions. [Search the full list →](https://duetkit.is-an.ai/countries.html)
+### Personal Pro billed in the UK
 
-### No launch date announced
+You can use Claude on this plan while Duet remains unavailable. For a web purchase, check your latest [Claude invoice](https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices). For an app subscription, check your Apple or Google Play receipt.
 
-Anthropic says it is working to bring Claude Duet to these regions, but it has not given a date. A regional waitlist is open on the official product page — joining it does not unlock access today. Any “the United Kingdom launch date” claim without an official source is a guess.
+[Check a Pro plan billed in the UK →](https://duetkit.is-an.ai/countries.html#country=GB&plan=pro)
 
-### What changes when you travel?
+### Team workspace billed in the United States
 
-Travelling does not change the country on your invoice. Claude also has [regional requirements](https://www.anthropic.com/legal/supported-regions) for your physical location and your organization.
+This workspace meets the Duet billing rule. An owner can check the [Team invoice](https://support.claude.com/en/articles/16607668-understanding-your-team-plan-invoices) and confirm whether Duet is enabled. A personal upgrade leaves the workspace unchanged.
 
-### It is not about your plan
+[Check the Team setting →](https://duetkit.is-an.ai/team.html)
 
-Upgrading to Pro, Max, Ultra or Team will not unlock Claude Duet while your plan is billed in the United Kingdom. The block is regional, so paying more does not change it.
+[Compare the UK and the United States →](https://duetkit.is-an.ai/countries.html#compare=GB,US)
+Your office address alone cannot settle either case. Claude’s [location and organisation rules](https://www.anthropic.com/legal/supported-regions) still apply.
 
-What now
+## Need a morning brief while you wait?
 
-## What the United Kingdom users can do today
+For example, you could ask for your first two meetings in London time and one preparation step for each. If your paid Claude account has [Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), you can test a calendar brief there. You choose the times and instructions for a scheduled report. Duet’s automatic check-ins stay unavailable.
 
-Three practical options while Anthropic works on the region.
-
-### Join the regional waitlist
-
-Anthropic now offers a waitlist for the UK, Switzerland and the EEA on the official Claude Duet product page. Join it to hear when the region opens, and watch the help article for country-list changes. [Join the waitlist →](https://claude.com/product/claude-duet) [Help article →](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
-
-### Which other agents are available?
-
-Adults in the United Kingdom with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta also offers Muse with free usage for adults in the United Kingdom. Check each app before buying a second plan. [Check regional options and sources →](https://duetkit.is-an.ai/alternatives.html#uk)
-
-### Before you subscribe
-
-If you need Duet specifically, wait for Anthropic to list your billing country. A paid Claude subscription can include chat while Duet remains unavailable.
-
-Cost check
-
-## Claude prices and the access restriction in the United Kingdom
-
-These are reference prices for Claude subscriptions. No listed tier currently opens Duet for this billing country.
-
-| Plan | Monthly billing | Annual billing | Includes Claude Duet? |
-| --- | --- | --- | --- |
-| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | No — regional restriction |
-| **Claude Max** | $100 / month | — | No — regional restriction |
-| **Claude Ultra** | $200 / month | — | No — regional restriction |
-| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | No — regional restriction |
-| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | No — regional restriction |
-| **Claude Free** | $0 | — | **No** |
-
-Prices in US dollars before applicable taxes. Confirm your final amount on [claude.com/pricing](https://claude.com/pricing).
+[Try the morning brief prompt](https://duetkit.is-an.ai/vs-cowork.html#morning-brief)
+[Compare other options in the UK →](https://duetkit.is-an.ai/alternatives.html#uk)
 
 FAQ
 
@@ -86,16 +57,13 @@ FAQ
 
 Short answers checked against Anthropic's official help center on December 31, 2026.
 
-Is Claude Duet available in the United Kingdom?
-Not yet. Anthropic says Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA — and the UK is named separately alongside the EEA and Switzerland. Claude Duet is available in 153 other countries.
+Can I use Duet with a Team seat billed in the UK?
+No. The billing restriction applies to both Standard and Premium seats. A workspace owner can confirm the billing country but cannot override the regional rule.
 
-When will Claude Duet be available in the United Kingdom?
-Anthropic has not announced a date. It says it is working to bring Claude Duet to these regions, and it now offers a regional waitlist on the official Claude Duet product page (claude.com/product/claude-duet) — join it to hear when access opens.
+Does seeing the Duet app in the UK confirm access?
+An app listing shows where the app is offered. Check the subscription on the account you use for Duet. If a receipt omits the country, ask Claude support to confirm it.
 
-Does a VPN make Claude Duet available in the United Kingdom?
-No. Eligibility follows the country your paid Claude plan is billed in, so a VPN or a different app store does not change it. DuetKit does not provide advice on circumventing regional availability.
-
-What can I use in the United Kingdom instead of Claude Duet?
+Which other assistants can I try in the UK?
 Adults in the United Kingdom with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta also offers Muse with free usage for adults in the United Kingdom. Check each app before buying a second plan.
 
 More: [cost calculator](https://duetkit.is-an.ai/pricing.html) · [is Claude Duet free?](https://duetkit.is-an.ai/free.html) · [troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) · [usage limits](https://duetkit.is-an.ai/limits.html) · [alternatives](https://duetkit.is-an.ai/alternatives.html)
@@ -109,10 +77,3 @@ Same question, different billing country — or [search all 249 countries](https
 [Claude Duet in the United States](https://duetkit.is-an.ai/claude-duet-united-states.html)
 [Claude Duet in Ireland](https://duetkit.is-an.ai/claude-duet-ireland.html)
 [Claude Duet in Canada](https://duetkit.is-an.ai/claude-duet-canada.html)
-
-## Compare the always-on agents you can use in the United Kingdom
-
-OpenAI Dots, Meta Muse, Grok Bot and Claude Duet — price, countries, platforms and safeguards, side by side.
-
-[See alternatives](https://duetkit.is-an.ai/alternatives.html)
-[Full comparison](https://duetkit.is-an.ai/compare.html)

@@ -1,84 +1,52 @@
 # Is Claude Duet available in Switzerland?
 
-> Source: https://duetkit.is-an.ai/claude-duet-switzerland.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/claude-duet-switzerland.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Countries](https://duetkit.is-an.ai/countries.html) / Switzerland
 
 Claude Duet availability
 
-Not yet. Claude Duet is not available for paid Claude plans billed in Switzerland. Anthropic names Switzerland alongside the UK and the EEA as regions it has not opened yet. Here is what that means and what Swiss users can do now.
+Not yet. Duet is unavailable on plans billed in Switzerland. Anthropic has announced no launch date.
 
-Not yet
-UK, Switzerland & EEA block
-Official list checked December 31, 2026
+[Find Anthropic’s waitlist ↗](https://claude.com/product/claude-duet)
+[Find my billing country →](https://duetkit.is-an.ai/troubleshoot.html#billing-country)
+
+## Is Suisse the same billing country as Schweiz?
+
+Yes. Suisse, Schweiz and Svizzera all mean Switzerland (CH). A French-language receipt marked Suisse follows the Swiss restriction. France (FR) has a separate EEA restriction. A more expensive plan would leave either restriction in place.
+
+[Check Switzerland and France →](https://duetkit.is-an.ai/countries.html#compare=CH,FR)
+The [December 10 launch](https://claude.com/resources/articles/claude-duet-waitlist-lifted) ended the general queue for supported billing countries. Switzerland is an EFTA member outside the EEA. Anthropic names Switzerland separately in the Duet restriction. [Check EEA membership](https://www.efta.int/eea-relations-eu/eea-institutions-two-pillar-structure/eea-efta-states).
+
+Anthropic’s [access guide](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) directs people in Switzerland to the regional waitlist on the Duet product page. Joining the list does not activate Duet.
+
+Two subscriptions
+
+## Why might a colleague already have Duet?
+
+Check which account is open before upgrading. These examples use two existing subscriptions.
+
+### Personal Pro billed in Switzerland
+
+You can use Claude on this plan while Duet remains unavailable. For a web purchase, check your latest [Claude invoice](https://support.claude.com/en/articles/16607638-understanding-your-pro-max-or-ultra-plan-invoices). For an app subscription, check your Apple or Google Play receipt.
+
+[Check a Pro plan billed in Switzerland →](https://duetkit.is-an.ai/countries.html#country=CH&plan=pro)
+
+### Team workspace billed in the United States
+
+This workspace meets the Duet billing rule. An owner can check the [Team invoice](https://support.claude.com/en/articles/16607668-understanding-your-team-plan-invoices) and confirm whether Duet is enabled. A personal upgrade leaves the workspace unchanged.
+
+[Check the Team setting →](https://duetkit.is-an.ai/team.html)
+
 [Compare Switzerland and the United States →](https://duetkit.is-an.ai/countries.html#compare=CH,US)
+Your office address alone cannot settle either case. Claude’s [location and organisation rules](https://www.anthropic.com/legal/supported-regions) still apply.
 
-### Short answer: not yet
+## Need a morning brief while you wait?
 
-As of December 31, 2026, Claude Duet is not available for paid plans billed in Switzerland. Anthropic has not announced a date, but a regional waitlist is open on the official product page. A VPN does not change eligibility because Anthropic uses your plan's **billing country**.
+If your paid Claude account has [Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), you can test a calendar brief there. You choose the times and instructions for a scheduled report. Duet’s automatic check-ins stay unavailable.
 
-## Does the EEA rule explain your bill?
-
-Anthropic names Switzerland separately from the EEA. If your paid invoice lists Switzerland, moving from Pro to Max or buying extra Team seats will not open Duet. If Duet is the only reason to buy, wait for official availability before committing to an annual plan.
-
-[Check the official regional waitlist](https://claude.com/product/claude-duet) · [Verify with Anthropic](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
-
-Why not?
-
-## Why Claude Duet isn't available in Switzerland yet
-
-It is a regional rule, not a bug in your account.
-
-### The official country list
-
-Claude Duet is available in 153 countries — but not for paid plans billed in the UK, Switzerland or the EEA (all 27 EU countries plus Iceland, Liechtenstein and Norway). Switzerland is named separately by Anthropic alongside those regions. [Search the full list →](https://duetkit.is-an.ai/countries.html)
-
-### No launch date announced
-
-Anthropic says it is working to bring Claude Duet to these regions, but it has not given a date. A regional waitlist is open on the official product page — joining it does not unlock access today. Any “Switzerland launch date” claim without an official source is a guess.
-
-### What changes when you travel?
-
-Travelling does not change the country on your invoice. Claude also has [regional requirements](https://www.anthropic.com/legal/supported-regions) for your physical location and your organization.
-
-### It is not about your plan
-
-Upgrading to Pro, Max, Ultra or Team will not unlock Claude Duet while your plan is billed in Switzerland. The block is regional, so paying more does not change it.
-
-What now
-
-## What Switzerland users can do today
-
-Three practical options while Anthropic works on the region.
-
-### Join the regional waitlist
-
-Anthropic now offers a waitlist for the UK, Switzerland and the EEA on the official Claude Duet product page. Join it to hear when the region opens, and watch the help article for country-list changes. [Join the waitlist →](https://claude.com/product/claude-duet) [Help article →](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
-
-### Which other agents are available?
-
-Adults in Switzerland with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta’s EU and UK announcements do not confirm Muse access in Switzerland. [Check regional options and sources →](https://duetkit.is-an.ai/alternatives.html#switzerland)
-
-### Before you subscribe
-
-If you need Duet specifically, wait for Anthropic to list your billing country. A paid Claude subscription can include chat while Duet remains unavailable.
-
-Cost check
-
-## Claude prices and the access restriction in Switzerland
-
-These are reference prices for Claude subscriptions. No listed tier currently opens Duet for this billing country.
-
-| Plan | Monthly billing | Annual billing | Includes Claude Duet? |
-| --- | --- | --- | --- |
-| **Claude Pro** | $20 / month | $17 / month ($200 upfront) | No — regional restriction |
-| **Claude Max** | $100 / month | — | No — regional restriction |
-| **Claude Ultra** | $200 / month | — | No — regional restriction |
-| **Claude Team Standard** | $25 / seat / month | $20 / seat / month | No — regional restriction |
-| **Claude Team Premium** | $125 / seat / month | $100 / seat / month | No — regional restriction |
-| **Claude Free** | $0 | — | **No** |
-
-Prices in US dollars before applicable taxes. Confirm your final amount on [claude.com/pricing](https://claude.com/pricing).
+[Try the morning brief prompt](https://duetkit.is-an.ai/vs-cowork.html#morning-brief)
+[Compare other options in Switzerland →](https://duetkit.is-an.ai/alternatives.html#switzerland)
 
 FAQ
 
@@ -86,16 +54,13 @@ FAQ
 
 Short answers checked against Anthropic's official help center on December 31, 2026.
 
-Is Claude Duet available in Switzerland?
-Not yet. Anthropic says Claude Duet is not available for paid plans billed in the UK, Switzerland or the EEA — and Switzerland is named separately alongside the UK and the EEA. Claude Duet is available in 153 other countries.
+Can I use Duet with a Team seat billed in Switzerland?
+No. The billing restriction applies to both Standard and Premium seats. A workspace owner can confirm the billing country but cannot override the regional rule.
 
-When will Claude Duet be available in Switzerland?
-Anthropic has not announced a date. It says it is working to bring Claude Duet to these regions, and it now offers a regional waitlist on the official Claude Duet product page (claude.com/product/claude-duet) — join it to hear when access opens.
+Does seeing the Duet app in Switzerland confirm access?
+An app listing shows where the app is offered. Check the subscription on the account you use for Duet. If a receipt omits the country, ask Claude support to confirm it.
 
-Does a VPN make Claude Duet available in Switzerland?
-No. Eligibility follows the country your paid Claude plan is billed in, so a VPN or a different app store does not change it. DuetKit does not provide advice on circumventing regional availability.
-
-What can I use in Switzerland instead of Claude Duet?
+Which other assistants can I try in Switzerland?
 Adults in Switzerland with eligible ChatGPT Plus or Pro accounts can use OpenAI dots. Meta’s EU and UK announcements do not confirm Muse access in Switzerland.
 
 More: [cost calculator](https://duetkit.is-an.ai/pricing.html) · [is Claude Duet free?](https://duetkit.is-an.ai/free.html) · [troubleshooting](https://duetkit.is-an.ai/troubleshoot.html) · [usage limits](https://duetkit.is-an.ai/limits.html) · [alternatives](https://duetkit.is-an.ai/alternatives.html)
@@ -109,10 +74,3 @@ Same question, different billing country — or [search all 249 countries](https
 [Claude Duet in the United States](https://duetkit.is-an.ai/claude-duet-united-states.html)
 [Claude Duet in Germany](https://duetkit.is-an.ai/claude-duet-germany.html)
 [Claude Duet in France](https://duetkit.is-an.ai/claude-duet-france.html)
-
-## Compare the always-on agents you can use in Switzerland
-
-OpenAI Dots, Meta Muse, Grok Bot and Claude Duet — price, countries, platforms and safeguards, side by side.
-
-[See alternatives](https://duetkit.is-an.ai/alternatives.html)
-[Full comparison](https://duetkit.is-an.ai/compare.html)

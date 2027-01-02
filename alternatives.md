@@ -1,6 +1,6 @@
 # Claude Duet alternatives in the UK, EEA and Switzerland
 
-> Source: https://duetkit.is-an.ai/alternatives.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/alternatives.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / [Guides](https://duetkit.is-an.ai/guides.html) / Alternatives
 
@@ -65,11 +65,11 @@ In the UK or EU, ask Muse for a shortlist of repair shops with Saturday hours an
 
 [What Muse can do ↗](https://ai.meta.com/muse/)
 
-### Make a spreadsheet or a report
+### Get a weekday briefing in Claude
 
-Look for Cowork on your existing paid Claude plan. It can run a scheduled task in the cloud. Work with local folders needs the Mac or Windows desktop app open and connected.
+If you already have Cowork, ask for your next two meetings and any overlap. Test a single brief before you decide whether to repeat it.
 
-[See when to use Cowork →](https://duetkit.is-an.ai/vs-cowork.html)
+[Try a calendar brief →](https://duetkit.is-an.ai/vs-cowork.html#morning-brief)
 
 ### Divide work among several bots
 

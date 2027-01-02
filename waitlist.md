@@ -1,6 +1,6 @@
 # Who still needs the Claude Duet waitlist?
 
-> Source: https://duetkit.is-an.ai/waitlist.html · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
+> Source: https://duetkit.is-an.ai/waitlist.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Regional waitlist
 
@@ -72,6 +72,8 @@ As of December 31, 2026, [Anthropic’s access guide](https://support.claude.com
 
 [Open Anthropic’s Duet page](https://claude.com/product/claude-duet)
 [Check country list](https://duetkit.is-an.ai/countries.html)
+
+Already paying for Claude? [See a UK billing example](https://duetkit.is-an.ai/claude-duet-united-kingdom.html) or [try a morning brief in Cowork](https://duetkit.is-an.ai/vs-cowork.html#morning-brief) while you wait.
 
 ### Watch out for "invite code" offers
 
