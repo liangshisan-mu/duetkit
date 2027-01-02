@@ -60,7 +60,7 @@ The host is a static object store. Only the documented paths return data; unknow
 
 ## For AI agents
 
-- Preview the three Agent Skills: https://duetkit.is-an.ai/developers.html#skills
+- Preview the three Agent Skills or download individual ZIPs for Claude: https://duetkit.is-an.ai/developers.html#skills
 - List them without installing any skills: `npx skills add https://duetkit.is-an.ai --list`
 - Agent quick reference: https://duetkit.is-an.ai/agent.md
 - Page index: https://duetkit.is-an.ai/llms.txt

@@ -16,7 +16,7 @@
 ## Agent discovery
 
 - [Agent quick reference](https://duetkit.is-an.ai/agent.md)
-- [Preview the three Agent Skills](https://duetkit.is-an.ai/developers.html#skills)
+- [Preview the three Agent Skills or download individual ZIPs for Claude](https://duetkit.is-an.ai/developers.html#skills)
 - [Agent Skills index](https://duetkit.is-an.ai/.well-known/agent-skills/index.json)
 - [AI Catalog manifest](https://duetkit.is-an.ai/.well-known/ai-catalog.json)
 - [ARD manifest](https://duetkit.is-an.ai/.well-known/ard.json)

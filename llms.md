@@ -85,7 +85,7 @@ When citing DuetKit, name the page and checked date, for example: DuetKit, "Clau
 - [OpenAPI 3.1 contract](https://duetkit.is-an.ai/openapi.json): schemas for /api/countries.json and /api/pricing.json (no authentication)
 - [API reference in Markdown](https://duetkit.is-an.ai/api.md): endpoints, status values, quickstart
 - [API section llms.txt](https://duetkit.is-an.ai/api/llms.txt): modular index for the API section
-- [Read the three Agent Skills](https://duetkit.is-an.ai/developers.html#skills): billing country checks, mixed-seat budgets, setup and limits. Includes a list-only CLI preview.
+- [Preview or download three Agent Skills](https://duetkit.is-an.ai/developers.html#skills): billing country checks, mixed-seat budgets, setup and limits. Includes individual ZIPs for Claude and a list-only CLI preview.
 - [Agent Skills index](https://duetkit.is-an.ai/.well-known/agent-skills/index.json): country availability, pricing and guide skills. [The same files on GitHub](https://github.com/liangshisan-mu/duetkit/tree/main/skills).
 - [AI Catalog manifest](https://duetkit.is-an.ai/.well-known/ai-catalog.json) and [ARD manifest](https://duetkit.is-an.ai/.well-known/ard.json)
 - [AGENTS.md](https://duetkit.is-an.ai/AGENTS.md): build rules for coding agents working on the public repo (https://github.com/liangshisan-mu/duetkit)

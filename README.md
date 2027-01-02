@@ -29,6 +29,8 @@ The checks and cost calculations run in your browser. No sign-up, no email wall,
 
 [Read the skills and check the examples](https://duetkit.is-an.ai/developers.html?utm_source=github&utm_medium=referral&utm_campaign=readme#skills). Each folder under `skills/` contains a single Markdown file with public sources and steps for a specific question. The [website discovery index](https://duetkit.is-an.ai/.well-known/agent-skills/index.json) provides the same three files.
 
+**Using Claude without a terminal?** [Choose an individual ZIP and see the upload steps](https://duetkit.is-an.ai/developers.html?utm_source=github&utm_medium=referral&utm_campaign=readme#skills). Review the Markdown and its links first. Each ZIP contains one skill. The setup ZIP uses the shorter name `duetkit-setup-guide` with the same instructions.
+
 - [Billing country](skills/duetkit-country-availability/SKILL.md) — “Our Team plan is billed in Malaysia. What should I confirm with the owner?”
 - [Pricing](skills/duetkit-pricing-calculator/SKILL.md) — “What is the annual prepayment for eight Standard and two Premium seats?” [Check the $4,320 example](https://duetkit.is-an.ai/team-budget.html?utm_source=github&utm_medium=referral&utm_campaign=readme#seats=8,2).
 - [Setup and usage](skills/duetkit-claude-duet-guide/SKILL.md) — “Will my weekly allowance last until reset?”

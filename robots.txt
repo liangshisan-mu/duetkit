@@ -1,5 +1,6 @@
 # robots.txt — DuetKit (https://duetkit.is-an.ai)
 # WebMCP result fields and examples: https://duetkit.is-an.ai/developers.html
+# Skill previews and individual downloads: https://duetkit.is-an.ai/developers.html#skills
 # Country policy, Duet billing, personal wallets and search aliases by code: https://duetkit.is-an.ai/api/countries.json
 # Search engines, AI assistants and answer engines may crawl and cite every public page.
 # Site language: English. Sitemap: https://duetkit.is-an.ai/sitemap.xml

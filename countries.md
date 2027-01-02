@@ -1,6 +1,6 @@
 # Where is Claude Duet available?
 
-> Source: https://duetkit.is-an.ai/countries.html · Unofficial Claude Duet reference · Last updated January 1, 2027 · Data checked December 31, 2026
+> Source: https://duetkit.is-an.ai/countries.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Countries
 
@@ -34,7 +34,8 @@ These locations have no separate Duet listing. Territories may still be covered 
 
 Afghanistan (AF) · Åland Islands (AX) · American Samoa (AS) · Anguilla (AI) · Antarctica (AQ) · Aruba (AW) · Belarus (BY) · Bermuda (BM) · Bouvet Island (BV) · British Indian Ocean Territory (IO) · British Virgin Islands (VG) · Caribbean Netherlands (BQ) · Cayman Islands (KY) · China (CN) · Christmas Island (CX) · Cocos (Keeling) Islands (CC) · Cook Islands (CK) · Cuba (CU) · Curaçao (CW) · Falkland Islands (FK) · Faroe Islands (FO) · French Guiana (GF) · French Polynesia (PF) · French Southern Territories (TF) · Gibraltar (GI) · Greenland (GL) · Guadeloupe (GP) · Guam (GU) · Guernsey (GG) · Heard & McDonald Islands (HM) · Hong Kong (HK) · Iran (IR) · Isle of Man (IM) · Jersey (JE) · Macao (MO) · Martinique (MQ) · Mayotte (YT) · Montserrat (MS) · Myanmar (Burma) (MM) · New Caledonia (NC) · Niue (NU) · Norfolk Island (NF) · North Korea (KP) · Northern Mariana Islands (MP) · Pitcairn Islands (PN) · Puerto Rico (PR) · Réunion (RE) · Russia (RU) · Sint Maarten (SX) · South Georgia & South Sandwich Islands (GS) · St. Barthélemy (BL) · St. Helena (SH) · St. Martin (MF) · St. Pierre & Miquelon (PM) · Svalbard & Jan Mayen (SJ) · Syria (SY) · Tokelau (TK) · Turks & Caicos Islands (TC) · U.S. Outlying Islands (UM) · U.S. Virgin Islands (VI) · Venezuela (VE) · Wallis & Futuna (WF) · Western Sahara (EH) · Yemen (YE)
 
-**Using the list for work?** The spreadsheet compares 249 locations. Filter by Duet billing status, the general Claude region list or personal shopping wallets. Each row links to its sources. [CSV download ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv) · [JSON data →](https://duetkit.is-an.ai/api/countries.json)
+**Checking several billing countries?** Filter 249 locations by Duet billing, general Claude access or shopping wallets. Each spreadsheet row links to its sources. [CSV download ↓](https://duetkit.is-an.ai/downloads/claude-duet-countries.csv) · [JSON data →](https://duetkit.is-an.ai/api/countries.json)
+To ask Claude about a team invoice, use the [free billing country skill](https://duetkit.is-an.ai/developers.html#skill-country). Give it just the country and plan. Keep the invoice private.
 
 ** Available — on the official 153-country list
 ** Not yet — UK, Switzerland or EEA

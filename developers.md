@@ -1,39 +1,50 @@
-# Claude Duet API and Agent Skills
+# Claude Duet skills and free JSON data
 
-> Source: https://duetkit.is-an.ai/developers.html · Unofficial Claude Duet reference · Last updated December 31, 2026
+> Source: https://duetkit.is-an.ai/developers.html · Unofficial Claude Duet reference · Last updated January 2, 2027 · Data checked December 31, 2026
 
 [Home](https://duetkit.is-an.ai/) / Developers
 
 Developer & AI agent docs
 
-Check a billing country or estimate your team’s subscription cost. Use the two public JSON files or read the instructions for your agent. No account or API key required.
+Ask Claude about a billing country, a team budget or your weekly usage. Download a skill for Claude or use the public data directly. DuetKit requires no account or API key.
 
-[Preview 3 skills](https://duetkit.is-an.ai/developers.html#skills)
+[Choose a free skill](https://duetkit.is-an.ai/developers.html#skills)
 [Read the JSON examples](https://duetkit.is-an.ai/developers.html#quickstart)
 
 Agent Skills
 
-## Choose a skill for your agent
+## Three skills for Claude
 
-Each file lists the sources to check and how to use them. Read the instructions before adding a skill to your agent.
+Review the instructions and the sites they reference before uploading. Each ZIP contains a single SKILL.md file with no scripts.
 
 ### Billing country
 
 “Our Team plan is billed in Malaysia. What should I ask the owner to check?”
 
-[Read country skill](https://duetkit.is-an.ai/.well-known/agent-skills/duetkit-country-availability/SKILL.md)
+[Preview](https://duetkit.is-an.ai/.well-known/agent-skills/duetkit-country-availability/SKILL.md)
+[Download ZIP](https://duetkit.is-an.ai/downloads/duetkit-country-availability.zip)
 
 ### Team budget
 
 “We need eight Standard seats and two Premium seats. How much would we pay up front?”
 
-[Read pricing skill](https://duetkit.is-an.ai/.well-known/agent-skills/duetkit-pricing-calculator/SKILL.md)
+[Preview](https://duetkit.is-an.ai/.well-known/agent-skills/duetkit-pricing-calculator/SKILL.md)
+[Download ZIP](https://duetkit.is-an.ai/downloads/duetkit-pricing-calculator.zip)
 
 ### Setup and limits
 
 “Do background check-ins use my weekly allowance? How can I tell if it will last until reset?”
 
-[Read guide skill](https://duetkit.is-an.ai/.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md)
+[Preview](https://duetkit.is-an.ai/.well-known/agent-skills/duetkit-claude-duet-guide/SKILL.md)
+[Download ZIP](https://duetkit.is-an.ai/downloads/duetkit-setup-guide.zip)
+
+### Use a ZIP in Claude
+
+Keep the ZIP intact. Open [Plugins](https://claude.ai/plugins) in Claude, select **Add → Upload plugin** and choose one file. Check that the skill is on, then try the question on its card.
+
+Still see **Customize**? Open **Skills → + → Create skill → Upload a skill**. If upload is missing, check file creation and your workspace settings in [Claude’s skills guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+The setup ZIP uses the name `duetkit-setup-guide`. Only the name differs from the preview. If Claude cannot read the linked sources, check the [country list](https://duetkit.is-an.ai/countries.html), [team budget](https://duetkit.is-an.ai/team-budget.html) or [usage guide](https://duetkit.is-an.ai/limits.html) directly.
 
 ### List the skills in a terminal
 
