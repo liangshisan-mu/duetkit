@@ -560,7 +560,7 @@
   </div>
 </footer>
 
-<script src="_v/4220c73e/assets/countries.js?v=4220c73e"></script>
+<script src="_v/bfb5f0da/assets/countries.js?v=bfb5f0da"></script>
 <script src="_v/9785e59a/assets/main.js?v=9785e59a"></script>
 <script data-billing-check>
 // Shared by the home page and the country directory. Inlined by enhance-site.
@@ -701,9 +701,9 @@
       url = "https://claude.com/product/claude-duet";
       label = "See the official waitlist";
     } else if (state === "other") {
-      heading = c.name + " is not listed";
-      detail = "There is no separate Duet entry for this billing location. Check with Anthropic before subscribing.";
-      if (window.DUET_COUNTRIES.policyTerritories?.includes(c.code)) detail = "Claude’s general policy covers this territory. It has no separate Duet billing entry. Ask Anthropic before subscribing for Duet.";
+      heading = "No separate Duet listing for " + c.name;
+      detail = "Ask Anthropic to confirm access for this billing location before subscribing.";
+      if (window.DUET_COUNTRIES.policyTerritories?.includes(c.code)) detail = "Claude’s general policy covers this territory. Confirm Duet access separately with Anthropic before subscribing.";
       url = help;
       label = "Check Anthropic’s list";
     } else if (tier === "any") {
